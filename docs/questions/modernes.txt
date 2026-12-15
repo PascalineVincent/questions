@@ -1,0 +1,83 @@
+1|Quel navigateur découvre l'Amérique en 1492 au service de l'Espagne ?|Christophe Colomb|Vasco de Gama|Magellan|Cortés|Il croit atteindre les Indes.
+1|Quel roi de France est surnommé le Roi-Soleil ?|Louis XIV|Louis XIII|Louis XV|François Ier|Il règne soixante-douze ans.
+1|Dans quel château Louis XIV installe-t-il la cour ?|Versailles|Fontainebleau|Chambord|Vincennes|La cour s'y installe en 1682.
+1|Quel roi de France remporte la bataille de Marignan ?|François Ier|Henri II|Louis XII|Charles VIII|C'est en 1515.
+1|Qui lance la Réforme protestante en 1517 ?|Martin Luther|Calvin|Zwingli|Érasme|Il publie ses thèses à Wittenberg.
+1|Quel roi met fin aux guerres de Religion par l'édit de Nantes ?|Henri IV|Henri III|Louis XIII|Charles IX|C'est en 1598.
+1|Quel artiste a peint la Joconde ?|Léonard de Vinci|Michel-Ange|Raphaël|Botticelli|Elle est exposée au Louvre.
+1|Comment appelle-t-on le mouvement culturel qui renouvelle l'Europe aux XVe et XVIe siècles ?|La Renaissance|Le Romantisme|Les Lumières|Le Baroque|Il redécouvre l'Antiquité.
+1|Quel inventeur met au point l'imprimerie en Europe vers 1450 ?|Gutenberg|Copernic|Galilée|Newton|Il travaille à Mayence.
+1|Qui est Colbert ?|Un ministre de Louis XIV|Un maréchal de France|Un cardinal|Un roi de Prusse|Il développe les manufactures.
+1|Comment appelle-t-on le siècle des idées nouvelles, le XVIIIe ?|Les Lumières|La Renaissance|Le Classicisme|La Réforme|Voltaire, Rousseau, Diderot.
+1|Quel écrivain est l'auteur de « Candide » ?|Voltaire|Rousseau|Montesquieu|Diderot|Le conte paraît en 1759.
+1|Quel roi est guillotiné en 1793 ?|Louis XVI|Louis XV|Charles X|Louis XVIII|Il est exécuté place de la Révolution.
+1|Quel navigateur lance le premier tour du monde, achevé en 1522 ?|Magellan|Cook|Drake|Colomb|Il meurt aux Philippines en 1521.
+1|Comment appelle-t-on la monarchie où le roi concentre tous les pouvoirs ?|La monarchie absolue|La république|La monarchie constitutionnelle|L'oligarchie|Louis XIV en est le modèle.
+1|Quel peintre néerlandais est l'auteur de « La Ronde de nuit » ?|Rembrandt|Vermeer|Rubens|Van Dyck|Elle date de 1642.
+1|Quelle plante venue d'Amérique se répand en Europe ?|La pomme de terre|Le blé|Le riz|Le soja|Parmentier contribue à la populariser.
+1|Comment appelle-t-on le commerce qui déporte des Africains vers l'Amérique ?|La traite négrière atlantique|Le commerce de la soie|Le cabotage|La piraterie|Elle dure plusieurs siècles.
+1|Quel grand ministre dirige l'État sous Louis XIII ?|Richelieu|Mazarin|Colbert|Sully|Il est cardinal.
+1|Quelle dynastie règne sur la France à partir d'Henri IV ?|Les Bourbons|Les Valois|Les Orléans|Les Capétiens directs|Henri IV en est le premier roi.
+2|Que sont les guerres de Religion en France ?|Des conflits entre catholiques et protestants|Des croisades|Des guerres contre l'Angleterre|Des révoltes paysannes|Elles durent de 1562 à 1598.
+2|Qu'est-ce que la Saint-Barthélemy ?|Le massacre de protestants à Paris en 1572|Une fête religieuse|Un traité|Une bataille|Sous Charles IX.
+2|Qui est Catherine de Médicis ?|Une reine mère très influente|Une fille de Louis XII|L'épouse d'Henri IV|Une reine d'Angleterre|Elle est mère de trois rois.
+2|Qu'est-ce que la Fronde ?|Une révolte contre Mazarin|Une guerre de religion|Une révolte contre Louis XVI|Une guerre de succession|Elle éclate pendant la minorité de Louis XIV.
+2|Quel texte de 1539 impose le français dans les actes officiels ?|L'ordonnance de Villers-Cotterêts|L'édit de Nantes|Le concordat de Bologne|La Pragmatique Sanction|Sous François Ier.
+2|Quel savant défend l'héliocentrisme et est jugé en 1633 ?|Galilée|Copernic|Kepler|Newton|Il est condamné par l'Inquisition.
+2|Que sont les conquistadors ?|Des conquérants espagnols de l'Amérique|Des explorateurs portugais|Des marchands hollandais|Des pirates|Cortés et Pizarro en sont les plus célèbres.
+2|Quel empire Cortés détruit-il ?|L'empire aztèque|L'empire inca|L'empire maya|L'empire olmèque|Tenochtitlan tombe en 1521.
+2|Quel empire Pizarro renverse-t-il ?|L'empire inca|L'empire aztèque|L'empire maya|L'empire toltèque|Il capture Atahualpa en 1532.
+2|Qu'est-ce que le mercantilisme ?|Une politique visant à accumuler de l'or par le commerce|Une doctrine libérale|Un système féodal|Une religion|Colbert l'applique en France.
+2|Qui est Mazarin ?|Le principal ministre de la régence d'Anne d'Autriche|Un maréchal de Louis XIV|Un banquier|Un roi|Il succède à Richelieu.
+2|Que désigne la révocation de l'édit de Nantes ?|La fin de la tolérance envers les protestants en 1685|L'abolition de l'esclavage|La fin de la Fronde|Un traité avec l'Angleterre|Louis XIV signe l'édit de Fontainebleau.
+2|Quel auteur est celui du Tartuffe ?|Molière|Racine|Corneille|La Fontaine|Il joue devant Louis XIV.
+2|Qui est Montesquieu ?|L'auteur de « L'Esprit des lois »|L'auteur de « Candide »|Le directeur de l'Encyclopédie|Un physiocrate|Il défend la séparation des pouvoirs.
+2|Qui dirige l'Encyclopédie ?|Diderot et d'Alembert|Voltaire et Rousseau|Montesquieu et Buffon|Quesnay et Turgot|Le premier tome paraît en 1751.
+2|Qui est Rousseau ?|L'auteur du « Contrat social »|Un ministre de Louis XV|Un général|Un banquier|Il défend la souveraineté du peuple.
+2|Qu'est-ce que le despotisme éclairé ?|Un pouvoir absolu inspiré par les Lumières|Une république|Une théocratie|Une monarchie élective|Frédéric II et Catherine II en sont des exemples.
+2|Quelle impératrice russe correspond avec Voltaire ?|Catherine II|Élisabeth|Anne|Marie-Thérèse|Elle règne de 1762 à 1796.
+2|Quel roi de Prusse est contemporain des Lumières ?|Frédéric II|Frédéric-Guillaume Ier|Guillaume Ier|Frédéric III|Il est vainqueur à Rossbach.
+2|Quels sont les trois ordres de l'Ancien Régime ?|Clergé, noblesse, tiers état|Roi, noblesse, peuple|Armée, clergé, paysans|Parlement, roi, Église|Le tiers état représente l'immense majorité.
+2|Quel navigateur britannique explore le Pacifique au XVIIIe siècle ?|James Cook|Bougainville|La Pérouse|Tasman|Il meurt à Hawaï en 1779.
+2|Quelle grande compagnie néerlandaise domine le commerce en Asie ?|La Compagnie des Indes orientales (VOC)|La Compagnie du Nord|La Compagnie du Mississippi|La Hanse|Elle est fondée en 1602.
+2|Quel roi anglais est exécuté en 1649 ?|Charles Ier|Jacques II|Charles II|Henri VIII|Oliver Cromwell prend ensuite le pouvoir.
+2|Qui dirige l'Angleterre après l'exécution de Charles Ier ?|Oliver Cromwell|Guillaume d'Orange|Walpole|Pitt|Il est Lord protecteur.
+3|Quels pouvoirs Montesquieu veut-il séparer ?|Législatif, exécutif et judiciaire|Roi, Parlement et Église|Noblesse, clergé et peuple|Armée, justice et finances|Pour éviter les abus de pouvoir.
+3|Quels traités mettent fin à la guerre de Trente Ans ?|Les traités de Westphalie|Le traité d'Utrecht|Le traité de Vienne|Le traité de Paris|Ils sont signés en 1648.
+3|Quelle guerre voit la France perdre le Canada ?|La guerre de Sept Ans|La guerre de Trente Ans|La guerre de Succession d'Espagne|La Fronde|Traité de Paris, 1763.
+3|Qui est John Law ?|Un financier écossais dont le « système » s'effondre en 1720|Un ministre de Louis XIV|Un banquier genevois|Un physiocrate|Il crée la Banque générale.
+3|Qui est Necker ?|Un banquier genevois, ministre de Louis XVI|Un général|Un philosophe|Un cardinal|Il publie le Compte rendu au roi en 1781.
+3|Quel traité de 1713 règle la guerre de Succession d'Espagne ?|Utrecht|Rastatt|Ryswick|Nimègue|Philippe V reste roi d'Espagne.
+3|Quel ministre libère le commerce des grains en 1774 ?|Turgot|Calonne|Brienne|Necker|Il est contrôleur général des finances.
+3|Qui est Marie-Thérèse d'Autriche ?|Une souveraine des Habsbourg|Une reine de France|Une impératrice russe|Une reine d'Espagne|Elle est la mère de Marie-Antoinette.
+3|Quel mouvement catholique est persécuté par Louis XIV ?|Le jansénisme|Le luthéranisme|Le gallicanisme|Le quiétisme|Port-Royal est détruit en 1711.
+3|Qu'est-ce que le gallicanisme ?|La défense des libertés de l'Église de France face au pape|Une hérésie|Une doctrine économique|Un parti|Déclaration des quatre articles en 1682.
+3|Quel traité de 1494 partage le monde entre Espagne et Portugal ?|Tordesillas|Saragosse|Utrecht|Cateau-Cambrésis|Le pape sert d'arbitre.
+3|Quel traité de 1559 met fin aux guerres d'Italie ?|Cateau-Cambrésis|Madrid|Cambrai|Crépy|Henri II renonce à l'Italie.
+3|Quelle bataille navale de 1571 oppose chrétiens et Ottomans ?|Lépante|Actium|Trafalgar|Salamine|Don Juan d'Autriche commande la flotte chrétienne.
+3|Quelle flotte espagnole échoue contre l'Angleterre en 1588 ?|L'Invincible Armada|La flotte de Lépante|La flotte de Trafalgar|La flotte d'Aboukir|Élisabeth Ire règne alors sur l'Angleterre.
+3|Qui est Élisabeth Ire ?|Une reine d'Angleterre de 1558 à 1603|Une reine d'Écosse|Une reine d'Espagne|Une reine de France|Elle est la fille d'Henri VIII.
+3|Quel roi d'Angleterre rompt avec Rome ?|Henri VIII|Édouard VI|Jacques Ier|Charles Ier|Acte de suprématie, 1534.
+3|Quel réformateur genevois écrit l'Institution de la religion chrétienne ?|Calvin|Luther|Zwingli|Knox|L'ouvrage paraît en 1536.
+3|Qu'est-ce que la Contre-Réforme ?|La réponse catholique à la Réforme|La fin des guerres de Religion|Une secte protestante|Un concile oriental|Le concile de Trente en est le cœur.
+3|Quel ordre est fondé par Ignace de Loyola ?|Les Jésuites|Les Dominicains|Les Capucins|Les Oratoriens|Il est approuvé en 1540.
+3|Qui est Sully ?|Un ministre d'Henri IV|Un maréchal|Un ministre de Louis XIII|Un banquier|Il encourage l'agriculture.
+3|Qu'est-ce que la paulette ?|Un droit permettant de transmettre un office|Un impôt|Une monnaie|Un édit de tolérance|Instituée en 1604.
+4|Quel traité de 1659 met fin à la guerre franco-espagnole ?|Le traité des Pyrénées|Le traité de Nimègue|Le traité de Ryswick|Les traités de Westphalie|Il prévoit le mariage de Louis XIV avec Marie-Thérèse.
+4|Quel ingénieur construit la « ceinture de fer » des fortifications de Louis XIV ?|Vauban|Turenne|Condé|Villars|Il est maréchal de France.
+4|Qui est Nicolas Fouquet ?|Un surintendant des Finances arrêté en 1661|Un maréchal|Un cardinal|Un banquier|Il fait construire Vaux-le-Vicomte.
+4|Quel texte de 1685 réglemente l'esclavage dans les colonies françaises ?|Le Code noir|L'édit de Nantes|Le Code Michaud|L'ordonnance de Colbert|Texte de 1685.
+4|Quelle révolution anglaise remplace Jacques II par Guillaume d'Orange ?|La Glorieuse Révolution|La Révolution puritaine|La Fronde|Le Commonwealth|Elle date de 1688-1689.
+4|Que garantit le Bill of Rights de 1689 ?|Les droits du Parlement face au roi|La liberté de culte absolue|L'égalité civile|Le suffrage universel|Guillaume III l'accepte.
+4|Quel philosophe anglais défend le gouvernement par consentement ?|Locke|Hobbes|Hume|Bacon|Il écrit les Deux traités du gouvernement civil.
+4|Quel philosophe anglais écrit le « Léviathan » ?|Hobbes|Locke|Hume|Mill|Il défend un pouvoir fort.
+4|Quel savant formule la gravitation universelle ?|Newton|Leibniz|Kepler|Descartes|Principia, 1687.
+4|Qui écrit le « Discours de la méthode » ?|Descartes|Pascal|Spinoza|Leibniz|Il paraît en 1637.
+4|Quelle capitale Pierre le Grand fonde-t-il en 1703 ?|Saint-Pétersbourg|Moscou|Kiev|Novgorod|Sur la Baltique, « fenêtre » vers l'Europe.
+4|Quel tsar défait Charles XII de Suède à Poltava ?|Pierre le Grand|Ivan IV|Alexis|Paul Ier|C'était en 1709.
+4|Quel chancelier supprime les parlements en 1771 ?|Maupeou|Turgot|Necker|Calonne|Louis XVI les rétablit en 1774.
+4|Quel économiste physiocrate écrit le « Tableau économique » ?|Quesnay|Smith|Turgot|Necker|La terre est pour lui la source de richesse.
+4|Quelle affaire discrédite la reine Marie-Antoinette en 1785 ?|L'affaire du collier|L'affaire des Poisons|L'affaire Calas|L'affaire Law|Elle implique le cardinal de Rohan.
+4|Quelle affaire Voltaire défend-il à partir de 1762 ?|L'affaire Calas|L'affaire Dreyfus|L'affaire du collier|L'affaire Fouquet|Un protestant toulousain injustement condamné.
+4|Qui rédige « Des délits et des peines », critique de la torture ?|Beccaria|Montesquieu|Locke|Kant|Le livre est publié en 1764.
+4|Quelle paix de 1555 établit « tel prince, telle religion » ?|La paix d'Augsbourg|La paix de Westphalie|Le concordat de Worms|L'édit de Nantes|Elle concerne luthériens et catholiques du Saint-Empire.

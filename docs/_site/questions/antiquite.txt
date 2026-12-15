@@ -1,0 +1,78 @@
+1|Quel fleuve fait vivre l'Égypte antique ?|Le Nil|Le Tigre|L'Euphrate|Le Jourdain|Ses crues déposent un limon fertile.
+1|Comment appelle-t-on le souverain de l'Égypte antique ?|Le pharaon|Le calife|Le sultan|Le tsar|Il est considéré comme un dieu vivant.
+1|Quelle cité grecque est connue pour l'éducation militaire de ses jeunes ?|Sparte|Athènes|Corinthe|Thèbes|Les jeunes Spartiates suivaient l'agôgé.
+1|Quelle cité est considérée comme le berceau de la démocratie ?|Athènes|Sparte|Rome|Troie|Surtout au Ve siècle avant notre ère.
+1|Qui est le dieu grec des mers ?|Poséidon|Zeus|Hadès|Apollon|Neptune chez les Romains.
+1|Quel roi de Macédoine conquiert l'empire perse ?|Alexandre le Grand|Philippe V|Léonidas|Périclès|Entre 334 et 323 avant J.-C.
+1|Comment appelle-t-on l'écriture des anciens Égyptiens ?|Les hiéroglyphes|Le cunéiforme|L'alphabet latin|Les runes|Champollion les déchiffre en 1822.
+1|Quel général carthaginois traverse les Alpes avec des éléphants ?|Hannibal|Hamilcar|Scipion|Pyrrhus|Pendant la deuxième guerre punique.
+1|Quel Romain a donné son nom au mois de juillet ?|Jules César|Auguste|Néron|Trajan|Le mois d'août vient d'Auguste.
+1|Quel monument romain accueillait les combats de gladiateurs ?|Le Colisée|Le Panthéon|Le Forum|Le Circus Maximus|Inauguré en l'an 80.
+1|Dans quelle ville se trouve l'Acropole ?|Athènes|Rome|Delphes|Olympie|Le Parthénon en est le temple principal.
+1|Quel peuple a construit les pyramides de Gizeh ?|Les Égyptiens|Les Mayas|Les Romains|Les Perses|Ce sont des tombeaux royaux.
+1|Quelle langue parlaient les Romains ?|Le latin|Le grec|L'étrusque|Le gaulois|Il est à l'origine des langues romanes.
+1|Quel chef gaulois affronte César ?|Vercingétorix|Brennus|Clovis|Astérix|Il se rend à Alésia en 52 avant J.-C.
+1|Quel poète est traditionnellement l'auteur de l'Iliade et de l'Odyssée ?|Homère|Virgile|Hésiode|Ovide|Son existence reste débattue.
+1|Quel est le premier empereur romain ?|Auguste|César|Néron|Constantin|Il règne de 27 avant J.-C. à 14 après J.-C.
+1|Que sont les Jeux olympiques antiques ?|Des concours en l'honneur de Zeus|Des combats de gladiateurs|Des fêtes de la moisson|Des rites funéraires|Ils se tenaient à Olympie tous les quatre ans.
+1|Quelle reine d'Égypte s'allie à Jules César puis à Marc Antoine ?|Cléopâtre|Néfertiti|Hatchepsout|Isis|Dernière souveraine de la dynastie lagide.
+1|Quelle ville romaine a été ensevelie par le Vésuve ?|Pompéi|Ostie|Carthage|Capoue|L'éruption date de l'an 79.
+1|Comment appelle-t-on les guerres entre Rome et Carthage ?|Les guerres puniques|Les guerres médiques|Les guerres de Gaule|Les guerres civiles|Trois conflits, de 264 à 146 avant J.-C.
+1|Quelle déesse romaine correspond à l'Athéna des Grecs ?|Minerve|Junon|Vénus|Diane|Déesse de la sagesse et de la guerre.
+2|Qu'est-ce que la cité (polis) grecque ?|Une ville avec son territoire et ses lois|Un empire|Un temple|Une armée|Athènes et Sparte en sont les modèles.
+2|Que désigne l'ostracisme à Athènes ?|L'exil temporaire d'un citoyen jugé dangereux|La peine de mort|Une taxe|La perte de la citoyenneté pour toujours|Le vote se faisait sur des tessons.
+2|Quel stratège athénien est associé à l'âge d'or du Ve siècle avant J.-C. ?|Périclès|Solon|Thémistocle|Alcibiade|Il dirige Athènes pendant plus de trente ans.
+2|Que sont les guerres médiques ?|Les conflits entre Grecs et Perses|Les guerres de Rome contre Carthage|Les guerres de Troie|Les guerres civiles romaines|Marathon, Salamine, Platées.
+2|Qui sont les patriciens à Rome ?|L'aristocratie des familles anciennes|Les esclaves affranchis|Les paysans libres|Les soldats|Ils s'opposent à la plèbe.
+2|Comment appelle-t-on une grande unité de l'armée romaine d'environ cinq mille hommes ?|Une légion|Une phalange|Une centurie|Une garde prétorienne|Elle est divisée en cohortes.
+2|Qui est Spartacus ?|Un gladiateur chef d'une révolte d'esclaves|Un consul|Un philosophe|Un général carthaginois|La révolte est écrasée par Crassus.
+2|Qui est le maître d'Aristote ?|Platon|Socrate|Épicure|Zénon|Aristote fonde ensuite le Lycée.
+2|Qui fonde l'Académie à Athènes ?|Platon|Aristote|Socrate|Pythagore|Vers 387 avant J.-C.
+2|Que désigne le limes ?|La frontière fortifiée de l'Empire romain|Une route|Un aqueduc|Un impôt|Comme le mur d'Hadrien.
+2|Qu'est-ce que la Pax Romana ?|La longue paix relative imposée par l'Empire|Une guerre civile|Un traité avec Carthage|Un impôt|Elle s'étend surtout aux Ier et IIe siècles.
+2|Quelle ville est la capitale de l'Empire romain d'Orient ?|Constantinople|Alexandrie|Antioche|Ravenne|Fondée en 330 sur l'ancienne Byzance.
+2|Qui est Hammourabi ?|Un roi de Babylone auteur d'un code de lois|Un pharaon de la IVe dynastie|Un roi de Perse|Un chef hittite|Sa stèle est conservée au Louvre.
+2|Quel peuple de marins et de marchands diffuse son alphabet en Méditerranée ?|Les Phéniciens|Les Hittites|Les Étrusques|Les Perses|Carthage est une de leurs colonies.
+2|Quel fleuve César franchit-il en 49 avant J.-C. ?|Le Rubicon|Le Tibre|Le Pô|Le Rhin|Il entre en Italie avec ses troupes en armes.
+2|Qui est Constantin ?|L'empereur qui favorise le christianisme|Le dernier empereur d'Occident|Un général carthaginois|Un roi des Francs|Édit de Milan, 313.
+2|Que sont les Gracques ?|Deux tribuns qui proposent une réforme agraire|Deux empereurs|Deux généraux carthaginois|Deux poètes|Tiberius et Caius.
+2|Quel empire domine l'Orient au Ve siècle avant J.-C. ?|L'Empire perse achéménide|L'empire hittite|L'empire assyrien|L'empire de Babylone|Capitales : Suse et Persépolis.
+2|Quelle bibliothèque est la plus célèbre de l'Antiquité ?|Celle d'Alexandrie|Celle de Pergame|Celle de Rome|Celle de Carthage|Fondée sous les Ptolémées.
+2|Quel savant de Syracuse est célèbre pour son principe sur la poussée dans un fluide ?|Archimède|Euclide|Ératosthène|Hippocrate|Il meurt lors de la prise de Syracuse en 212 avant J.-C.
+2|Qui est considéré comme le père de la médecine grecque ?|Hippocrate|Galien|Hérodote|Thucydide|Originaire de l'île de Cos.
+3|Quelle bataille marque la défaite définitive d'Hannibal ?|Zama|Cannes|Trasimène|La Trébie|Scipion l'Africain l'emporte en 202 avant J.-C.
+3|Que sont les hoplites ?|Des fantassins grecs lourdement armés|Des cavaliers perses|Des archers crétois|Des marins athéniens|Ils combattent en phalange.
+3|Qu'est-ce que la ligue de Délos ?|Une alliance maritime dirigée par Athènes|Une alliance spartiate|Une ligue perse|Une fédération étolienne|Elle finance la flotte, puis le Parthénon.
+3|Qui écrit « La Guerre du Péloponnèse » ?|Thucydide|Hérodote|Xénophon|Plutarque|Hérodote est surnommé « le père de l'histoire ».
+3|Quel empereur instaure la tétrarchie à la fin du IIIe siècle ?|Dioclétien|Constantin|Auguste|Trajan|Le pouvoir est partagé entre quatre hommes.
+3|Quelle dynastie règne sur l'Égypte à l'époque hellénistique ?|Les Lagides (Ptolémées)|Les Séleucides|Les Antigonides|Les Attalides|Fondée par Ptolémée Ier.
+3|Qui fonde l'empire séleucide ?|Séleucos Ier|Antigone|Cassandre|Lysimaque|C'est un général d'Alexandre.
+3|Quelle est la première province romaine hors d'Italie ?|La Sicile|La Gaule|L'Égypte|L'Asie|Prise à Carthage au IIIe siècle avant J.-C.
+3|Quelle bataille de 48 avant J.-C. oppose César à Pompée ?|Pharsale|Actium|Philippes|Munda|Pompée s'enfuit ensuite en Égypte.
+3|Avec qui César forme-t-il le premier triumvirat ?|Pompée et Crassus|Antoine et Lépide|Octave et Antoine|Cicéron et Caton|Alliance privée de 60 avant J.-C.
+3|Qui compose le second triumvirat de 43 avant J.-C. ?|Octave, Antoine et Lépide|César, Pompée et Crassus|Auguste, Tibère et Caligula|Cicéron, Caton et Brutus|Après l'assassinat de César.
+3|Quel philosophe latin est le précepteur de Néron ?|Sénèque|Cicéron|Lucrèce|Tacite|Il est contraint au suicide en 65.
+3|Quel est le rôle d'un censeur à Rome ?|Recenser les citoyens et surveiller les mœurs|Commander l'armée|Rendre la justice|Défendre la plèbe|Magistrature prestigieuse exercée par deux hommes.
+3|Quel roi grec donne son nom aux victoires trop coûteuses ?|Pyrrhus d'Épire|Philippe II|Antiochos III|Persée|Ses victoires contre Rome lui coûtent très cher.
+3|Quelle cité domine la ligue du Péloponnèse ?|Sparte|Corinthe|Argos|Thèbes|Elle s'oppose à la ligue de Délos.
+3|Quelle cité bat Sparte à Leuctres en 371 avant J.-C. ?|Thèbes|Athènes|Corinthe|Argos|Sous la direction d'Épaminondas.
+3|Quel roi de Macédoine est le père d'Alexandre ?|Philippe II|Perdiccas|Antigone|Cassandre|Vainqueur à Chéronée en 338 avant J.-C.
+3|Que fait construire l'empereur Hadrien en Bretagne ?|Un mur fortifié|Un aqueduc|Un port|Un phare|Commencé en 122.
+3|Quel empereur est l'auteur des « Pensées », écrites en grec ?|Marc Aurèle|Hadrien|Antonin|Trajan|Il est stoïcien.
+3|Quelle dynastie chinoise succède aux Qin ?|Les Han|Les Tang|Les Song|Les Zhou|Elle dure plus de quatre siècles.
+3|Comment appelle-t-on l'axe commercial entre la Chine et la Méditerranée ?|La route de la soie|La route de l'ambre|La route de l'encens|La route du sel|L'expression est forgée au XIXe siècle.
+4|Avec quel peuple Ramsès II signe-t-il l'un des plus anciens traités de paix connus ?|Les Hittites|Les Assyriens|Les Mitanniens|Les Babyloniens|Vers 1259 avant J.-C.
+4|Quel pharaon tente d'imposer le culte d'Aton ?|Akhénaton|Toutânkhamon|Ramsès II|Khéops|Vers 1350 avant J.-C.
+4|Quelle femme règne comme pharaon et fait ériger le temple de Deir el-Bahari ?|Hatchepsout|Néfertiti|Cléopâtre|Nitocris|XVIIIe dynastie.
+4|Qui est le dernier roi de Rome selon la tradition ?|Tarquin le Superbe|Romulus|Numa Pompilius|Servius Tullius|Il est chassé en 509 avant J.-C.
+4|Quelle réforme de 594 avant J.-C. abolit l'esclavage pour dettes à Athènes ?|Celle de Solon|Celle de Clisthène|Celle de Dracon|Celle d'Éphialtès|Elle apaise les tensions sociales.
+4|Quel législateur athénien est connu pour la sévérité de ses lois ?|Dracon|Solon|Clisthène|Lycurgue|D'où l'adjectif « draconien ».
+4|Qui sont les éphores à Sparte ?|Des magistrats qui contrôlent les rois|Des prêtres|Des esclaves publics|Des stratèges|Ils sont au nombre de cinq.
+4|Qui sont les hilotes ?|Des paysans asservis par Sparte|Des citoyens athéniens|Des mercenaires|Des marins|Ils cultivent les terres des Spartiates.
+4|Que désigne le principat d'Auguste ?|Un régime où l'empereur reste le « premier des citoyens »|Une monarchie absolue assumée|Une république restaurée sans chef|Une théocratie|Il garde les apparences républicaines.
+4|Quel empereur promulgue l'édit du Maximum en 301 ?|Dioclétien|Constantin|Aurélien|Valérien|Il tente de limiter l'inflation.
+4|Que décide l'édit de Caracalla de 212 ?|Il accorde la citoyenneté à presque tous les hommes libres|Il persécute les chrétiens|Il crée la tétrarchie|Il divise l'Empire|On l'appelle aussi constitution antonine.
+4|Quel peuple détruit l'armée de Varus en 9 après J.-C. ?|Les Germains d'Arminius|Les Gaulois|Les Daces|Les Parthes|Forêt de Teutobourg.
+4|Quel historien romain écrit « La Germanie » ?|Tacite|Suétone|Tite-Live|Salluste|Vers l'an 98.
+4|Quel roi perse est vaincu à Gaugamèles ?|Darius III|Xerxès|Cyrus|Artaxerxès|Alexandre l'emporte en 331 avant J.-C.
+4|Quel roi fonde l'empire perse achéménide ?|Cyrus II le Grand|Darius Ier|Xerxès|Cambyse|Il prend Babylone en 539 avant J.-C.

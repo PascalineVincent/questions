@@ -1,0 +1,90 @@
+1|Quel continent abrite la civilisation maya ?|L'Amérique|L'Asie|L'Afrique|L'Océanie|Elle est connue pour ses pyramides et son calendrier.
+1|Quel peuple a construit Machu Picchu ?|Les Incas|Les Aztèques|Les Mayas|Les Olmèques|Le site se trouve dans les Andes.
+1|Quel est le titre du souverain de la Chine impériale ?|L'empereur|Le pharaon|Le sultan|Le shogun|Il est le Fils du Ciel.
+1|Quelle muraille protège la Chine ?|La Grande Muraille|Le mur d'Hadrien|La muraille de Jérusalem|La ligne Maginot|Elle a été construite sur des siècles.
+1|Quel grand empire d'Afrique de l'Ouest est dirigé par Mansa Moussa ?|Le Mali|La Nubie|Le Congo|La Rhodésie|Il est célèbre pour sa richesse en or.
+1|Quelle ville est le lieu du pèlerinage musulman ?|La Mecque|Jérusalem|Rome|Damas|Le pèlerinage se nomme hajj.
+1|Quel peuple dirigé par Gengis Khan conquiert une grande partie de l'Asie ?|Les Mongols|Les Turcs|Les Huns|Les Perses|Leur empire est le plus vaste d'un seul tenant.
+1|Quel est le livre sacré des musulmans ?|Le Coran|La Torah|La Bible|Le Veda|Il est révélé à Mahomet selon la tradition.
+1|Quel pays asiatique a eu des shoguns et des samouraïs ?|Le Japon|La Chine|La Corée|L'Inde|Le shogun est un chef militaire.
+1|Quel navigateur portugais atteint l'Inde par mer en 1498 ?|Vasco de Gama|Magellan|Colomb|Cook|Il arrive à Calicut.
+1|Quel dirigeant mène l'Inde à l'indépendance en 1947 comme Premier ministre ?|Nehru|Gandhi|Jinnah|Patel|Il reste au pouvoir jusqu'en 1964.
+1|Quel peuple a élevé les pyramides de Chichén Itzá ?|Les Mayas|Les Incas|Les Aztèques|Les Olmèques|Au Yucatán, dans l'actuel Mexique.
+1|Quel amiral chinois dirige des expéditions maritimes au début du XVe siècle ?|Zheng He|Marco Polo|Ibn Battuta|Vasco de Gama|Ses flottes sont immenses.
+1|Quel voyageur vénitien visite la Chine des Mongols ?|Marco Polo|Ibn Battuta|Christophe Colomb|Vasco de Gama|Il raconte son voyage dans le « Devisement du monde ».
+1|Quel empire est dirigé par un sultan depuis Constantinople après 1453 ?|L'Empire ottoman|L'Empire perse|L'Empire byzantin|L'Empire moghol|La ville devient Istanbul.
+1|Quelle civilisation a bâti Angkor ?|Les Khmers|Les Thaïs|Les Chinois|Les Vietnamiens|Au Cambodge.
+1|Quel peuple a vécu à Tenochtitlan ?|Les Aztèques|Les Incas|Les Mayas|Les Olmèques|La ville est l'ancêtre de Mexico.
+1|Quelle religion est née en Inde avec Siddhartha Gautama ?|Le bouddhisme|L'islam|Le christianisme|Le judaïsme|On l'appelle le Bouddha.
+1|Quel pays africain n'a jamais été colonisé durablement ?|L'Éthiopie|Le Congo|Le Kenya|Le Mali|L'Italie l'occupe seulement de 1936 à 1941.
+1|Quel dirigeant proclame la République populaire de Chine ?|Mao Zedong|Sun Yat-sen|Chiang Kai-shek|Deng Xiaoping|C'est le 1er octobre 1949.
+2|Qu'est-ce que le califat ?|Le pouvoir politique et religieux des successeurs de Mahomet|Une dynastie chinoise|Un empire mongol|Un royaume indien|Omeyyades puis Abbassides l'exercent.
+2|Quelle dynastie fait de Damas sa capitale ?|Les Omeyyades|Les Abbassides|Les Fatimides|Les Ottomans|Elle règne de 661 à 750.
+2|Quelle dynastie fonde Bagdad ?|Les Abbassides|Les Omeyyades|Les Fatimides|Les Seldjoukides|En 762.
+2|Qui est Soliman le Magnifique ?|Un sultan ottoman du XVIe siècle|Un empereur moghol|Un shah perse|Un calife abbasside|Il assiège Vienne en 1529.
+2|Qui est Akbar ?|Un empereur moghol réputé pour sa tolérance|Un sultan ottoman|Un shah perse|Un roi du Mali|Il règne à la fin du XVIe siècle.
+2|Que désigne le shogun ?|Le chef militaire du Japon|L'empereur du Japon|Un prêtre|Un paysan|Les Tokugawa détiennent la charge de 1603 à 1868.
+2|Quelle période modernise le Japon à partir de 1868 ?|L'ère Meiji|L'ère Edo|L'ère Heian|L'ère Showa|Elle commence avec l'empereur Mutsuhito.
+2|Quel nom porte l'ensemble des routes reliant l'Asie à l'Europe par l'Asie centrale ?|Les routes de la soie|Les routes de l'épice|Les routes de l'or|Les routes du sel|Marchands, techniques et religions y circulent.
+2|Quel empire d'Afrique de l'Ouest succède à celui du Mali ?|L'empire songhaï|L'empire du Ghana|L'empire ashanti|L'empire du Bénin|Gao en est la capitale.
+2|Quelle ville est un centre intellectuel de l'empire du Mali ?|Tombouctou|Le Caire|Lagos|Dakar|Elle est célèbre pour ses mosquées et ses manuscrits.
+2|Quelle dynastie chinoise construit la Cité interdite ?|Les Ming|Les Tang|Les Qing|Les Song|À Pékin, au début du XVe siècle.
+2|Quelle dynastie est la dernière de Chine impériale ?|Les Qing|Les Ming|Les Yuan|Les Han|Elle tombe en 1912.
+2|Qui est Sun Yat-sen ?|Le fondateur de la République de Chine|Le fondateur de la République populaire|Le dernier empereur|Un chef communiste|Il proclame la république en 1912.
+2|Qui est Hô Chi Minh ?|Le leader communiste vietnamien|Un empereur|Un roi khmer|Un général français|Il proclame l'indépendance en 1945.
+2|Qui est Mustafa Kemal Atatürk ?|Le fondateur de la Turquie moderne|Un sultan ottoman|Un shah d'Iran|Un calife|La république est proclamée en 1923.
+2|Quel pays est dirigé par la dynastie Pahlavi au XXe siècle ?|L'Iran|L'Irak|L'Égypte|L'Afghanistan|Elle est renversée en 1979.
+2|Qui est Nasser ?|Le président égyptien de la crise de Suez|Un roi d'Arabie|Un chef irakien|Un dirigeant syrien|Il nationalise le canal en 1956.
+2|Quel État est proclamé en 1948 ?|Israël|La Palestine|La Jordanie|Le Liban|David Ben Gourion le proclame.
+2|Quelle civilisation précolombienne utilise des quipus ?|Les Incas|Les Mayas|Les Aztèques|Les Olmèques|Ce sont des cordelettes à nœuds.
+2|Quel empire d'Asie centrale est fondé par Tamerlan ?|L'empire timouride|L'empire ottoman|L'empire moghol|L'empire safavide|Samarcande en est la capitale.
+2|Qui est Toussaint Louverture ?|Le chef de la révolution haïtienne|Un esclavagiste|Un général français|Un roi du Dahomey|Il meurt en captivité en 1803.
+2|Quel pays devient indépendant en 1804 après une révolte d'esclaves ?|Haïti|Cuba|Le Brésil|Le Mexique|C'est la première république noire.
+2|Quel libérateur mène l'indépendance de plusieurs pays d'Amérique du Sud ?|Simón Bolívar|José de San Martín|José Artigas|Antonio José de Sucre|Il est à l'origine de la Grande Colombie.
+2|Quel pays d'Amérique du Sud devient indépendant en 1822 ?|Le Brésil|L'Argentine|Le Chili|Le Pérou|Dom Pedro proclame l'indépendance.
+2|Quel traité de 1842 donne Hong Kong aux Britanniques ?|Nankin|Tientsin|Pékin|Shimonoseki|Il termine la première guerre de l'opium.
+3|Quels sont les piliers de l'islam ?|Profession de foi, prière, aumône, jeûne, pèlerinage|Prière, guerre sainte, aumône, jeûne, pèlerinage|Foi, espérance, charité|Torah, prière, jeûne|Ce sont les obligations rituelles de base.
+3|Quelle question sépare sunnites et chiites à l'origine ?|La succession de Mahomet|La langue du Coran|La date du jeûne|Le lieu du pèlerinage|Les chiites soutiennent Ali et ses descendants.
+3|Qui est Averroès ?|Un philosophe de l'Andalousie musulmane|Un calife|Un sultan|Un géographe|Il commente Aristote.
+3|Qui est Ibn Khaldoun ?|Un historien maghrébin du XIVe siècle|Un philosophe grec|Un calife|Un voyageur chinois|Il est l'auteur de la Muqaddima.
+3|Quelle bataille de 751 oppose Arabes et Chinois ?|Talas|Poitiers|Hattin|Manzikert|Elle favorise la diffusion du papier.
+3|Quelle dynastie chiite domine l'Iran à l'époque moderne ?|Les Safavides|Les Ottomans|Les Moghols|Les Omeyyades|Elle fait du chiisme la religion d'État.
+3|Quelle bataille de 1526 fonde l'empire moghol ?|Panipat|Plassey|Talas|Mohács|Babur y est vainqueur.
+3|Quelle bataille de 1757 donne le Bengale aux Britanniques ?|Plassey|Panipat|Buxar|Seringapatam|Robert Clive la remporte.
+3|Quel soulèvement de 1857 menace la domination britannique en Inde ?|La révolte des Cipayes|La révolte des Taiping|La révolte des Boxers|Le soulèvement mahdiste|Elle est réprimée en 1858.
+3|Quelle bataille de 1526 voit les Ottomans écraser la Hongrie ?|Mohács|Lépante|Vienne|Nicopolis|Soliman y est vainqueur.
+3|Quelle expédition française mène Bonaparte en Égypte ?|La campagne d'Égypte de 1798|La campagne de Syrie|L'expédition du Mexique|L'expédition d'Alger|Elle est accompagnée de savants.
+3|Quel savant déchiffre les hiéroglyphes en 1822 ?|Champollion|Mariette|Carter|Belzoni|Il s'appuie sur la pierre de Rosette.
+3|Quel royaume d'Afrique centrale s'ouvre aux Portugais à la fin du XVe siècle ?|Le royaume du Kongo|Le Dahomey|L'Ashanti|Le Zimbabwe|Le roi Afonso Ier se convertit au christianisme.
+3|Quelle civilisation a bâti le Grand Zimbabwe ?|Les Shonas|Les Zoulous|Les Ashantis|Les Yorubas|Le site est lié au commerce de l'or.
+3|Quel chef zoulou renforce son royaume au début du XIXe siècle ?|Chaka|Cetshwayo|Moshoeshoe|Samori|Il réorganise l'armée.
+3|Quelle bataille de 1896 voit l'Éthiopie battre l'Italie ?|Adoua|Omdurman|Isandlwana|Fachoda|Ménélik II y est vainqueur.
+3|Quelle guerre de 1894-1895 donne Taïwan au Japon ?|La première guerre sino-japonaise|La guerre de Corée|La guerre de l'opium|La guerre russo-japonaise|Le traité de Shimonoseki la conclut.
+3|Quelle révolte de 1900 vise les étrangers en Chine ?|La révolte des Boxers|La révolte des Taiping|La révolte des Cipayes|Le soulèvement mahdiste|Elle comprend le siège des légations.
+3|Quel accord secret de 1916 partage le Proche-Orient entre la France et le Royaume-Uni ?|Sykes-Picot|Sèvres|Lausanne|Balfour|Il est révélé par les bolcheviks.
+3|Quelle déclaration de 1917 promet un foyer national juif en Palestine ?|La déclaration Balfour|Les accords Sykes-Picot|Le traité de Sèvres|La déclaration Churchill|Elle émane du gouvernement britannique.
+3|Qui mène la marche du sel en 1930 ?|Gandhi|Nehru|Jinnah|Bose|Elle proteste contre la taxe sur le sel.
+3|Qu'est-ce que la Longue Marche de 1934-1935 ?|La retraite des communistes chinois|L'invasion du Japon|Un voyage de Mao en URSS|Une guerre civile en Corée|Mao y renforce son autorité.
+3|Quel conflit de 1950-1953 divise la Corée ?|La guerre de Corée|La guerre du Viêt Nam|La guerre d'Indochine|La guerre sino-japonaise|La frontière suit le 38e parallèle.
+3|Qui dirige la Chine après Mao et lance les réformes d'ouverture ?|Deng Xiaoping|Liu Shaoqi|Zhou Enlai|Jiang Zemin|Il lance les réformes dès 1978.
+3|Quel programme de Mao provoque une famine de 1958 à 1961 ?|Le Grand Bond en avant|La Révolution culturelle|La Longue Marche|Les Cent Fleurs|Il aurait causé des dizaines de millions de morts.
+4|Quels seigneurs réunifient le Japon à la fin du XVIe siècle ?|Toyotomi Hideyoshi et Tokugawa Ieyasu|Les Fujiwara|Les Taira|Les Minamoto|Ils mettent fin aux guerres civiles.
+4|Qu'est-ce que le sakoku ?|La fermeture du Japon aux étrangers|La restauration Meiji|Un code des samouraïs|Une loi agraire|Il s'étend sur la période d'Edo.
+4|Quelles tentatives de conquête du Japon échouent à cause de typhons au XIIIe siècle ?|Les invasions mongoles|L'invasion coréenne|L'invasion portugaise|L'invasion hollandaise|On parle de « vent divin ».
+4|Qui est Babur ?|Le fondateur de l'empire moghol|Un empereur ottoman|Un shah perse|Un roi du Mali|Il est descendant de Tamerlan.
+4|Qui est Shah Jahan ?|L'empereur moghol qui fait bâtir le Taj Mahal|Un sultan ottoman|Un roi de Siam|Un shah safavide|Il l'édifie pour son épouse Mumtaz Mahal.
+4|Qui est Mehmed II ?|Le sultan qui prend Constantinople|Le sultan de Lépante|Un shah|Un calife|On le surnomme le Conquérant.
+4|Quelle bataille de 1514 oppose Ottomans et Safavides ?|Chaldiran|Mohács|Panipat|Talas|Sélim Ier y est vainqueur.
+4|Quel prêtre dominicain dénonce les abus envers les Indiens d'Amérique ?|Bartolomé de Las Casas|Francisco Pizarro|Hernán Cortés|Ignace de Loyola|Il est au cœur de la controverse de Valladolid.
+4|Qu'est-ce que la controverse de Valladolid ?|Un débat sur la nature des Indiens en 1550-1551|Un traité|Un concile|Une bataille|Las Casas s'oppose à Sepúlveda.
+4|Quel traité de 1713 octroie aux Britanniques l'asiento ?|Utrecht|Tordesillas|Paris|Vienne|C'est le monopole de la traite vers l'Amérique espagnole.
+4|Quel chef lance la révolte indépendantiste mexicaine en 1810 ?|Miguel Hidalgo|Simón Bolívar|José de San Martín|Agustín de Iturbide|C'est le « grito de Dolores ».
+4|Quelle guerre ravage le Paraguay de 1864 à 1870 ?|La guerre de la Triple Alliance|La guerre du Pacifique|La guerre de Sécession|La guerre du Chaco|Brésil, Argentine et Uruguay l'emportent.
+4|Quel traité établit le protectorat français sur le Maroc en 1912 ?|Le traité de Fès|Le traité du Bardo|Le traité d'Algésiras|Le traité de Berlin|Lyautey devient résident général.
+4|Quel traité établit le protectorat français sur la Tunisie en 1881 ?|Le traité du Bardo|Le traité de Fès|Le traité de Tanger|Le traité de Berlin|Jules Ferry est alors à la tête du gouvernement.
+4|Qui est Samori Touré ?|Un chef qui résiste à la colonisation française en Afrique de l'Ouest|Un empereur éthiopien|Un roi zoulou|Un sultan marocain|Il est capturé en 1898.
+4|Quel dirigeant ghanéen est un père du panafricanisme ?|Kwame Nkrumah|Nelson Mandela|Léopold Senghor|Julius Nyerere|Le Ghana devient indépendant en 1957.
+4|Combien de pays africains accèdent à l'indépendance en 1960 ?|Dix-sept|Cinq|Neuf|Vingt-six|On parle de l'« année de l'Afrique ».
+4|Quel dirigeant congolais est assassiné en 1961 ?|Patrice Lumumba|Mobutu|Kasa-Vubu|Tshombé|Il fut Premier ministre.
+4|Quel régime de ségrégation est institutionnalisé en Afrique du Sud à partir de 1948 ?|L'apartheid|La négritude|Le panafricanisme|Le colonialisme|Il est aboli entre 1991 et 1994.
+4|Quel accord est signé à Washington en 1979 entre Israël et l'Égypte ?|Le traité de paix israélo-égyptien|Les accords d'Oslo|Le traité de Sèvres|Les accords de Genève|Il fait suite aux accords de Camp David.

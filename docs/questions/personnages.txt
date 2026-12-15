@@ -1,0 +1,255 @@
+1|Napoléon Bonaparte|1769|1821|H|Général devenu empereur des Français en 1804.|Il est battu à Waterloo et meurt à Sainte-Hélène.
+1|Louis XIV|1638|1715|H|Roi de France qui installe la cour à Versailles.|Il règne soixante-douze ans.
+1|Jeanne d'Arc|~1412|1431|H|Jeune paysanne qui délivre Orléans pendant la guerre de Cent Ans.|Elle est brûlée à Rouen.
+1|Charlemagne|~742|814|H|Roi des Francs couronné empereur à Rome en l'an 800.|Il fait fonctionner un réseau d'écoles.
+1|Jules César|-100|-44|H|Général romain qui conquiert la Gaule avant de devenir dictateur.|Il est assassiné aux ides de mars.
+1|Cléopâtre|-69|-30|M|Dernière reine d'Égypte ptolémaïque, alliée de César puis d'Antoine.|Elle se donne la mort après Actium.
+1|Christophe Colomb|1451|1506|H|Navigateur qui atteint l'Amérique en 1492 au service de l'Espagne.|Il croyait avoir atteint les Indes.
+1|Louis Pasteur|1822|1895|H|Chimiste qui met au point le vaccin contre la rage.|Il fonde l'institut qui porte son nom.
+1|Marie Curie|1867|1934|H|Physicienne et chimiste, deux fois prix Nobel.|Elle découvre le polonium et le radium.
+1|Charles de Gaulle|1890|1970|H|Chef de la France libre puis fondateur de la Ve République.|Il lance l'appel du 18 juin.
+1|Winston Churchill|1874|1965|H|Premier ministre britannique pendant la Seconde Guerre mondiale.|Il reçoit le prix Nobel de littérature en 1953.
+1|Adolf Hitler|1889|1945|H|Dictateur qui dirige l'Allemagne nazie.|Il se suicide à Berlin en 1945.
+1|Mahatma Gandhi|1869|1948|M|Dirigeant de l'indépendance indienne prônant la non-violence.|Il est assassiné en 1948.
+1|Nelson Mandela|1918|2013|M|Opposant à l'apartheid devenu président de l'Afrique du Sud.|Il passe vingt-sept ans en prison.
+1|Alexandre le Grand|-356|-323|H|Roi de Macédoine qui conquiert l'Empire perse.|Il meurt à Babylone à trente-deux ans.
+1|Gengis Khan|1162|1227|M|Chef mongol fondateur d'un immense empire.|Son empire s'étend de la Chine à la Caspienne.
+1|Léonard de Vinci|1452|1519|A|Peintre, ingénieur et savant de la Renaissance, auteur de La Joconde.|Il meurt à Amboise.
+1|Vincent van Gogh|1853|1890|A|Peintre néerlandais de « La Nuit étoilée ».|Il ne vend presque aucun tableau de son vivant.
+1|Pablo Picasso|1881|1973|A|Peintre espagnol cofondateur du cubisme, auteur de Guernica.|Il vit surtout en France.
+1|Claude Monet|1840|1926|A|Peintre impressionniste des Nymphéas.|Il vit à Giverny.
+1|Auguste Rodin|1840|1917|A|Sculpteur du Penseur et du Baiser.|Son atelier est devenu un musée à Paris.
+1|Michel-Ange|1475|1564|A|Sculpteur, peintre et architecte, auteur du David et de la Sixtine.|Il est né près d'Arezzo.
+1|Victor Hugo|1802|1885|L|Écrivain français, auteur des Misérables et de Notre-Dame de Paris.|Il s'exile sous Napoléon III.
+1|Molière|1622|1673|L|Auteur et acteur du Tartuffe et de L'Avare.|Il meurt après une représentation du Malade imaginaire.
+1|William Shakespeare|1564|1616|L|Dramaturge anglais d'Hamlet et de Roméo et Juliette.|Il écrit pour le théâtre du Globe.
+1|Jules Verne|1828|1905|L|Romancier du Tour du monde en quatre-vingts jours.|Il est le père du roman d'anticipation français.
+1|Antoine de Saint-Exupéry|1900|1944|L|Aviateur et auteur du Petit Prince.|Il disparaît en vol en 1944.
+1|Alexandre Dumas|1802|1870|L|Auteur des Trois Mousquetaires et du Comte de Monte-Cristo.|Il est petit-fils d'une esclave de Saint-Domingue.
+1|Wolfgang Amadeus Mozart|1756|1791|S|Compositeur autrichien prodige, auteur de La Flûte enchantée.|Il meurt à trente-cinq ans.
+1|Ludwig van Beethoven|1770|1827|S|Compositeur allemand devenu sourd, auteur de neuf symphonies.|Il est né à Bonn.
+1|Jean-Sébastien Bach|1685|1750|S|Compositeur baroque allemand des Concertos brandebourgeois.|Il a vingt enfants.
+1|Édith Piaf|1915|1963|S|Chanteuse française de La Vie en rose.|On l'appelait la Môme.
+1|Charlie Chaplin|1889|1977|S|Acteur et réalisateur britannique qui crée le personnage de Charlot.|Il réalise Les Temps modernes.
+1|Steven Spielberg|1946|9999|S|Réalisateur américain des Dents de la mer et d'E.T.|Il a fondé le studio DreamWorks.
+2|Louis XVI|1754|1793|H|Roi de France guillotiné pendant la Révolution.|Il avait épousé Marie-Antoinette.
+2|Robespierre|1758|1794|H|Avocat, figure des jacobins pendant la Terreur.|Il est renversé le 9 thermidor.
+2|Napoléon III|1808|1873|H|Neveu de Napoléon Ier, empereur des Français de 1852 à 1870.|Il est capturé à Sedan.
+2|Jean Jaurès|1859|1914|H|Homme politique socialiste assassiné à la veille de la Première Guerre mondiale.|Il fonde le journal L'Humanité.
+2|Georges Clemenceau|1841|1929|H|Président du Conseil surnommé le Tigre, artisan de la victoire de 1918.|Il est aussi défenseur de Dreyfus.
+2|Simone Veil|1927|2017|H|Ministre qui fait voter la loi sur l'IVG en 1975.|Elle est une rescapée d'Auschwitz.
+2|Jean Moulin|1899|1943|H|Préfet devenu chef du Conseil national de la Résistance.|Il meurt après son arrestation par la Gestapo.
+2|Henri IV|1553|1610|H|Roi de France qui signe l'édit de Nantes.|Il est assassiné par Ravaillac.
+2|François Ier|1494|1547|H|Roi de la victoire de Marignan et protecteur de Léonard de Vinci.|Il fait construire le château de Chambord.
+2|Catherine de Médicis|1519|1589|H|Reine de France et mère de trois rois, liée à la Saint-Barthélemy.|Elle est née à Florence.
+2|Richelieu|1585|1642|H|Cardinal et principal ministre de Louis XIII.|Il fonde l'Académie française.
+2|Colbert|1619|1683|H|Ministre de Louis XIV qui développe les manufactures.|Il est le grand organisateur de la marine.
+2|Voltaire|1694|1778|L|Philosophe et écrivain des Lumières, auteur de Candide.|Il intervient dans l'affaire Calas.
+2|Rousseau|1712|1778|L|Philosophe genevois du Contrat social.|Il écrit aussi Les Confessions.
+2|Diderot|1713|1784|L|Philosophe qui dirige l'Encyclopédie.|Il écrit Jacques le fataliste.
+2|Montesquieu|1689|1755|L|Auteur de L'Esprit des lois, théoricien de la séparation des pouvoirs.|Il écrit aussi les Lettres persanes.
+2|Marie-Antoinette|1755|1793|H|Reine de France d'origine autrichienne, guillotinée pendant la Révolution.|Elle est fille de Marie-Thérèse.
+2|Élisabeth Ire|1533|1603|H|Reine d'Angleterre qui bat l'Invincible Armada.|On l'appelle la Reine vierge.
+2|Henri VIII|1491|1547|H|Roi d'Angleterre qui rompt avec Rome et se marie six fois.|Il crée l'Église anglicane.
+2|Martin Luther|1483|1546|H|Moine allemand à l'origine de la Réforme protestante.|Il traduit la Bible en allemand.
+2|Galilée|1564|1642|H|Savant italien condamné pour avoir défendu l'héliocentrisme.|Il observe les lunes de Jupiter.
+2|Isaac Newton|1643|1727|H|Savant anglais de la gravitation universelle.|Il écrit les Principia.
+2|Charles Darwin|1809|1882|H|Naturaliste britannique de L'Origine des espèces.|Il voyage à bord du Beagle.
+2|Karl Marx|1818|1883|H|Philosophe et économiste auteur du Capital.|Il a écrit le Manifeste avec Engels.
+2|Bismarck|1815|1898|H|Chancelier de Prusse, artisan de l'unité allemande.|Il proclame l'Empire à Versailles.
+2|Garibaldi|1807|1882|H|Chef des Chemises rouges, héros de l'unité italienne.|Il mène l'expédition des Mille.
+2|Lénine|1870|1924|H|Chef des bolcheviks, dirigeant de la révolution russe de 1917.|Il fonde l'URSS en 1922.
+2|Staline|1878|1953|H|Dirigeant de l'URSS pendant plus de vingt ans.|Il impose collectivisation et terreur.
+2|Mao Zedong|1893|1976|M|Dirigeant communiste chinois fondateur de la République populaire.|Il lance le Grand Bond en avant.
+2|Hô Chi Minh|1890|1969|M|Dirigeant communiste vietnamien qui proclame l'indépendance en 1945.|Il mène la lutte contre la France puis les États-Unis.
+2|Atatürk|1881|1938|M|Fondateur de la Turquie moderne.|Il abolit le califat.
+2|Soliman le Magnifique|1494|1566|M|Sultan ottoman qui assiège Vienne en 1529.|Son règne est l'apogée de l'empire.
+2|Mansa Moussa|~1280|~1337|M|Empereur du Mali célèbre pour son pèlerinage à La Mecque.|Il emporte beaucoup d'or.
+2|Akbar|1542|1605|M|Empereur moghol réputé pour sa tolérance religieuse.|Il fait construire Fatehpur Sikri.
+2|Martin Luther King|1929|1968|M|Pasteur américain, leader du mouvement des droits civiques.|Il prononce « I have a dream ».
+2|Abraham Lincoln|1809|1865|M|Président américain pendant la guerre de Sécession.|Il est assassiné en 1865.
+2|George Washington|1732|1799|M|Premier président des États-Unis.|Il commande l'armée continentale.
+2|Raphaël|1483|1520|A|Peintre de la Renaissance, auteur de L'École d'Athènes.|Il meurt à trente-sept ans.
+2|Rembrandt|1606|1669|A|Peintre néerlandais de La Ronde de nuit.|Il est maître du clair-obscur.
+2|Johannes Vermeer|1632|1675|A|Peintre de Delft, auteur de La Jeune Fille à la perle.|Il laisse peu de tableaux.
+2|Eugène Delacroix|1798|1863|A|Peintre romantique de La Liberté guidant le peuple.|Il voyage au Maroc.
+2|Salvador Dalí|1904|1989|A|Peintre surréaliste espagnol des montres molles.|Il est né à Figueres.
+2|Henri Matisse|1869|1954|A|Peintre français chef de file du fauvisme.|Il réalise aussi des papiers découpés.
+2|Édouard Manet|1832|1883|A|Peintre d'Olympia et du Déjeuner sur l'herbe.|Il est proche des impressionnistes.
+2|Frida Kahlo|1907|1954|A|Peintre mexicaine célèbre pour ses autoportraits.|Elle épouse Diego Rivera.
+2|Gustave Eiffel|1832|1923|A|Ingénieur constructeur de la tour parisienne qui porte son nom.|Il travaille aussi sur la statue de la Liberté.
+2|Gustave Flaubert|1821|1880|L|Romancier de Madame Bovary.|Il est jugé pour atteinte aux mœurs.
+2|Émile Zola|1840|1902|L|Chef de file du naturalisme, auteur de J'accuse.|Il écrit les Rougon-Macquart.
+2|Honoré de Balzac|1799|1850|L|Romancier de La Comédie humaine.|Il écrit énormément et boit beaucoup de café.
+2|Charles Baudelaire|1821|1867|L|Poète des Fleurs du mal.|Il traduit Edgar Poe.
+2|Arthur Rimbaud|1854|1891|L|Poète précoce du Bateau ivre.|Il abandonne la poésie à vingt ans.
+2|Albert Camus|1913|1960|L|Écrivain de L'Étranger et de La Peste.|Il reçoit le Nobel en 1957.
+2|Jean-Paul Sartre|1905|1980|L|Philosophe et écrivain existentialiste, auteur de La Nausée.|Il refuse le prix Nobel.
+2|Simone de Beauvoir|1908|1986|L|Philosophe et romancière, auteure du Deuxième Sexe.|Elle est la compagne de Sartre.
+2|Marcel Proust|1871|1922|L|Auteur d'À la recherche du temps perdu.|La madeleine y est célèbre.
+2|Jane Austen|1775|1817|L|Romancière anglaise d'Orgueil et Préjugés.|Elle écrit sans signer.
+2|Charles Dickens|1812|1870|L|Romancier anglais d'Oliver Twist.|Il décrit la misère victorienne.
+2|Léon Tolstoï|1828|1910|L|Romancier russe de Guerre et Paix.|Il fonde une doctrine pacifiste chrétienne.
+2|Fiodor Dostoïevski|1821|1881|L|Romancier russe de Crime et Châtiment.|Il est condamné à mort puis gracié.
+2|Frédéric Chopin|1810|1849|S|Pianiste et compositeur polonais installé à Paris.|Il écrit nocturnes et polonaises.
+2|Claude Debussy|1862|1918|S|Compositeur français de Clair de lune et de La Mer.|Il renouvelle l'harmonie.
+2|Maurice Ravel|1875|1937|S|Compositeur français du Boléro.|Il orchestre Tableaux d'une exposition.
+2|Giuseppe Verdi|1813|1901|S|Compositeur italien de La Traviata.|Il est lié au Risorgimento.
+2|Richard Wagner|1813|1883|S|Compositeur allemand qui fonde le festival de Bayreuth.|Il écrit L'Anneau du Nibelung.
+2|Antonio Vivaldi|1678|1741|S|Compositeur vénitien des Quatre Saisons.|Il est surnommé le Prêtre roux.
+2|Igor Stravinsky|1882|1971|S|Compositeur russe du Sacre du printemps.|La création du Sacre provoque un scandale.
+2|Louis Armstrong|1901|1971|S|Trompettiste et chanteur de jazz de La Nouvelle-Orléans.|Il est surnommé Satchmo.
+2|Elvis Presley|1935|1977|S|Chanteur américain surnommé le King du rock'n'roll.|Il vit à Graceland.
+2|Michael Jackson|1958|2009|S|Chanteur américain de l'album Thriller.|On l'appelle le Roi de la pop.
+2|Alfred Hitchcock|1899|1980|S|Réalisateur britannique de Psychose et des Oiseaux.|Il est surnommé le maître du suspense.
+2|Stanley Kubrick|1928|1999|S|Réalisateur de 2001 l'Odyssée de l'espace et de Shining.|Il est américain mais s'installe en Angleterre.
+2|Orson Welles|1915|1985|S|Réalisateur et acteur de Citizen Kane.|Il a 25 ans à la sortie de ce film.
+2|Jean-Luc Godard|1930|2022|S|Cinéaste de la Nouvelle Vague, auteur d'À bout de souffle.|Il commence comme critique.
+3|Cicéron|-106|-43|H|Orateur et homme politique romain, adversaire de Catilina.|Il est assassiné sur ordre d'Antoine.
+3|Périclès|-495|-429|H|Stratège athénien du Ve siècle av. J.-C. dont le siècle porte le nom.|Il lance la construction du Parthénon.
+3|Auguste|-63|14|H|Premier empereur romain, fils adoptif de César.|Il fonde le Principat.
+3|Constantin|272|337|H|Empereur romain qui favorise le christianisme et fonde une nouvelle capitale sur le Bosphore.|Il règne de 306 à 337.
+3|Justinien|482|565|H|Empereur byzantin, auteur d'un grand code juridique.|Il fait bâtir Sainte-Sophie.
+3|Clovis|~466|511|H|Roi des Francs baptisé à Reims.|Il fonde la dynastie mérovingienne.
+3|Hugues Capet|~941|996|H|Premier roi de la dynastie capétienne.|Il est élu en 987.
+3|Philippe Auguste|1165|1223|H|Roi de France vainqueur à Bouvines.|Il fait construire le premier Louvre.
+3|Saint Louis|1214|1270|H|Roi de France mort lors d'une croisade à Tunis.|Il rend la justice sous un chêne.
+3|Philippe le Bel|1268|1314|H|Roi de France qui s'oppose au pape et supprime l'ordre du Temple.|Il siège avec ses légistes.
+3|Guillaume le Conquérant|1028|1087|H|Duc de Normandie vainqueur à Hastings.|Il devient roi d'Angleterre.
+3|Aliénor d'Aquitaine|1122|1204|H|Duchesse qui fut reine de France puis d'Angleterre.|Elle épouse Louis VII puis Henri Plantagenêt.
+3|Mazarin|1602|1661|H|Cardinal qui gouverne pendant la minorité de Louis XIV.|Il affronte la Fronde.
+3|Pierre le Grand|1672|1725|H|Tsar qui fonde Saint-Pétersbourg.|Il occidentalise la Russie.
+3|Catherine II|1729|1796|H|Impératrice de Russie qui correspond avec Voltaire.|Elle est d'origine allemande.
+3|Frédéric II|1712|1786|H|Roi de Prusse, souverain éclairé et chef de guerre.|Il accueille Voltaire à Potsdam.
+3|Metternich|1773|1859|H|Chancelier autrichien du congrès de Vienne.|Il défend l'ordre conservateur.
+3|Lamartine|1790|1869|L|Poète romantique de Méditations poétiques, ministre en 1848.|Il est ministre des Affaires étrangères de la IIe République.
+3|Cavour|1810|1861|H|Premier ministre piémontais artisan de l'unité italienne.|Il s'appuie sur Napoléon III.
+3|Jules Ferry|1832|1893|H|Ministre qui rend l'école gratuite, laïque et obligatoire.|Il mène aussi une politique coloniale.
+3|Léon Blum|1872|1950|H|Chef du gouvernement du Front populaire.|Il est déporté pendant la guerre.
+3|Philippe Pétain|1856|1951|H|Maréchal vainqueur de Verdun devenu chef de l'État français en 1940.|Il est condamné en 1945.
+3|Pierre Mendès France|1907|1982|H|Président du Conseil qui met fin à la guerre d'Indochine.|Il est une référence morale à gauche.
+3|Mikhaïl Gorbatchev|1931|2022|H|Dernier dirigeant de l'URSS, initiateur de la perestroïka.|Il reçoit le prix Nobel de la paix en 1990.
+3|Konrad Adenauer|1876|1967|H|Premier chancelier de la République fédérale d'Allemagne.|Il signe le traité de l'Élysée avec de Gaulle.
+3|Robert Schuman|1886|1963|H|Ministre français initiateur de la CECA.|Il lance l'idée en 1950.
+3|Jean Monnet|1888|1979|H|Haut fonctionnaire inspirateur de la construction européenne.|Il est le premier président de la CECA.
+3|Fidel Castro|1926|2016|M|Dirigeant de Cuba après la révolution de 1959.|Il affronte les États-Unis pendant la crise des missiles.
+3|Simón Bolívar|1783|1830|M|Libérateur de plusieurs pays d'Amérique du Sud.|Il rêve d'une Grande Colombie.
+3|Toussaint Louverture|1743|1803|M|Chef de la révolution haïtienne.|Il meurt en captivité en France.
+3|Sun Yat-sen|1866|1925|M|Fondateur de la République de Chine.|Il fonde le Guomindang.
+3|Gamal Abdel Nasser|1918|1970|M|Président égyptien qui nationalise le canal de Suez.|Il devient un leader du panarabisme.
+3|Kwame Nkrumah|1909|1972|M|Premier dirigeant du Ghana indépendant.|Il est une figure du panafricanisme.
+3|Ménélik II|1844|1913|M|Empereur d'Éthiopie vainqueur des Italiens à Adoua.|Il fonde Addis-Abeba.
+3|Chaka|1787|1828|M|Chef du royaume zoulou.|Il réorganise son armée.
+3|Tamerlan|1336|1405|M|Conquérant d'Asie centrale dont la capitale est Samarcande.|Il se dit descendant de Gengis Khan.
+3|Mehmed II|1432|1481|M|Sultan ottoman qui prend Constantinople en 1453.|On l'appelle le Conquérant.
+3|Saladin|1137|1193|M|Sultan qui reprend Jérusalem aux croisés.|Il affronte Richard Cœur de Lion.
+3|Zheng He|1371|1433|M|Amiral chinois qui dirige de grandes expéditions maritimes.|Il est d'origine musulmane.
+3|Giotto|~1267|1337|A|Peintre florentin considéré comme précurseur de la Renaissance.|Il décore la chapelle des Scrovegni.
+3|Botticelli|1445|1510|A|Peintre florentin de La Naissance de Vénus.|Il travaille pour les Médicis.
+3|Albrecht Dürer|1471|1528|A|Peintre et graveur allemand de la Renaissance.|Il est de Nuremberg.
+3|Jérôme Bosch|1450|1516|A|Peintre néerlandais du Jardin des délices.|Ses visions sont fantastiques.
+3|Rubens|1577|1640|A|Peintre baroque flamand.|Il est aussi diplomate.
+3|Le Caravage|1571|1610|A|Peintre italien du clair-obscur dramatique.|Il fuit Rome après un meurtre.
+3|Diego Vélasquez|1599|1660|A|Peintre de la cour de Philippe IV, auteur des Ménines.|Il est espagnol.
+3|Francisco de Goya|1746|1828|A|Peintre espagnol des Désastres de la guerre.|Il devient sourd.
+3|Jacques-Louis David|1748|1825|A|Peintre néoclassique du Sacre de Napoléon.|Il vote la mort du roi.
+3|Auguste Renoir|1841|1919|A|Peintre impressionniste du Bal du moulin de la Galette.|Il peint des scènes de vie parisienne.
+3|Edgar Degas|1834|1917|A|Peintre et sculpteur de danseuses.|Il est proche des impressionnistes.
+3|Paul Cézanne|1839|1906|A|Peintre provençal de la montagne Sainte-Victoire.|Il influence le cubisme.
+3|Paul Gauguin|1848|1903|A|Peintre parti pour Tahiti.|Il est associé au synthétisme.
+3|Gustav Klimt|1862|1918|A|Peintre viennois du Baiser.|Il utilise la feuille d'or.
+3|Wassily Kandinsky|1866|1944|A|Pionnier de la peinture abstraite.|Il enseigne au Bauhaus.
+3|Piet Mondrian|1872|1944|A|Peintre néerlandais de compositions en rouge, jaune et bleu.|Il est lié à De Stijl.
+3|Marc Chagall|1887|1985|A|Peintre d'origine biélorusse aux scènes oniriques.|Il décore le plafond de l'Opéra Garnier.
+3|Le Corbusier|1887|1965|A|Architecte suisse-français de la Villa Savoye.|Il conçoit la Cité radieuse.
+3|Antoni Gaudí|1852|1926|A|Architecte catalan de la Sagrada Família.|Il meurt renversé par un tramway.
+3|Andy Warhol|1928|1987|A|Figure du pop art, auteur de portraits de Marilyn.|Il dirige la Factory.
+3|Miguel de Cervantès|1547|1616|L|Écrivain espagnol de Don Quichotte.|Il est blessé à Lépante.
+3|Dante|1265|1321|L|Poète florentin de La Divine Comédie.|Il est exilé de Florence.
+3|Goethe|1749|1832|L|Écrivain allemand de Faust et des Souffrances du jeune Werther.|Il vit à Weimar.
+3|Jean Racine|1639|1699|L|Dramaturge classique de Phèdre.|Il est lié à Port-Royal.
+3|Pierre Corneille|1606|1684|L|Auteur du Cid.|Il est né à Rouen.
+3|Jean de La Fontaine|1621|1695|L|Auteur de fables célèbres.|Il s'inspire d'Ésope.
+3|Stendhal|1783|1842|L|Auteur du Rouge et le Noir.|Il s'appelle en réalité Henri Beyle.
+3|Guy de Maupassant|1850|1893|L|Nouvelliste de Boule de suif et romancier de Bel-Ami.|Il est élève de Flaubert.
+3|Paul Verlaine|1844|1896|L|Poète des Poèmes saturniens.|Il tire sur Rimbaud.
+3|Stéphane Mallarmé|1842|1898|L|Poète symboliste de L'Après-midi d'un faune.|Il reçoit ses amis le mardi.
+3|Guillaume Apollinaire|1880|1918|L|Poète d'Alcools et des Calligrammes.|Il invente le mot surréalisme.
+3|Marguerite Yourcenar|1903|1987|L|Première femme élue à l'Académie française.|Elle écrit Mémoires d'Hadrien.
+3|Franz Kafka|1883|1924|L|Écrivain de langue allemande du Procès.|Il a demandé que ses manuscrits soient détruits.
+3|James Joyce|1882|1941|L|Écrivain irlandais d'Ulysse.|Il vit longtemps loin de Dublin.
+3|Gabriel García Márquez|1927|2014|L|Romancier colombien de Cent ans de solitude.|Il reçoit le Nobel en 1982.
+3|Jorge Luis Borges|1899|1986|L|Écrivain argentin de Fictions.|Il devient aveugle.
+3|George Orwell|1903|1950|L|Auteur de 1984 et de La Ferme des animaux.|Il combat en Espagne.
+3|Franz Liszt|1811|1886|S|Compositeur et pianiste virtuose hongrois.|Il crée le poème symphonique.
+3|Hector Berlioz|1803|1869|S|Compositeur français de la Symphonie fantastique.|Il est aussi critique musical.
+3|Georges Bizet|1838|1875|S|Compositeur de Carmen.|Il meurt peu après la création.
+3|Pyotr Ilyich Tchaïkovski|1840|1893|S|Compositeur russe du Lac des cygnes.|Il écrit aussi Casse-noisette.
+3|Giacomo Puccini|1858|1924|S|Compositeur italien de La Bohème et de Tosca.|Il laisse Turandot inachevé.
+3|Frank Sinatra|1915|1998|S|Chanteur américain surnommé The Voice.|Il chante My Way.
+3|Duke Ellington|1899|1974|S|Pianiste, compositeur et chef d'orchestre de jazz.|Il dirige un grand orchestre.
+3|Miles Davis|1926|1991|S|Trompettiste de jazz, auteur de Kind of Blue.|Il est une figure du jazz modal.
+3|Jacques Brel|1929|1978|S|Chanteur belge de Ne me quitte pas.|Il quitte la scène pour voyager.
+3|Georges Brassens|1921|1981|S|Chanteur sétois à la guitare et aux textes anarchistes.|Il est né à Sète.
+3|Serge Gainsbourg|1928|1991|S|Auteur-compositeur de Je t'aime moi non plus.|Il est aussi peintre à ses débuts.
+3|Charles Aznavour|1924|2018|S|Chanteur français d'origine arménienne de La Bohème.|Il joue aussi au cinéma.
+3|François Truffaut|1932|1984|S|Réalisateur des Quatre Cents Coups.|Il crée le personnage d'Antoine Doinel.
+3|Akira Kurosawa|1910|1998|S|Réalisateur japonais des Sept Samouraïs.|Il influence Hollywood.
+3|Federico Fellini|1920|1993|S|Réalisateur italien de La Dolce Vita.|Il est aussi l'auteur de 8½.
+3|Ingmar Bergman|1918|2007|S|Réalisateur suédois du Septième Sceau.|Il tourne souvent sur l'île de Fårö.
+3|Georges Méliès|1861|1938|S|Pionnier des effets spéciaux, auteur du Voyage dans la Lune.|Il était prestidigitateur.
+4|Hammourabi|~-1810|~-1750|M|Roi de Babylone auteur d'un célèbre code de lois.|Son code est gravé sur une stèle.
+4|Ramsès II|-1303|-1213|M|Pharaon vainqueur à Qadesh, bâtisseur d'Abou Simbel.|Il règne plus de soixante ans.
+4|Khéops|~-2600|~-2560|M|Pharaon commanditaire de la Grande Pyramide.|Il appartient à la IVe dynastie.
+4|Léonidas|~-540|-480|H|Roi de Sparte mort aux Thermopyles.|Il commande trois cents Spartiates.
+4|Thémistocle|-524|-459|H|Stratège athénien vainqueur à Salamine.|Il est ensuite exilé.
+4|Hannibal|-247|-183|H|Général carthaginois qui traverse les Alpes.|Il est vaincu à Zama.
+4|Vercingétorix|~-82|-46|H|Chef arverne vaincu à Alésia.|Il est exécuté à Rome.
+4|Attila|~406|453|H|Roi des Huns, surnommé le fléau de Dieu.|Il est battu aux Champs catalauniques.
+4|Théodose Ier|347|395|H|Dernier empereur à régner sur tout l'Empire romain.|Il fait du christianisme la religion d'État.
+4|Pépin le Bref|~714|768|H|Premier roi carolingien.|Il est le père de Charlemagne.
+4|Charles Martel|~688|741|H|Maire du palais vainqueur à Poitiers en 732.|Il est le grand-père de Charlemagne.
+4|Urbain II|~1042|1099|H|Pape qui lance l'appel de Clermont en 1095.|Il appelle à la première croisade.
+4|Richard Cœur de Lion|1157|1199|H|Roi d'Angleterre croisé, adversaire de Saladin.|Il est fils d'Aliénor d'Aquitaine.
+4|Philippe II d'Espagne|1527|1598|H|Roi d'Espagne de l'Invincible Armada.|Il fait bâtir l'Escurial.
+4|Gustave II Adolphe|1594|1632|H|Roi de Suède mort à Lützen pendant la guerre de Trente Ans.|Il est surnommé le Lion du Nord.
+4|Marie-Thérèse d'Autriche|1717|1780|H|Souveraine des Habsbourg, mère de Marie-Antoinette.|Elle règne quarante ans.
+4|Lord Nelson|1758|1805|H|Amiral britannique vainqueur à Trafalgar.|Il est tué pendant la bataille.
+4|Talleyrand|1754|1838|H|Diplomate habile sous plusieurs régimes, du congrès de Vienne.|Il est évêque puis ministre.
+4|Victor Schœlcher|1804|1893|H|Homme politique à l'origine de l'abolition définitive de l'esclavage en 1848.|Il est sous-secrétaire d'État.
+4|Alfred Dreyfus|1859|1935|H|Capitaine injustement condamné, réhabilité en 1906.|Il est défendu par Zola.
+4|Abd el-Kader|1808|1883|M|Émir qui résiste à la conquête française de l'Algérie.|Il est exilé en Syrie.
+4|Samori Touré|1830|1900|M|Chef qui résiste à la colonisation française en Afrique de l'Ouest.|Il est capturé en 1898.
+4|Patrice Lumumba|1925|1961|M|Premier Premier ministre du Congo indépendant.|Il est assassiné.
+4|Hayao Miyazaki|1941|9999|S|Réalisateur japonais du Voyage de Chihiro.|Il cofonde le studio Ghibli.
+4|Sergueï Eisenstein|1898|1948|S|Réalisateur du Cuirassé Potemkine.|Il est un pionnier du montage.
+4|Fritz Lang|1890|1976|S|Réalisateur de Metropolis et de M le maudit.|Il quitte l'Allemagne nazie.
+4|Jean Renoir|1894|1979|S|Réalisateur de La Grande Illusion.|Il est le fils d'un peintre impressionniste.
+4|Claudio Monteverdi|1567|1643|S|Compositeur italien d'Orfeo.|Il est un pionnier de l'opéra.
+4|Jean-Philippe Rameau|1683|1764|S|Compositeur français des Indes galantes.|Il écrit un traité d'harmonie.
+4|Jean-Baptiste Lully|1632|1687|S|Surintendant de la musique de Louis XIV.|Il invente la tragédie lyrique.
+4|Olivier Messiaen|1908|1992|S|Compositeur du Quatuor pour la fin du temps.|Il s'inspire du chant des oiseaux.
+4|Erik Satie|1866|1925|S|Compositeur français des Gymnopédies.|Il est excentrique.
+4|Camille Saint-Saëns|1835|1921|S|Compositeur du Carnaval des animaux.|Il est aussi pianiste et organiste.
+4|Johannes Brahms|1833|1897|S|Compositeur allemand d'Un Requiem allemand.|Il est proche de Clara Schumann.
+4|Gustav Mahler|1860|1911|S|Compositeur et chef d'orchestre autrichien de neuf symphonies.|Il dirige l'Opéra de Vienne.
+4|Claude Lorrain|1600|1682|A|Peintre français de paysages lumineux, installé à Rome.|Il vit à Rome.
+4|Nicolas Poussin|1594|1665|A|Peintre classique français vivant à Rome.|Il est un modèle du classicisme.
+4|Georges de La Tour|1593|1652|A|Peintre lorrain des scènes éclairées à la bougie.|Il est redécouvert au XXe siècle.
+4|Antoine Watteau|1684|1721|A|Peintre de L'Embarquement pour Cythère.|Il meurt à trente-six ans.
+4|Jean-Honoré Fragonard|1732|1806|A|Peintre rococo de L'Escarpolette.|Il est né à Grasse.
+4|Ingres|1780|1867|A|Peintre néoclassique de La Grande Odalisque.|Il est élève de David.
+4|Camille Claudel|1864|1943|A|Sculptrice française, élève de Rodin.|Elle est internée trente ans.
+4|Alberto Giacometti|1901|1966|A|Sculpteur suisse aux figures filiformes.|Il est aussi peintre.
+4|Constantin Brancusi|1876|1957|A|Sculpteur roumain de L'Oiseau dans l'espace.|Il épure les formes.
+4|Eugène Ionesco|1909|1994|L|Dramaturge de La Cantatrice chauve.|Il est d'origine roumaine.
+4|Samuel Beckett|1906|1989|L|Auteur d'En attendant Godot.|Il écrit en anglais et en français.
+4|Marguerite Duras|1914|1996|L|Auteure de L'Amant, prix Goncourt 1984.|Elle écrit aussi des scénarios.
+4|Romain Gary|1914|1980|L|Écrivain qui a obtenu deux Goncourt sous deux noms.|Il est aussi diplomate.
+4|Primo Levi|1919|1987|L|Écrivain italien, auteur de Si c'est un homme.|Il est un rescapé d'Auschwitz.
+4|Aimé Césaire|1913|2008|L|Poète martiniquais du Cahier d'un retour au pays natal.|Il est cofondateur de la négritude.
+4|Léopold Sédar Senghor|1906|2001|L|Poète et premier président du Sénégal.|Il entre à l'Académie française.
+4|Pablo Neruda|1904|1973|L|Poète chilien prix Nobel 1971.|Il écrit Vingt poèmes d'amour.
+4|Raymond Queneau|1903|1976|L|Écrivain de Zazie dans le métro, cofondateur de l'Oulipo.|Il écrit aussi des Exercices de style.
+4|Georges Perec|1936|1982|L|Auteur de La Vie mode d'emploi et d'un roman sans la lettre e.|Il est membre de l'Oulipo.
+4|Boris Pasternak|1890|1960|L|Auteur du Docteur Jivago.|Il refuse le Nobel sous la pression.

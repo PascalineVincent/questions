@@ -1,0 +1,112 @@
+body::before,body::after{content:"";position:fixed;width:480px;height:480px;border-radius:50%;filter:blur(110px);opacity:.28;z-index:-1;pointer-events:none}
+body::before{background:#2563eb;top:-160px;left:-140px;animation:derive 14s ease-in-out infinite alternate}
+body::after{background:#06b6d4;bottom:-200px;right:-160px;animation:derive 18s ease-in-out infinite alternate-reverse}
+.entete{display:flex;align-items:center;justify-content:center;gap:.9rem;margin:.5rem 0 1.3rem}
+.entete svg{width:58px;height:58px;filter:drop-shadow(0 0 14px #3b82f688);transition:transform 1s}
+.entete:hover svg{transform:rotate(360deg)}
+.entete .titre{font-size:2.3rem;font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1}
+.entete .titre span{background:linear-gradient(90deg,#60a5fa,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.entete p{margin:.25rem 0 0;color:#9fb4da;font-size:.9rem}
+
+#jeu{max-width:720px;margin:0 auto}
+#jeu button{border:1px solid #2c4a8c;background:#13285c99;color:#e6eeff;border-radius:999px;padding:.45rem 1rem;transition:transform .15s,box-shadow .2s,background .2s,border-color .2s}
+#jeu button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 8px 22px #3b82f655;border-color:#60a5fa}
+#jeu button:focus-visible,#jeu summary:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}
+#jeu button.actif{background:linear-gradient(135deg,#3b82f6,#1d4ed8);color:#fff;border-color:transparent;box-shadow:0 6px 18px #2563eb66}
+#jeu .barre{display:flex;flex-direction:column;align-items:center;gap:.7rem}
+#jeu .modes{display:flex;flex-wrap:wrap;justify-content:center;gap:.2rem;background:#0b1a40cc;border:1px solid #1e3672;border-radius:26px;padding:.3rem}
+#jeu .modes button:not(.actif){border-color:transparent;background:transparent;color:#b8caf0}
+#jeu .niveaux{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem}
+#jeu .niveaux button{font-size:.82rem;padding:.25rem .8rem;background:transparent;color:#8ea4cf}
+#jeu .niveaux button.coche{background:#1d3a7e;border-color:#60a5fa;color:#fff}
+#jeu .niveaux button.coche::before{content:"✓ "}
+
+#jeu .plateau{display:flex;align-items:center;justify-content:center;gap:1.3rem;flex-wrap:wrap;margin:1.2rem 0}
+#jeu .roue{width:120px;height:120px;filter:drop-shadow(0 0 18px #3b82f666)}
+#jeu .roue path{stroke:#07122b;stroke-width:3;transform-origin:65px 65px}
+#jeu .roue path.nouveau{animation:part .8s cubic-bezier(.3,1.6,.5,1)}
+#jeu .legende{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem;max-width:500px}
+#jeu .cam{display:inline-block;padding:.25rem .75rem;border-radius:999px;border:2px solid;font-size:.82rem;transition:background .3s}
+
+#jeu .carte{--cat:#3b82f6;position:relative;overflow:hidden;background:linear-gradient(165deg,#142a63ee,#0c1c47ee);border:1px solid #274489;border-radius:24px;padding:1.6rem;box-shadow:0 24px 60px #0009,inset 0 1px 0 #ffffff14}
+#jeu .carte::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,var(--cat),#ffffff88,var(--cat));background-size:200% 100%;animation:brille 4s linear infinite}
+#jeu .carte.entree{animation:entree .5s cubic-bezier(.2,.9,.3,1.2)}
+#jeu .tete{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;font-size:.8rem}
+#jeu .badge-cat{background:var(--cat);color:#fff;border-radius:999px;padding:.2rem .8rem;font-weight:600}
+#jeu .diff{display:flex;gap:.5rem;color:#9fb4da}
+#jeu .points{color:#facc15;letter-spacing:2px}
+#jeu .question{font-size:1.4rem;line-height:1.35;font-weight:650;margin:1rem 0 .3rem}
+#jeu .choix{margin-top:1.1rem}
+#jeu .choix button{display:flex;align-items:center;gap:.8rem;width:100%;text-align:left;border-radius:14px;padding:.75rem .9rem;margin:.55rem 0}
+#jeu .choix button::before{content:attr(data-n);flex:none;display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:8px;background:#07122b;border:1px solid #35569f;color:#93c5fd;font-size:.85rem;font-weight:700}
+#jeu .choix button:hover:not(:disabled){transform:translateX(6px)}
+#jeu .carte.entree .choix button{animation:glisse .35s ease-out backwards}
+#jeu .choix button:nth-child(2){animation-delay:.08s}
+#jeu .choix button:nth-child(3){animation-delay:.16s}
+#jeu .choix button:nth-child(4){animation-delay:.24s}
+#jeu .choix button:disabled{opacity:.5}
+#jeu .choix button.juste{opacity:1;background:linear-gradient(90deg,#166534,#14532d);border-color:#4ade80;box-shadow:0 0 22px #22c55e55;animation:bond .5s}
+#jeu .choix button.faux{opacity:1;background:linear-gradient(90deg,#991b1b,#7f1d1d);border-color:#f87171;animation:secoue .45s}
+#jeu .choix button.juste::before{content:"✓";background:#4ade80;color:#052e16;border-color:transparent}
+#jeu .choix button.faux::before{content:"✕";background:#f87171;color:#450a0a;border-color:transparent}
+#jeu .explication{background:#16306b;border-left:5px solid #60a5fa;border-radius:12px;padding:.85rem 1rem;margin:1rem 0;animation:glisse .4s}
+#jeu .explication.ok{border-color:#4ade80}
+#jeu .explication.ko{border-color:#f87171}
+
+#jeu .de{text-align:center;padding:3rem 1rem}
+#jeu .de span{display:inline-block;font-size:4rem;filter:drop-shadow(0 0 20px #60a5fa);animation:tourne .9s ease-in-out}
+#jeu .de div{font-size:1.4rem;font-weight:700;margin-top:.5rem}
+#jeu .tuiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.6rem;margin-top:1.2rem}
+#jeu .tuile{background:#0f2150aa;border:1px solid #1e3672;border-radius:16px;padding:.7rem;text-align:center}
+#jeu .valeur{font-size:1.4rem;font-weight:800;color:#fff}
+#jeu .nom,#jeu .aide{font-size:.78rem;color:#9fb4da}
+#jeu .aide{text-align:center;margin-top:.5rem}
+#jeu .progres{height:8px;background:#1b3470;border-radius:99px;overflow:hidden;margin-top:.8rem}
+#jeu .progres i{display:block;height:100%;background:linear-gradient(90deg,#2563eb,#22d3ee);transition:width .6s}
+#jeu .bilan{margin-top:1rem;overflow-x:auto;background:#0f2150aa;border:1px solid #1e3672;border-radius:16px;padding:.7rem 1rem}
+#jeu .bilan summary{cursor:pointer;font-weight:600;color:#e6eeff}
+#jeu .bilan table{width:100%;font-size:.82rem;margin-top:.6rem}
+#jeu .bilan td{padding:.35rem .3rem;border-bottom:1px solid #24407f}
+.confetti{position:fixed;top:-12px;width:9px;height:14px;z-index:99;pointer-events:none;animation:chute 2.6s linear forwards}
+
+
+#jeu .cartes-chrono{display:grid;gap:.6rem;margin-top:1rem}
+#jeu .cartes-chrono button.carte-chrono{display:grid;grid-template-columns:2rem 1fr;column-gap:.8rem;align-items:center;text-align:left;border-radius:14px;padding:.75rem .9rem;border-left:6px solid var(--cat)}
+#jeu .carte-chrono .num{grid-row:1;display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:8px;background:#07122b;border:1px solid #35569f;color:#93c5fd;font-size:.85rem;font-weight:700}
+#jeu .carte-chrono .titre-ev{font-weight:600}
+#jeu .carte-chrono .date-ev{grid-column:2;color:#facc15;font-weight:700;margin-top:.2rem}
+#jeu .carte-chrono .detail-ev{grid-column:2;font-size:.82rem;color:#9fb4da}
+#jeu .carte-chrono.posee{opacity:1;background:linear-gradient(90deg,#166534,#14532d);border-color:#4ade80;border-left-color:#4ade80}
+#jeu .carte-chrono.posee .num{background:#4ade80;color:#052e16;border-color:transparent}
+#jeu .carte-chrono.secoue{animation:secoue .45s;border-color:#f87171}
+#jeu .carte-chrono:disabled{opacity:1}
+#jeu .barre+.legende{margin:.9rem auto 0}
+#jeu .legende+.modes{margin:.7rem auto 0;width:fit-content;max-width:100%}
+#jeu .modes button.coche{background:#1d3a7e;border-color:#60a5fa;color:#fff}
+#jeu .modes button.coche::before{content:"✓ "}
+#jeu .frise-zone{overflow-x:auto;margin:.8rem 0;border:1px solid #1e3672;border-radius:16px;background:#07122baa;scrollbar-color:#3b82f6 #0b1a40}
+#jeu .frise-zone:focus-visible{outline:3px solid #60a5fa}
+#jeu .frise{position:relative}
+#jeu .frise .axe{position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;background:linear-gradient(90deg,#1e3a8a,#60a5fa,#1e3a8a);border-radius:4px}
+#jeu .frise .pt{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;border:2px solid #07122b;z-index:2}
+#jeu .frise .tige{position:absolute;width:2px;margin-left:-1px;opacity:.7}
+#jeu .frise button.fiche{position:absolute;width:150px;margin-left:-75px;border-radius:12px;border-width:2px;padding:.35rem .5rem;text-align:left;line-height:1.2;display:flex;flex-direction:column;gap:.15rem;z-index:3}
+#jeu .fiche .d{font-size:.75rem;font-weight:700;color:#facc15}
+#jeu .fiche .t{font-size:.8rem}
+#jeu .fiche.masque .d,#jeu .fiche.masque .t{color:#8ea4cf}
+#jeu .fiche.masque{border-style:dashed}
+#jeu .fiche.choisi{background:#1d4ed8;box-shadow:0 0 18px #3b82f6aa}
+#jeu .frise-det{margin-top:.8rem;padding:1rem 1.2rem}
+#jeu .frise-det .question{font-size:1.15rem;margin:.6rem 0 .2rem}
+@keyframes entree{from{opacity:0;transform:translateY(28px) scale(.95)}}
+@keyframes glisse{from{opacity:0;transform:translateX(-18px)}}
+@keyframes bond{40%{transform:scale(1.04)}}
+@keyframes secoue{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+@keyframes part{from{transform:scale(0) rotate(-90deg)}}
+@keyframes tourne{to{transform:rotate(720deg)}}
+@keyframes chute{to{transform:translateY(105vh) rotate(720deg)}}
+@keyframes brille{to{background-position:-200% 0}}
+@keyframes derive{to{transform:translate(120px,90px)}}
+@media (max-width:480px){#jeu .carte{padding:1.1rem}#jeu .question{font-size:1.15rem}.entete .titre{font-size:1.9rem}}
+@media (hover:none){#jeu .aide{display:none}}
+@media (prefers-reduced-motion:reduce){body::before,body::after,.entete svg,#jeu *,#jeu *::before{animation:none!important;transition:none!important}.confetti{display:none}}

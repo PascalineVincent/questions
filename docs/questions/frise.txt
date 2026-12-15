@@ -1,0 +1,325 @@
+~-3300|3|Apparition de l'écriture cunéiforme à Sumer|Les premières tablettes d'Uruk servent à compter et à gérer les stocks.|M
+~-2560|2|Construction de la pyramide de Khéops à Gizeh|Tombeau du pharaon de la IVe dynastie, la plus haute pyramide d'Égypte.|M
+~-1750|3|Code de Hammourabi|Roi de Babylone : l'une des plus anciennes compilations de lois connues.|M
+~-1274|4|Bataille de Qadesh|Ramsès II affronte les Hittites, puis signe un traité de paix.|M
+~-1200|3|Effondrement des royaumes de l'âge du bronze|Les « peuples de la mer » sont associés à la chute de plusieurs États.|M
+-776|3|Premiers Jeux olympiques antiques|Date traditionnelle des premiers jeux en l'honneur de Zeus.|E
+-753|2|Fondation légendaire de Rome|Date traditionnelle de la fondation de la ville par Romulus.|E
+-594|4|Réformes de Solon à Athènes|Abolition de l'esclavage pour dettes.|E
+-551|4|Naissance de Confucius|Penseur chinois dont l'enseignement marque durablement l'Asie de l'Est.|M
+-509|2|Début de la République romaine|Selon la tradition, chute du dernier roi, Tarquin le Superbe.|E
+-508|3|Réformes de Clisthène|Elles fondent la démocratie athénienne.|E
+-490|2|Bataille de Marathon|Les Athéniens battent les Perses lors de la première guerre médique.|E
+-480|2|Bataille de Salamine|La flotte grecque l'emporte sur celle de Xerxès.|E
+-431|3|Début de la guerre du Péloponnèse|Athènes et ses alliés affrontent Sparte et les siens.|E
+-399|3|Procès et mort de Socrate|Condamné à boire la ciguë.|E
+-336|3|Avènement d'Alexandre le Grand|Il devient roi de Macédoine à vingt ans.|E
+-331|4|Bataille de Gaugamèles|Alexandre bat le roi perse Darius III.|M
+-323|2|Mort d'Alexandre le Grand|Il meurt à Babylone ; son empire est partagé entre ses généraux.|M
+-264|3|Début de la première guerre punique|Rome et Carthage s'affrontent pour la Sicile.|E
+-221|3|Unification de la Chine par Qin Shi Huangdi|Naissance de l'empire chinois.|M
+-216|3|Bataille de Cannes|Victoire écrasante d'Hannibal sur les Romains.|E
+-202|3|Bataille de Zama|Scipion l'Africain bat Hannibal.|E
+-202|4|Liu Bang devient empereur : début des Han|Dynastie qui règne plus de quatre siècles sur la Chine.|M
+-146|3|Destruction de Carthage|Rome détruit aussi Corinthe la même année.|E
+-133|4|Tribunat de Tiberius Gracchus|Début de la crise des Gracques autour de la réforme agraire.|E
+-73|3|Révolte de Spartacus|Insurrection d'esclaves, écrasée par Crassus en 71.|E
+-58|2|Début de la guerre des Gaules|César commence la conquête de la Gaule.|E
+-52|1|Bataille d'Alésia|Vercingétorix se rend à César.|E
+-49|3|César franchit le Rubicon|Début de la guerre civile contre Pompée.|E
+-44|1|Assassinat de Jules César|Aux ides de mars, en plein Sénat.|E
+-31|2|Bataille d'Actium|Octave bat Antoine et Cléopâtre.|E
+-27|2|Octave devient Auguste|Début de l'Empire romain.|E
+79|1|Éruption du Vésuve|Pompéi et Herculanum sont ensevelies.|E
+80|3|Inauguration du Colisée|Sous l'empereur Titus.|E
+117|4|Extension maximale de l'Empire romain|Sous Trajan, puis Hadrien consolide les frontières.|E
+212|3|Édit de Caracalla|La citoyenneté romaine est étendue à presque tous les hommes libres.|E
+313|2|Édit de Milan|Constantin et Licinius accordent la liberté de culte aux chrétiens.|E
+325|3|Concile de Nicée|Premier concile œcuménique, convoqué par Constantin.|E
+330|3|Fondation de Constantinople|Constantin inaugure sa nouvelle capitale sur le Bosphore.|E
+380|3|Édit de Thessalonique|Le christianisme devient religion officielle de l'Empire.|E
+395|3|Partage définitif de l'Empire romain|À la mort de Théodose, en Orient et Occident.|E
+410|3|Sac de Rome par Alaric|Les Wisigoths prennent la ville.|E
+451|3|Bataille des champs Catalauniques|Aétius et ses alliés arrêtent Attila.|E
+476|1|Chute de l'Empire romain d'Occident|Odoacre dépose Romulus Augustule.|E
+481|3|Avènement de Clovis|Il devient roi des Francs saliens.|E
+~496|2|Baptême de Clovis|Traditionnellement fixé à Noël 496 à Reims.|E
+622|2|L'Hégire|Mahomet part de La Mecque pour Médine : début du calendrier musulman.|M
+632|3|Mort de Mahomet|Début des grandes conquêtes arabes.|M
+711|3|Début de la conquête arabe de l'Espagne|Victoire sur les Wisigoths au Guadalete.|E
+732|1|Bataille de Poitiers de Charles Martel|Les Francs arrêtent une armée arabo-berbère.|E
+751|3|Pépin le Bref devient roi des Francs|Début de la dynastie carolingienne.|E
+762|3|Fondation de Bagdad|Capitale des califes abbassides.|M
+800|1|Couronnement de Charlemagne|Il est sacré empereur à Rome par le pape Léon III.|E
+843|2|Traité de Verdun|Partage de l'empire carolingien entre les petits-fils de Charlemagne.|E
+911|3|Traité de Saint-Clair-sur-Epte|Charles le Simple cède la future Normandie à Rollon.|E
+962|3|Couronnement d'Otton Ier|Naissance du Saint-Empire romain germanique.|E
+987|2|Hugues Capet devient roi des Francs|Début de la dynastie capétienne.|E
+~1000|4|Leif Erikson atteint l'Amérique du Nord|Les Vikings abordent le Vinland.|M
+1054|3|Schisme d'Orient|Rupture entre l'Église de Rome et celle de Constantinople.|E
+1066|1|Bataille d'Hastings|Guillaume le Conquérant devient roi d'Angleterre.|E
+1095|2|Appel à la croisade à Clermont|Le pape Urbain II lance la première croisade.|E
+1099|3|Prise de Jérusalem par les croisés|Fin de la première croisade.|E
+1122|4|Concordat de Worms|Fin de la querelle des Investitures.|E
+1180|3|Avènement de Philippe Auguste|Il agrandit fortement le domaine royal.|E
+1187|3|Bataille de Hattin|Saladin bat les croisés puis reprend Jérusalem.|E
+1204|3|Prise de Constantinople par les croisés|Détournement de la quatrième croisade.|E
+1206|3|Gengis Khan proclamé chef suprême des Mongols|Début de l'empire mongol.|M
+1214|2|Bataille de Bouvines|Philippe Auguste bat l'empereur Otton IV et ses alliés.|E
+1215|2|Magna Carta|Jean sans Terre accepte de limiter son pouvoir.|E
+1258|4|Prise de Bagdad par les Mongols|Fin du califat abbasside.|M
+1270|3|Mort de Saint Louis à Tunis|Huitième croisade.|E
+1291|4|Chute de Saint-Jean-d'Acre|Fin des États latins du Levant.|E
+1302|3|Bataille de Courtrai|Les milices flamandes battent la chevalerie française.|E
+1307|3|Arrestation des Templiers|Philippe le Bel fait arrêter les membres de l'ordre.|E
+1324|4|Pèlerinage de Mansa Moussa à La Mecque|Le souverain du Mali étale sa richesse en or.|M
+~1325|4|Fondation de Tenochtitlan par les Aztèques|Future Mexico, sur un îlot du lac Texcoco.|M
+1337|2|Début de la guerre de Cent Ans|Édouard III d'Angleterre revendique la couronne de France.|E
+1347|2|Arrivée de la peste noire en Europe|Elle fait des millions de morts.|E
+1356|3|Défaite et capture de Jean le Bon à Poitiers|Les Anglais l'emportent pendant la guerre de Cent Ans.|E
+1368|3|Fondation de la dynastie Ming|Zhu Yuanzhang chasse les Mongols de Chine.|M
+1415|2|Bataille d'Azincourt|Henri V d'Angleterre écrase la chevalerie française.|E
+1429|1|Jeanne d'Arc délivre Orléans|Tournant de la guerre de Cent Ans.|E
+1431|2|Mort de Jeanne d'Arc|Brûlée à Rouen.|E
+~1450|2|Gutenberg met au point l'imprimerie|Impression à caractères mobiles à Mayence.|E
+1453|1|Prise de Constantinople par les Ottomans|Mehmed II met fin à l'Empire byzantin.|E
+1492|1|Christophe Colomb atteint l'Amérique|Aussi année de la prise de Grenade.|E
+1494|4|Traité de Tordesillas|Partage du monde entre Espagne et Portugal.|E
+1498|3|Vasco de Gama atteint Calicut|Ouverture de la route maritime des Indes.|E
+1515|1|Bataille de Marignan|Victoire de François Ier.|E
+1517|2|Les 95 thèses de Luther|Début de la Réforme protestante.|E
+1519|3|Départ de l'expédition de Magellan|Premier tour du monde, achevé en 1522.|E
+1521|3|Chute de Tenochtitlan|Cortés et ses alliés détruisent l'empire aztèque.|M
+1526|4|Bataille de Panipat|Babur fonde l'empire moghol.|M
+1532|3|Pizarro capture l'Inca Atahualpa|Début de la chute de l'empire inca.|M
+1534|3|Premier voyage de Jacques Cartier au Canada|Il prend possession du pays au nom du roi.|E
+1534|4|Acte de suprématie|Henri VIII devient chef de l'Église d'Angleterre.|E
+1539|3|Ordonnance de Villers-Cotterêts|Le français devient langue des actes officiels.|E
+1543|3|Copernic publie son système héliocentrique|Ouvrage De revolutionibus.|E
+1555|4|Paix d'Augsbourg|Tel prince, telle religion dans le Saint-Empire.|E
+1559|4|Traité du Cateau-Cambrésis|Fin des guerres d'Italie.|E
+1562|3|Début des guerres de Religion en France|Massacre de Wassy et premières batailles.|E
+1571|3|Bataille de Lépante|La Ligue sainte bat la flotte ottomane.|E
+1572|2|Massacre de la Saint-Barthélemy|Des milliers de protestants sont tués à Paris et en province.|E
+1588|3|Défaite de l'Invincible Armada|La flotte de Philippe II échoue contre l'Angleterre.|E
+1598|2|Édit de Nantes|Henri IV accorde la tolérance aux protestants.|E
+1603|3|Début du shogunat Tokugawa|Ieyasu s'installe à Edo.|M
+1608|3|Fondation de Québec|Par Samuel de Champlain.|E
+1610|2|Assassinat d'Henri IV|Ravaillac le poignarde à Paris.|E
+1618|2|Début de la guerre de Trente Ans|Défenestration de Prague.|E
+1620|3|Voyage du Mayflower|Les Pères pèlerins fondent Plymouth.|E
+1643|2|Avènement de Louis XIV|Il a quatre ans ; Mazarin gouverne.|E
+1644|4|Fin des Ming, début des Qing|Les Mandchous prennent Pékin.|M
+1648|3|Traités de Westphalie|Fin de la guerre de Trente Ans.|E
+1649|3|Exécution de Charles Ier d'Angleterre|La monarchie est abolie pour un temps.|E
+1661|2|Début du règne personnel de Louis XIV|Mort de Mazarin.|E
+1682|2|Installation de la cour à Versailles|Louis XIV s'y établit durablement.|E
+1685|3|Révocation de l'édit de Nantes|Édit de Fontainebleau.|E
+1688|3|Glorieuse Révolution|Guillaume d'Orange renverse Jacques II.|E
+1701|4|Début de la guerre de Succession d'Espagne|Philippe d'Anjou devient roi d'Espagne.|E
+1713|4|Traités d'Utrecht|Fin de la guerre de Succession d'Espagne.|E
+1715|2|Mort de Louis XIV|Après soixante-douze ans de règne.|E
+1751|4|Premier volume de l'Encyclopédie|Diderot et d'Alembert.|E
+1756|3|Début de la guerre de Sept Ans|Conflit mondial entre France et Angleterre notamment.|E
+1757|4|Bataille de Plassey|Les Britanniques s'imposent au Bengale.|M
+1762|4|Publication du Contrat social|Rousseau.|E
+1763|3|Traité de Paris|La France perd le Canada et l'Inde.|E
+1776|1|Déclaration d'indépendance des États-Unis|Adoptée le 4 juillet.|M
+1783|4|Traité de Versailles reconnaissant les États-Unis|Fin de la guerre d'indépendance américaine.|E
+1789|1|Prise de la Bastille|Le 14 juillet, à Paris.|E
+1789|2|Déclaration des droits de l'homme et du citoyen|Adoptée le 26 août.|E
+1791|3|Fuite de Louis XVI à Varennes|Le roi est arrêté.|E
+1792|2|Proclamation de la Ire République|Après la victoire de Valmy.|E
+1793|1|Exécution de Louis XVI|À Paris, place de la Révolution.|E
+1793|3|Début de la Terreur|Comité de salut public et Tribunal révolutionnaire.|E
+1794|3|Chute de Robespierre|Le 9 thermidor.|E
+1799|2|Coup d'État du 18 brumaire|Bonaparte prend le pouvoir.|E
+1804|1|Sacre de Napoléon Ier|Il se couronne empereur à Notre-Dame.|E
+1804|3|Indépendance d'Haïti|Première république noire née d'une révolte d'esclaves.|M
+1805|2|Bataille d'Austerlitz|Victoire de Napoléon sur les Russes et les Autrichiens.|E
+1812|2|Campagne de Russie|Désastre pour la Grande Armée.|E
+1814|3|Première abdication de Napoléon|Il est exilé à l'île d'Elbe.|E
+1815|1|Bataille de Waterloo|Défaite finale de Napoléon.|E
+1815|3|Acte final du congrès de Vienne|Réorganisation de l'Europe après Napoléon.|E
+1821|4|Mort de Napoléon à Sainte-Hélène|Il y était exilé depuis 1815.|E
+1830|2|Révolution des Trois Glorieuses|Charles X est renversé.|E
+1830|3|Prise d'Alger|Début de la conquête de l'Algérie.|E
+1833|4|Loi Guizot sur l'école primaire|Une école par commune.|E
+1834|4|Création du Zollverein|Union douanière allemande.|E
+1842|3|Traité de Nankin|Fin de la première guerre de l'opium, Hong Kong cédé aux Britanniques.|M
+1848|2|Révolution de février|Naissance de la IIe République.|E
+1848|2|Abolition de l'esclavage en France|Décret obtenu par Victor Schœlcher.|E
+1848|3|Manifeste du Parti communiste|Marx et Engels.|E
+1851|3|Coup d'État de Louis-Napoléon Bonaparte|Le 2 décembre.|E
+1852|3|Proclamation du Second Empire|Napoléon III.|E
+1853|4|Arrivée de la flotte du commodore Perry au Japon|Ouverture forcée du pays.|M
+1857|4|Révolte des Cipayes|Soulèvement contre les Britanniques en Inde.|M
+1859|4|L'Origine des espèces de Darwin|Théorie de la sélection naturelle.|E
+1860|4|Traité Cobden-Chevalier|Libre-échange franco-britannique.|E
+1861|2|Début de la guerre de Sécession|États-Unis.|M
+1861|3|Proclamation du royaume d'Italie|Victor-Emmanuel II.|E
+1863|3|Proclamation d'émancipation de Lincoln|Les esclaves des États rebelles sont déclarés libres.|M
+1865|2|Assassinat d'Abraham Lincoln|Peu après la fin de la guerre de Sécession.|M
+1868|3|Début de l'ère Meiji|Modernisation du Japon.|M
+1869|3|Ouverture du canal de Suez|Inauguré par Ferdinand de Lesseps.|E
+1870|2|Défaite de Sedan|Chute du Second Empire.|E
+1871|2|Commune de Paris|Insurrection écrasée pendant la Semaine sanglante.|E
+1871|2|Proclamation de l'Empire allemand à Versailles|Guillaume Ier empereur.|E
+1875|3|Lois constitutionnelles de la IIIe République|Fondation durable du régime.|E
+1882|2|Loi Jules Ferry rendant l'école obligatoire et laïque|Elle complète la gratuité décidée en 1881.|E
+1884|3|Loi Waldeck-Rousseau|Légalisation des syndicats.|E
+1884|4|Conférence de Berlin|Règles du partage colonial de l'Afrique.|E
+1894|2|Début de l'affaire Dreyfus|Arrestation du capitaine Alfred Dreyfus.|E
+1895|3|Première projection publique des frères Lumière|Naissance du cinéma.|E
+1896|2|Premiers Jeux olympiques modernes|À Athènes.|E
+1896|4|Bataille d'Adoua|L'Éthiopie bat l'Italie.|M
+1898|3|« J'accuse » de Zola|Article publié dans L'Aurore.|E
+1898|4|Incident de Fachoda|Tension franco-britannique au Soudan.|E
+1903|3|Premier vol des frères Wright|Premier vol motorisé et contrôlé.|M
+1905|2|Loi de séparation des Églises et de l'État|Laïcité française.|E
+1914|1|Début de la Première Guerre mondiale|Après l'attentat de Sarajevo.|E
+1916|3|Bataille de Verdun|Une des plus longues batailles de la guerre.|E
+1917|2|Révolution russe d'octobre|Les bolcheviks de Lénine prennent le pouvoir.|E
+1917|3|Entrée en guerre des États-Unis|Aux côtés de l'Entente.|M
+1918|1|Armistice du 11 novembre|Fin des combats à l'ouest.|E
+1919|2|Traité de Versailles|Paix avec l'Allemagne.|E
+1920|4|Traité de Sèvres|Démembrement de l'Empire ottoman, vite révisé.|E
+1922|3|Marche sur Rome|Mussolini accède au pouvoir.|E
+1923|3|Proclamation de la République turque|Atatürk.|M
+1929|2|Krach de Wall Street|Début de la Grande Dépression.|M
+1933|2|Hitler nommé chancelier|Début du régime nazi.|E
+1936|2|Front populaire|Victoire de la gauche, congés payés.|E
+1936|3|Début de la guerre d'Espagne|Soulèvement de Franco.|E
+1938|3|Accords de Munich|Cession des Sudètes à l'Allemagne.|E
+1939|1|Début de la Seconde Guerre mondiale|Invasion de la Pologne.|E
+1940|1|Appel du 18 juin|De Gaulle depuis Londres.|E
+1940|2|Pleins pouvoirs à Pétain|Naissance de l'État français de Vichy.|E
+1941|2|Attaque de Pearl Harbor|Les États-Unis entrent en guerre.|M
+1942|3|Rafle du Vél' d'Hiv|Arrestation de Juifs à Paris.|E
+1942|4|Conférence de Wannsee|Organisation de la « solution finale ».|E
+1943|3|Capitulation allemande à Stalingrad|Tournant sur le front de l'Est.|E
+1944|1|Débarquement de Normandie|Le 6 juin.|E
+1944|2|Droit de vote des femmes en France|Ordonnance d'avril.|E
+1944|3|Libération de Paris|En août.|E
+1945|1|Capitulation allemande|Fin de la guerre en Europe, le 8 mai.|E
+1945|2|Bombes atomiques sur Hiroshima et Nagasaki|Fin de la guerre contre le Japon.|M
+1945|3|Création de l'ONU|À San Francisco.|M
+1945|3|Création de la Sécurité sociale en France|Ordonnances d'octobre.|E
+1947|3|Indépendance de l'Inde|Et partition avec le Pakistan.|M
+1947|3|Plan Marshall|Aide américaine à l'Europe.|E
+1948|3|Création de l'État d'Israël|Proclamation par Ben Gourion.|M
+1948|4|Déclaration universelle des droits de l'homme|Adoptée à Paris.|E
+1949|3|Création de l'OTAN|Alliance militaire occidentale.|E
+1949|3|Proclamation de la République populaire de Chine|Par Mao Zedong.|M
+1950|3|Début de la guerre de Corée|Invasion du Sud par le Nord.|M
+1951|3|Création de la CECA|Charbon et acier, six pays.|E
+1954|2|Défaite de Diên Biên Phu|Fin de la guerre d'Indochine.|M
+1954|3|Début de la guerre d'Algérie|Insurrection du 1er novembre.|M
+1956|3|Crise de Suez|Nasser nationalise le canal.|M
+1957|2|Traité de Rome|Naissance de la CEE.|E
+1957|3|Lancement de Spoutnik|Premier satellite artificiel.|M
+1958|2|Naissance de la Ve République|De Gaulle.|E
+1961|2|Construction du mur de Berlin|Division de la ville.|E
+1961|2|Premier homme dans l'espace|Youri Gagarine.|M
+1962|2|Crise des missiles de Cuba|Frôle la guerre nucléaire.|M
+1962|2|Accords d'Évian et indépendance de l'Algérie|Fin de la guerre d'Algérie.|M
+1962|4|Ouverture du concile Vatican II|Réforme de l'Église catholique.|E
+1963|3|Traité de l'Élysée|Réconciliation franco-allemande.|E
+1963|3|Assassinat de John F. Kennedy|À Dallas.|M
+1968|1|Mai 68|Grèves et révolte étudiante.|E
+1969|1|Premier pas sur la Lune|Neil Armstrong.|M
+1973|3|Premier choc pétrolier|Hausse brutale du prix du pétrole.|M
+1974|3|Révolution des Œillets|Chute de la dictature au Portugal.|E
+1975|3|Fin de la guerre du Viêt Nam|Chute de Saïgon.|M
+1981|2|Élection de François Mitterrand|Première alternance de la Ve République.|E
+1981|2|Abolition de la peine de mort en France|Loi Badinter.|E
+1986|2|Catastrophe de Tchernobyl|Accident nucléaire en Ukraine soviétique.|E
+1989|1|Chute du mur de Berlin|Le 9 novembre.|E
+1990|2|Réunification de l'Allemagne|Le 3 octobre.|E
+1991|2|Dislocation de l'URSS|Fin de la guerre froide.|E
+1992|3|Traité de Maastricht|Naissance de l'Union européenne.|E
+1994|3|Mandela président de l'Afrique du Sud|Fin de l'apartheid.|M
+1994|3|Génocide des Tutsi au Rwanda|Environ 800 000 morts.|M
+1999|3|Naissance de l'euro|Monnaie scripturale.|E
+2001|1|Attentats du 11 septembre|Tours du World Trade Center.|M
+2002|2|Mise en circulation de l'euro|Pièces et billets.|E
+2008|3|Faillite de Lehman Brothers|Crise financière mondiale.|M
+2020|2|Pandémie de Covid-19|Déclarée par l'OMS en mars.|M
+~-17000|3|Peintures de la grotte de Lascaux|Un des plus célèbres ensembles d'art préhistorique.|A
+-447|2|Début de la construction du Parthénon|Temple d'Athéna sur l'Acropole, sous Périclès.|A
+~-750|3|Composition de l'Iliade et de l'Odyssée|Poèmes attribués à Homère.|L
+-458|3|L'Orestie d'Eschyle|Seule trilogie tragique grecque conservée.|L
+-19|3|Mort de Virgile|L'auteur de l'Énéide meurt à Brindisi.|L
+537|3|Inauguration de Sainte-Sophie de Constantinople|Chef-d'œuvre byzantin voulu par Justinien.|A
+1163|2|Début de la construction de Notre-Dame de Paris|Elle est l'un des grands jalons de l'art gothique.|A
+~1305|3|Giotto peint la chapelle des Scrovegni|Ses fresques annoncent la Renaissance.|A
+1321|3|Mort de Dante|Il a achevé La Divine Comédie.|L
+~1350|3|Boccace écrit le Décaméron|Cent nouvelles racontées pendant la peste noire.|L
+1436|3|Achèvement de la coupole de la cathédrale de Florence|Œuvre de Brunelleschi.|A
+~1495|3|Léonard de Vinci peint La Cène|Fresque réalisée à Milan.|A
+~1503|1|Léonard de Vinci commence La Joconde|Elle est aujourd'hui au Louvre.|A
+1512|2|Michel-Ange achève le plafond de la chapelle Sixtine|Fresques de la Genèse au Vatican.|A
+1532|3|Rabelais publie Pantagruel|Début d'une suite de romans burlesques.|L
+1580|3|Première édition des Essais de Montaigne|Il y mêle réflexion et confidences.|L
+~1600|2|Shakespeare écrit Hamlet|Tragédie du prince du Danemark.|L
+1605|2|Publication du Don Quichotte|Premier volume du roman de Cervantès.|L
+1607|3|Création d'Orfeo de Monteverdi|Un des premiers grands opéras.|S
+1637|2|Création du Cid de Corneille|Un succès fondateur du théâtre classique français.|L
+1642|3|Rembrandt peint La Ronde de nuit|Portrait de groupe d'une milice d'Amsterdam.|A
+1664|2|Première version du Tartuffe de Molière|La pièce est vite interdite.|L
+1668|3|Premier recueil des Fables de La Fontaine|Il s'inspire d'Ésope et de Phèdre.|L
+1677|3|Création de Phèdre de Racine|Tragédie inspirée d'Euripide.|L
+1725|2|Les Quatre Saisons de Vivaldi sont publiées|Quatre concertos pour violon.|S
+1742|3|Création du Messie de Haendel|Oratorio donné à Dublin.|S
+1759|2|Publication de Candide|Conte philosophique de Voltaire.|L
+1782|3|Publication des Liaisons dangereuses|Roman épistolaire de Laclos.|L
+1784|3|Le Serment des Horaces de David|Œuvre emblématique du néoclassicisme.|A
+1787|2|Création de Don Giovanni de Mozart|Opéra présenté à Prague.|S
+1819|3|Le Radeau de la Méduse est exposé|Géricault dénonce un naufrage tragique.|A
+1824|2|Création de la neuvième symphonie de Beethoven|Elle contient l'Ode à la joie.|S
+1831|2|La Liberté guidant le peuple est exposée|Delacroix évoque les Trois Glorieuses.|A
+1844|2|Début de la publication du Comte de Monte-Cristo|Roman-feuilleton d'Alexandre Dumas.|L
+1857|3|Publication des Fleurs du mal|Baudelaire est condamné pour outrage à la morale.|L
+1862|1|Publication des Misérables|Roman de Victor Hugo.|L
+1863|2|Salon des refusés|Napoléon III autorise l'exposition des toiles écartées du Salon.|A
+1874|2|Première exposition impressionniste|Elle a lieu chez le photographe Nadar.|A
+1875|3|Création de Carmen de Bizet|L'opéra est d'abord mal reçu.|S
+1876|3|Premier festival de Bayreuth|Wagner inaugure son propre théâtre.|S
+1886|2|Inauguration de la statue de la Liberté|Cadeau de la France aux États-Unis.|A
+1887|2|Première aventure de Sherlock Holmes|Arthur Conan Doyle publie Une étude en rouge.|L
+1889|1|Inauguration de la tour Eiffel|Elle est bâtie pour l'Exposition universelle.|A
+1890|3|Publication du Portrait de Dorian Gray|Roman d'Oscar Wilde.|L
+1892|2|Création de Casse-noisette de Tchaïkovski|Ballet féerique donné à Saint-Pétersbourg.|S
+1894|3|Prélude à l'après-midi d'un faune de Debussy|Une œuvre qui ouvre la musique moderne.|S
+1902|3|Le Voyage dans la Lune de Méliès|Un des premiers films de science-fiction.|S
+1905|2|Scandale du Salon d'automne|Les « fauves » exposent leurs couleurs vives.|A
+1907|3|Les Demoiselles d'Avignon de Picasso|Œuvre fondatrice du cubisme.|A
+1913|2|Publication de Du côté de chez Swann|Premier tome d'À la recherche du temps perdu.|L
+1919|3|Fondation du Bauhaus|École d'art et d'architecture de Walter Gropius.|A
+1922|3|Publication d'Ulysse de James Joyce|Roman d'une journée à Dublin.|L
+1924|3|Manifeste du surréalisme|André Breton définit le mouvement.|A
+1927|3|Sortie du Chanteur de jazz|Premier long métrage parlant.|S
+1928|2|Création du Boléro de Ravel|Ballet fondé sur un thème répété.|S
+1931|3|La Persistance de la mémoire de Dalí|Tableau aux montres molles.|A
+1932|3|Publication de Voyage au bout de la nuit|Roman de Céline.|L
+1936|2|Sortie des Temps modernes de Chaplin|Satire du travail à la chaîne.|S
+1937|3|Guernica de Picasso|Réponse au bombardement d'une ville basque.|A
+1941|3|Sortie de Citizen Kane|Premier film d'Orson Welles.|S
+1942|2|Publication de L'Étranger|Roman d'Albert Camus.|L
+1943|1|Publication du Petit Prince|Conte d'Antoine de Saint-Exupéry.|L
+1946|2|Premier festival de Cannes|Il devient le grand rendez-vous du cinéma.|S
+1949|2|Orwell publie son roman dystopique|Un classique de la science-fiction politique.|L
+1959|2|Les Quatre Cents Coups de Truffaut|Film emblématique de la Nouvelle Vague.|S
+1960|2|Sortie de Psychose d'Hitchcock|Film d'horreur et de suspense.|S
+1963|2|Premier album des Beatles|Le groupe de Liverpool conquiert la Grande-Bretagne.|S
+1967|2|Publication de Cent ans de solitude|Roman de Gabriel García Márquez.|L
+1967|2|Sortie de l'album Sgt. Pepper des Beatles|Un jalon du rock.|S
+1969|3|Festival de Woodstock|Rassemblement emblématique de la contre-culture.|S
+1972|2|Sortie du Parrain de Coppola|Saga d'une famille mafieuse.|S
+1975|2|Sortie des Dents de la mer|Premier grand succès estival du cinéma.|S
+1977|2|Ouverture du centre Pompidou|Musée d'art moderne et bibliothèque à Paris.|A
+1982|2|Sortie de l'album Thriller|Il devient l'un des plus vendus de l'histoire.|S
+1994|3|Palme d'or pour Pulp Fiction|Film de Quentin Tarantino.|S
+1997|3|Inauguration du musée Guggenheim de Bilbao|Bâtiment de Frank Gehry.|A
+1997|1|Publication du premier tome de Harry Potter|Roman de J. K. Rowling.|L
+2019|2|Incendie de Notre-Dame de Paris|La flèche s'effondre.|A

@@ -1,0 +1,94 @@
+1|À quelle date la Bastille est-elle prise ?|Le 14 juillet 1789|Le 4 août 1789|Le 10 août 1792|Le 21 janvier 1793|C'est la fête nationale depuis 1880.
+1|Qui devient empereur des Français en 1804 ?|Napoléon Bonaparte|Louis XVIII|Louis-Napoléon|Charles X|Il se couronne lui-même.
+1|Quelle bataille de 1815 met fin à l'Empire ?|Waterloo|Austerlitz|Iéna|Wagram|Napoléon affronte Wellington et Blücher.
+1|Sur quelle île Napoléon est-il exilé après Waterloo ?|Sainte-Hélène|L'île d'Elbe|La Corse|Malte|Il y meurt en 1821.
+1|Quel texte proclame les droits de l'homme en août 1789 ?|La Déclaration des droits de l'homme et du citoyen|Le Code civil|La Constitution de 1791|Le Concordat|Adoptée le 26 août 1789.
+1|Comment appelle-t-on la période de répression de 1793-1794 ?|La Terreur|La Fronde|Le Directoire|Le Consulat|Robespierre en est l'un des artisans.
+1|Quel instrument d'exécution est associé à la Révolution ?|La guillotine|La potence|Le bûcher|La hache|Elle est adoptée en 1792.
+1|Quel est l'hymne national français ?|La Marseillaise|Le Chant du départ|Le Ça ira|L'Internationale|Composée en 1792.
+1|Quelle bataille de 1805 est surnommée « la bataille des trois empereurs » ?|Austerlitz|Waterloo|Iéna|Wagram|Napoléon bat Russes et Autrichiens.
+1|Quel code est promulgué en 1804 ?|Le Code civil|Le Code pénal|Le Code noir|Le Code rural|On l'appelle aussi Code Napoléon.
+1|Quelle transformation économique bouleverse le XIXe siècle ?|La révolution industrielle|La révolution verte|La révolution numérique|La révolution agricole néolithique|Machine à vapeur et chemin de fer.
+1|Quelle insurrection parisienne a lieu en 1871 ?|La Commune de Paris|La Fronde|Les Trois Glorieuses|La Jacquerie|Elle est écrasée pendant la Semaine sanglante.
+1|Quelles lois de 1881-1882 rendent l'école gratuite, laïque et obligatoire ?|Les lois Jules Ferry|Les lois Guizot|Les lois Falloux|Les lois Haby|Ferry est ministre de l'Instruction publique.
+1|Quel capitaine est accusé à tort de trahison en 1894 ?|Alfred Dreyfus|Émile Zola|Georges Clemenceau|Ferdinand Esterhazy|Il est réhabilité en 1906.
+1|Quelle statue offerte par la France est inaugurée à New York en 1886 ?|La statue de la Liberté|Le Colosse de Rhodes|Le Christ rédempteur|Le Penseur|Elle est l'œuvre de Bartholdi.
+1|Quel ingénieur donne son nom à la tour construite pour l'Exposition de 1889 ?|Gustave Eiffel|Haussmann|Viollet-le-Duc|Perret|Elle devait être provisoire.
+1|Quel préfet transforme Paris sous le Second Empire ?|Haussmann|Rambuteau|Colbert|Vauban|Il perce les grands boulevards.
+1|Quelle guerre voit la chute de Napoléon III ?|La guerre franco-prussienne de 1870|La guerre de Crimée|La guerre d'Italie|La guerre du Mexique|Il est capturé à Sedan.
+1|Quel président américain dirige l'Union pendant la guerre de Sécession ?|Abraham Lincoln|George Washington|Thomas Jefferson|Ulysses Grant|Il est assassiné en 1865.
+1|Quel empire colonial est le plus vaste au XIXe siècle ?|L'Empire britannique|L'Empire français|L'Empire russe|L'Empire ottoman|C'est l'époque de la reine Victoria.
+1|Quel écrivain publie « Les Misérables » en 1862 ?|Victor Hugo|Émile Zola|Balzac|Flaubert|Il s'exile sous le Second Empire.
+1|Quel savant met au point un vaccin contre la rage en 1885 ?|Louis Pasteur|Robert Koch|Marie Curie|Claude Bernard|Il fonde ensuite l'Institut Pasteur.
+1|Quel roi est renversé par les Trois Glorieuses de 1830 ?|Charles X|Louis XVIII|Louis-Philippe|Napoléon III|Il est remplacé par Louis-Philippe.
+2|Qu'est-ce que le Directoire ?|Le régime de 1795 à 1799|Le gouvernement de Napoléon|Un club révolutionnaire|Un tribunal|Il est renversé par Bonaparte.
+2|Qui est Robespierre ?|Un chef des jacobins|Un roi|Un Girondin|Un général|On le surnomme l'Incorruptible.
+2|Qu'est-ce que la Convention ?|L'assemblée qui proclame la République|Un tribunal|Un code|Un club|Elle siège de 1792 à 1795.
+2|Que désigne le blocus continental ?|L'interdiction du commerce avec l'Angleterre|Une guerre navale|Un traité|Un impôt|Napoléon le décrète en 1806.
+2|Quelle campagne de 1812 est un désastre pour Napoléon ?|La campagne de Russie|La campagne d'Italie|La campagne d'Égypte|La campagne d'Espagne|C'est la retraite de la Grande Armée.
+2|Qu'est-ce que le Concordat de 1801 ?|Un accord entre Napoléon et le pape|Une loi sur l'école|Un traité avec l'Angleterre|Un code|Le pape est Pie VII.
+2|Qui règne en France de 1815 à 1824 ?|Louis XVIII|Charles X|Louis-Philippe|Napoléon III|Il octroie la Charte de 1814.
+2|Que sont les Cent-Jours ?|Le retour de Napoléon de mars à juin 1815|La Terreur|La Commune|Un blocus|De l'île d'Elbe à Waterloo.
+2|Qu'est-ce que le congrès de Vienne ?|Une conférence européenne de 1814-1815|Une alliance militaire|Un sacre|Une guerre|Metternich y joue un rôle majeur.
+2|Quel roi des Français règne de 1830 à 1848 ?|Louis-Philippe|Charles X|Louis XVIII|Napoléon III|C'est la monarchie de Juillet.
+2|Quelle révolution de 1848 proclame la IIe République ?|La révolution de Février|Les Trois Glorieuses|La Commune|La Fronde|Le suffrage universel masculin est instauré.
+2|Qui est élu président de la IIe République en décembre 1848 ?|Louis-Napoléon Bonaparte|Cavaignac|Lamartine|Thiers|Il devient Napoléon III.
+2|Qui obtient l'abolition définitive de l'esclavage en 1848 ?|Victor Schœlcher|L'abbé Grégoire|Toussaint Louverture|Condorcet|Décret du 27 avril 1848.
+2|Quelle guerre oppose la Russie à la France et à l'Angleterre en 1853-1856 ?|La guerre de Crimée|La guerre de Sécession|La guerre d'Italie|La guerre de Sept Ans|Elle voit le siège de Sébastopol.
+2|Qui réalise l'unité italienne aux côtés de Cavour ?|Garibaldi et Victor-Emmanuel II|Mazzini seul|Napoléon III|Pie IX|Le royaume d'Italie est proclamé en 1861.
+2|Qui réalise l'unité allemande ?|Bismarck|Metternich|Guillaume II|Frédéric II|Il agit pour la Prusse.
+2|Où l'Empire allemand est-il proclamé en 1871 ?|À Versailles|À Berlin|À Vienne|À Paris|Dans la galerie des Glaces.
+2|Quelles régions françaises l'Allemagne annexe-t-elle en 1871 ?|L'Alsace et une partie de la Lorraine|La Champagne|La Savoie|La Flandre|Traité de Francfort.
+2|Qui écrase la Commune en 1871 ?|Adolphe Thiers|Gambetta|Mac Mahon|Jules Ferry|Il dirige l'exécutif à Versailles.
+2|Quelle loi de 1905 organise la laïcité ?|La loi de séparation des Églises et de l'État|La loi Falloux|La loi Waldeck-Rousseau|La loi Combes|Aristide Briand est le rapporteur.
+2|Quel article de Zola défend Dreyfus en 1898 ?|« J'accuse »|« Germinal »|« La Bête humaine »|« Nana »|Il paraît dans L'Aurore.
+2|Quel courant politique défend la propriété collective des moyens de production ?|Le socialisme|Le libéralisme|Le conservatisme|Le nationalisme|Marx et Engels en sont des figures.
+2|Qui écrit le « Manifeste du Parti communiste » ?|Marx et Engels|Proudhon|Fourier|Saint-Simon|Il paraît en 1848.
+2|Quelle loi de 1884 autorise les syndicats ?|La loi Waldeck-Rousseau|La loi Le Chapelier|La loi Ferry|La loi Falloux|Elle reconnaît le droit syndical.
+2|Quelle loi de 1791 interdit les corporations et les grèves ?|La loi Le Chapelier|La loi Ferry|La loi Guizot|La Charte|Elle est abrogée en 1864 pour la grève.
+3|Qui sont les Girondins ?|Des députés modérés de la Révolution|Des royalistes|Des sans-culottes|Des cordeliers|Brissot en est une figure.
+3|Qui est Danton ?|Un révolutionnaire cordelier|Un général|Un roi|Un banquier|Il est guillotiné en 1794.
+3|Qu'est-ce que le 9 thermidor ?|La chute de Robespierre|La prise de la Bastille|Le coup d'État de Napoléon|La fuite à Varennes|C'était le 27 juillet 1794.
+3|Qu'est-ce que le 18 brumaire ?|Le coup d'État de Bonaparte|La Terreur|La fête de la Fédération|L'exécution du roi|C'était le 9 novembre 1799.
+3|Qu'est-ce que la Constitution civile du clergé ?|Une loi de 1790 qui soumet l'Église à l'État|Un concordat|Une encyclique|Un édit|Le serment divise le clergé.
+3|Qui rédige « Qu'est-ce que le tiers état ? » ?|L'abbé Sieyès|Mirabeau|Necker|Marat|Le texte paraît début 1789.
+3|Que se passe-t-il à Varennes en juin 1791 ?|Le roi en fuite est arrêté|Le serment du Jeu de paume|La prise des Tuileries|La proclamation de la République|Louis XVI tentait de rejoindre la frontière.
+3|Que se passe-t-il dans la nuit du 4 août 1789 ?|L'abolition des privilèges|La prise de la Bastille|Le serment du Jeu de paume|La fuite du roi|L'Assemblée met fin à la société d'ordres.
+3|Quelle bataille de 1792 sauve la Révolution ?|Valmy|Fleurus|Jemmapes|Wagram|Kellermann et Dumouriez y arrêtent les Prussiens.
+3|Quelle campagne illustre le général Bonaparte en 1796-1797 ?|La campagne d'Italie|La campagne d'Égypte|La campagne de Russie|La campagne d'Espagne|Arcole et Rivoli en sont des épisodes.
+3|Quelle bataille de 1805 détruit la flotte franco-espagnole ?|Trafalgar|Aboukir|Les Saintes|La Hougue|Nelson y est tué.
+3|Quelle bataille de 1806 voit Napoléon écraser l'armée prussienne ?|Iéna|Austerlitz|Wagram|Eylau|Elle est liée à Auerstaedt.
+3|Que désigne la Sainte-Alliance de 1815 ?|Une alliance de souverains conservateurs|Une ligue catholique|Une alliance de croisés|Un traité franco-russe|Alexandre Ier en est l'inspirateur.
+3|Qui est Metternich ?|Le chancelier autrichien du congrès de Vienne|Un maréchal|Un tsar|Un roi|Il défend l'équilibre européen.
+3|Que prévoit la Charte de 1814 ?|Une monarchie constitutionnelle octroyée|Une république|Un empire|Une monarchie absolue|Louis XVIII l'accorde.
+3|Quelle conquête commence en 1830 ?|L'Algérie|Le Maroc|La Tunisie|Madagascar|Elle débute par la prise d'Alger.
+3|Qui conduit la résistance algérienne dans les années 1840 ?|L'émir Abd el-Kader|Bugeaud|Ahmed Bey|Mohammed V|Il se rend en 1847.
+3|Quel événement renverse la IIe République ?|Le coup d'État du 2 décembre 1851|Le coup d'État de brumaire|La crise du 16 mai|La Commune|Louis-Napoléon s'empare du pouvoir.
+3|Qui proclame la République le 4 septembre 1870 ?|Gambetta et Jules Favre|Thiers|Mac Mahon|Clemenceau|C'est après Sedan.
+3|Quelle crise de 1877 oppose Mac Mahon aux républicains ?|La crise du 16 mai|L'affaire Boulanger|Le scandale de Panama|L'affaire Dreyfus|Les républicains l'emportent.
+3|Qu'est-ce que le boulangisme ?|Un mouvement autour du général Boulanger|Un parti royaliste|Un syndicat|Un mouvement socialiste|Il menace la République vers 1889.
+3|Quel scandale financier éclate en 1892 ?|Panama|Le collier|Stavisky|Dreyfus|Il concerne le canal de Panama.
+3|Quelle conférence de 1884-1885 organise le partage colonial de l'Afrique ?|La conférence de Berlin|Le congrès de Vienne|La conférence d'Algésiras|Le congrès de Paris|Bismarck la préside.
+3|Quel incident de 1898 oppose France et Royaume-Uni au Soudan ?|Fachoda|Agadir|Tanger|Algésiras|La France cède.
+3|Quelle guerre de 1898 oppose les États-Unis à l'Espagne ?|La guerre hispano-américaine|La guerre de Sécession|La guerre du Mexique|La guerre de Crimée|Cuba et les Philippines sont concernés.
+4|Quelle loi de 1850 organise l'enseignement sous la IIe République ?|La loi Falloux|La loi Guizot|La loi Ferry|La loi Debré|Elle favorise l'enseignement confessionnel.
+4|Quelle loi de 1833 organise l'école primaire ?|La loi Guizot|La loi Falloux|La loi Ferry|La loi Goblet|Elle prévoit une école par commune.
+4|Quel traité de 1856 met fin à la guerre de Crimée ?|Le traité de Paris|Le traité de Vienne|Le traité de Berlin|Le traité de San Stefano|Il est signé à l'issue du congrès de Paris.
+4|Quel congrès de 1878 règle la question des Balkans ?|Berlin|Vienne|Paris|Londres|Bismarck s'y pose en « honnête courtier ».
+4|Quel traité de 1860 rattache Nice et la Savoie à la France ?|Le traité de Turin|Le traité de Francfort|Le traité de Paris|Le traité de Vienne|Des plébiscites le confirment.
+4|Quel accord de 1904 règle les rivalités coloniales franco-britanniques ?|L'Entente cordiale|La Triple Alliance|L'alliance franco-russe|L'accord de Fachoda|Delcassé y joue un rôle.
+4|Quel chancelier dirige l'Allemagne de 1871 à 1890 ?|Bismarck|Bülow|Caprivi|Bethmann-Hollweg|Il construit un système d'alliances.
+4|Comment appelle-t-on la politique de Bismarck contre l'Église catholique ?|Le Kulturkampf|La Realpolitik|Le Zollverein|La Weltpolitik|Elle date des années 1870.
+4|Qu'est-ce que le Zollverein ?|L'union douanière allemande|Une alliance militaire|Un parlement|Une monnaie|Elle est créée en 1834.
+4|Que désigne la dépêche d'Ems ?|Le prétexte de la guerre de 1870|Un traité|Une alliance|Un coup d'État|Bismarck en publie une version tronquée.
+4|Quelle loi de 1864 reconnaît le droit de grève ?|La loi Ollivier|La loi Waldeck-Rousseau|La loi Le Chapelier|La loi Ferry|Elle date du Second Empire.
+4|Quel traité de 1860 ouvre l'économie française au libre-échange ?|Le traité Cobden-Chevalier|Le traité de Nankin|Le traité de Francfort|Le traité de Paris|Il est conclu avec le Royaume-Uni.
+4|Quelle guerre de 1839-1842 ouvre la Chine aux Occidentaux ?|La première guerre de l'opium|La révolte des Taiping|La révolte des Boxers|La guerre sino-japonaise|Elle s'achève par le traité de Nankin.
+4|Quelle révolte secoue la Chine de 1850 à 1864 ?|La révolte des Taiping|La révolte des Boxers|La révolte des Cipayes|La guerre de l'opium|Elle fait des millions de morts.
+4|Quel événement ouvre le Japon à l'Occident en 1853 ?|L'arrivée de la flotte de Perry|La restauration Meiji|La guerre russo-japonaise|La guerre de l'opium|Perry est commodore américain.
+4|Quelle guerre voit le Japon vaincre la Russie en 1904-1905 ?|La guerre russo-japonaise|La guerre sino-japonaise|La guerre de Crimée|La guerre de Corée|Tsushima en est une bataille navale décisive.
+4|Qui est Cavour ?|Le Premier ministre du Piémont-Sardaigne|Un patriote républicain|Un roi|Un pape|Il prépare l'unité italienne.
+4|Qui est Garibaldi ?|Le chef des Chemises rouges|Le roi du Piémont|Un pape|Un général autrichien|Il mène l'expédition des Mille en 1860.
+4|Quelle doctrine de 1823 s'oppose à toute recolonisation de l'Amérique ?|La doctrine Monroe|La doctrine Truman|Le corollaire Roosevelt|La doctrine Wilson|« L'Amérique aux Américains. »
+4|Quel général dirige l'armée de l'Union à la fin de la guerre de Sécession ?|Ulysses Grant|Robert Lee|Sherman|Jackson|Lee capitule à Appomattox en 1865.
+4|Quel savant publie « L'Origine des espèces » en 1859 ?|Charles Darwin|Lamarck|Mendel|Cuvier|Il y expose la sélection naturelle.
