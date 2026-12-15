@@ -1,0 +1,112 @@
+1|Quel compositeur autrichien a écrit « La Flûte enchantée » ?|Mozart|Beethoven|Haydn|Schubert|Il meurt en 1791.
+1|Quel compositeur allemand est devenu sourd tout en composant ?|Beethoven|Bach|Mozart|Wagner|Il a écrit neuf symphonies.
+1|Quelle œuvre de Vivaldi évoque les saisons ?|Les Quatre Saisons|Le Carnaval des animaux|Les Planètes|Le Boléro|Ce sont quatre concertos pour violon.
+1|Quel compositeur français a écrit le « Boléro » ?|Maurice Ravel|Claude Debussy|Erik Satie|Camille Saint-Saëns|Il date de 1928.
+1|Quel instrument est associé à Yehudi Menuhin ?|Le violon|Le piano|La flûte|Le violoncelle|C'était un violoniste américain.
+1|Quel réalisateur a tourné « Les Dents de la mer » ?|Steven Spielberg|George Lucas|Francis Ford Coppola|Martin Scorsese|Le film date de 1975.
+1|Quel réalisateur est connu pour « Pulp Fiction » ?|Quentin Tarantino|Martin Scorsese|David Fincher|Christopher Nolan|Il a remporté la Palme d'or en 1994.
+1|Quelle récompense est décernée à Hollywood chaque année ?|Les Oscars|Les César|Les Golden Globes uniquement|La Palme d'or|La cérémonie a lieu à Los Angeles.
+1|Quel festival décerne la Palme d'or ?|Le festival de Cannes|La Mostra de Venise|La Berlinale|Le festival de Locarno|Il a lieu au printemps.
+1|Quelle récompense française récompense le cinéma ?|Les César|Les Molières|Les Victoires|Les Globes de cristal|Elle existe depuis 1976.
+1|Quel groupe britannique a chanté « Yesterday » ?|Les Beatles|Les Rolling Stones|Queen|Pink Floyd|Paul McCartney en est l'auteur.
+1|Quel chanteur est surnommé le « King » ?|Elvis Presley|Michael Jackson|Frank Sinatra|Chuck Berry|Il est né à Tupelo.
+1|Quelle chanteuse française est surnommée « la Môme » ?|Édith Piaf|Barbara|Dalida|Juliette Gréco|Elle chante « La Vie en rose ».
+1|Quel film d'animation met en scène un lion nommé Simba ?|Le Roi lion|Bambi|Tarzan|Aladdin|Il date de 1994.
+1|Quel est le nom du réalisateur de « Titanic » ?|James Cameron|Steven Spielberg|Ridley Scott|Peter Jackson|Il date de 1997.
+1|Quel acteur incarne Charlot ?|Charlie Chaplin|Buster Keaton|Laurel|Harold Lloyd|Il est anglais.
+1|Quel est le nom de la célèbre salle d'opéra de Milan ?|La Scala|La Fenice|Covent Garden|Le Met|Elle date de 1778.
+1|Quel instrument a 88 touches ?|Le piano|L'orgue|L'accordéon|Le clavecin|Il compte 52 touches blanches et 36 noires.
+1|Quel compositeur a écrit « Le Lac des cygnes » ?|Tchaïkovski|Stravinsky|Prokofiev|Rachmaninov|C'est un ballet.
+2|Quel compositeur baroque a écrit les « Concertos brandebourgeois » ?|Jean-Sébastien Bach|Haendel|Vivaldi|Telemann|Il est né à Eisenach en 1685.
+2|Quel compositeur est l'auteur du « Messie » ?|Haendel|Bach|Purcell|Vivaldi|Il contient le célèbre « Alléluia ».
+2|Quel compositeur polonais est célèbre pour ses nocturnes et polonaises ?|Frédéric Chopin|Franz Liszt|Robert Schumann|Johannes Brahms|Il a vécu à Paris.
+2|Quel compositeur hongrois est célèbre pour ses « Rhapsodies hongroises » ?|Franz Liszt|Béla Bartók|Zoltán Kodály|Johannes Brahms|C'est aussi un pianiste virtuose.
+2|Quel compositeur est l'auteur de « La Truite » ?|Franz Schubert|Robert Schumann|Joseph Haydn|Felix Mendelssohn|Il meurt à 31 ans.
+2|Quel compositeur a écrit « L'Oiseau de feu » et « Le Sacre du printemps » ?|Igor Stravinsky|Prokofiev|Chostakovitch|Rimski-Korsakov|Le Sacre a fait scandale en 1913.
+2|Quel compositeur français est l'auteur de « Clair de lune » pour piano ?|Claude Debussy|Maurice Ravel|Gabriel Fauré|Erik Satie|Il appartient à la Suite bergamasque.
+2|Quel compositeur italien a écrit « La Traviata » ?|Giuseppe Verdi|Giacomo Puccini|Gioachino Rossini|Vincenzo Bellini|L'opéra date de 1853.
+2|Quel compositeur italien a écrit « La Bohème » et « Tosca » ?|Giacomo Puccini|Giuseppe Verdi|Rossini|Donizetti|Il est mort en 1924.
+2|Quel compositeur a écrit « Carmen » ?|Georges Bizet|Jacques Offenbach|Charles Gounod|Jules Massenet|L'opéra date de 1875.
+2|Quel compositeur allemand a écrit « La Tétralogie » ou « L'Anneau du Nibelung » ?|Richard Wagner|Richard Strauss|Johannes Brahms|Carl Maria von Weber|Il crée le festival de Bayreuth.
+2|Quel compositeur a écrit la « Symphonie fantastique » ?|Hector Berlioz|Camille Saint-Saëns|César Franck|Gabriel Fauré|Elle date de 1830.
+2|Quel compositeur a écrit « Le Carnaval des animaux » ?|Camille Saint-Saëns|Maurice Ravel|Georges Bizet|Claude Debussy|Il date de 1886.
+2|Quel jazzman est célèbre pour la trompette et « What a Wonderful World » ?|Louis Armstrong|Miles Davis|Duke Ellington|Dizzy Gillespie|Il est né à La Nouvelle-Orléans.
+2|Quel pianiste et chef d'orchestre de jazz a écrit « Take the A Train » avec Billy Strayhorn ?|Duke Ellington|Count Basie|Thelonious Monk|Dave Brubeck|Il dirige un grand orchestre.
+2|Quel groupe a publié « Dark Side of the Moon » ?|Pink Floyd|Led Zeppelin|Genesis|Queen|L'album date de 1973.
+2|Quel groupe a pour chanteur Freddie Mercury ?|Queen|Genesis|The Who|Led Zeppelin|Il chante « Bohemian Rhapsody ».
+2|Quel chanteur a sorti l'album « Thriller » ?|Michael Jackson|Prince|Stevie Wonder|Lionel Richie|C'est l'un des albums les plus vendus de l'histoire.
+2|Quel chanteur est l'auteur de « Like a Rolling Stone » ?|Bob Dylan|Leonard Cohen|Neil Young|Bruce Springsteen|Il obtient le Nobel de littérature en 2016.
+2|Quel réalisateur a tourné « Le Parrain » ?|Francis Ford Coppola|Martin Scorsese|Brian De Palma|Sidney Lumet|Marlon Brando y joue Vito Corleone.
+2|Quel réalisateur est célèbre pour « Psychose » ?|Alfred Hitchcock|Orson Welles|Stanley Kubrick|Billy Wilder|Le film date de 1960.
+2|Quel réalisateur a tourné « 2001, l'Odyssée de l'espace » ?|Stanley Kubrick|Steven Spielberg|Ridley Scott|George Lucas|Le film date de 1968.
+2|Quel réalisateur a tourné « Citizen Kane » ?|Orson Welles|John Ford|Howard Hawks|Frank Capra|Le film date de 1941.
+2|Quel réalisateur français a tourné « La Grande Illusion » ?|Jean Renoir|Marcel Carné|René Clair|Jacques Becker|Le film date de 1937.
+2|Quel réalisateur français a tourné « Les Enfants du paradis » ?|Marcel Carné|Jean Renoir|Henri-Georges Clouzot|Claude Autant-Lara|Il est tourné pendant l'Occupation.
+2|Quel cinéaste est associé à « À bout de souffle » ?|Jean-Luc Godard|François Truffaut|Éric Rohmer|Claude Chabrol|Il est un chef de file de la Nouvelle Vague.
+2|Quel réalisateur a tourné « Les Quatre Cents Coups » ?|François Truffaut|Jean-Luc Godard|Alain Resnais|Louis Malle|Il met en scène Antoine Doinel.
+2|Quel mouvement du cinéma français naît à la fin des années 1950 ?|La Nouvelle Vague|Le réalisme poétique|Le Free Cinema|Le néoréalisme|Elle renouvelle les méthodes de tournage.
+2|Quel réalisateur japonais est célèbre pour « Les Sept Samouraïs » ?|Akira Kurosawa|Yasujirō Ozu|Hayao Miyazaki|Kenji Mizoguchi|Il date de 1954.
+2|Quel studio japonais a produit « Le Voyage de Chihiro » ?|Le studio Ghibli|Toei|Gainax|Sunrise|Hayao Miyazaki en est cofondateur.
+2|Quel réalisateur est célèbre pour « La Strada » et « La Dolce Vita » ?|Federico Fellini|Luchino Visconti|Michelangelo Antonioni|Vittorio De Sica|Il est italien.
+2|Quel film est le premier long métrage parlant de l'histoire ?|Le Chanteur de jazz|Le Kid|Metropolis|La Ruée vers l'or|Il date de 1927.
+2|Quels frères réalisent la première projection publique payante en 1895 ?|Les frères Lumière|Les frères Pathé|Les frères Warner|Les frères Gaumont|Elle a lieu à Paris.
+2|Quel pionnier du cinéma a tourné « Le Voyage dans la Lune » ?|Georges Méliès|Louis Lumière|Léon Gaumont|Charles Pathé|Le film date de 1902.
+3|Quel opéra de Mozart met en scène Don Giovanni ?|Don Giovanni|Les Noces de Figaro|Così fan tutte|L'Enlèvement au sérail|Le livret est de Lorenzo Da Ponte.
+3|Quel compositeur a écrit « Les Quatre Dernières Chansons » ?|Richard Strauss|Gustav Mahler|Arnold Schönberg|Alban Berg|Il les écrit en 1948.
+3|Quel compositeur autrichien est l'inventeur du dodécaphonisme ?|Arnold Schönberg|Alban Berg|Anton Webern|Gustav Mahler|Il fonde la seconde école de Vienne.
+3|Quel compositeur est surnommé « le père de la symphonie » ?|Joseph Haydn|Mozart|Beethoven|Bach|Il en a écrit plus de cent.
+3|Quel compositeur norvégien a écrit « Peer Gynt » ?|Edvard Grieg|Jean Sibelius|Carl Nielsen|Johan Svendsen|Il a composé « Le Matin ».
+3|Quel compositeur tchèque a écrit « La Moldau » ?|Bedřich Smetana|Antonín Dvořák|Leoš Janáček|Bohuslav Martinů|C'est un poème symphonique.
+3|Quel compositeur a écrit « Le Sacre » avant de s'installer aux États-Unis ?|Igor Stravinsky|Serge Rachmaninov|Béla Bartók|Arnold Schönberg|Il s'est établi en Californie.
+3|Quel compositeur français a écrit « Gymnopédies » ?|Erik Satie|Claude Debussy|Francis Poulenc|Darius Milhaud|Elles datent de 1888.
+3|Quel compositeur est membre du « Groupe des Six » ?|Francis Poulenc|Maurice Ravel|Claude Debussy|Olivier Messiaen|Il compose « Dialogues des carmélites ».
+3|Quel compositeur français a écrit « Quatuor pour la fin du temps » ?|Olivier Messiaen|Pierre Boulez|Henri Dutilleux|Maurice Ravel|Il l'écrit en captivité.
+3|Quel chef d'orchestre et compositeur français est le fondateur de l'IRCAM ?|Pierre Boulez|Olivier Messiaen|Karlheinz Stockhausen|Iannis Xenakis|L'institut est créé à Paris.
+3|Quel compositeur américain a écrit « Rhapsody in Blue » ?|George Gershwin|Leonard Bernstein|Aaron Copland|Samuel Barber|Elle date de 1924.
+3|Quel compositeur a écrit la comédie musicale « West Side Story » ?|Leonard Bernstein|George Gershwin|Cole Porter|Richard Rodgers|Elle est inspirée de Roméo et Juliette.
+3|Quel pianiste de jazz a écrit « Round Midnight » ?|Thelonious Monk|Bill Evans|Duke Ellington|Herbie Hancock|C'est un standard du jazz.
+3|Quel jazzman a enregistré « Kind of Blue » ?|Miles Davis|John Coltrane|Charlie Parker|Chet Baker|L'album date de 1959.
+3|Quel saxophoniste a enregistré « A Love Supreme » ?|John Coltrane|Charlie Parker|Sonny Rollins|Stan Getz|L'album date de 1965.
+3|Quel violoniste de jazz français a fondé le Quintette du Hot Club de France avec Django Reinhardt ?|Stéphane Grappelli|Michel Petrucciani|Jean-Luc Ponty|Claude Bolling|Le quintette est fondé en 1934.
+3|Quelle chanteuse a enregistré « La Vie en rose » ?|Édith Piaf|Barbara|Dalida|Juliette Gréco|Elle a aussi chanté « Non, je ne regrette rien ».
+3|Quel chanteur a écrit « La Mer » ?|Charles Trenet|Georges Brassens|Jacques Brel|Léo Ferré|Il est surnommé le « Fou chantant ».
+3|Quel chanteur belge a écrit « Ne me quitte pas » ?|Jacques Brel|Georges Brassens|Léo Ferré|Barbara|Il quitte la scène en 1966.
+3|Quel chanteur sétois a mis en musique des poèmes d'Aragon et de Hugo ?|Georges Brassens|Jacques Brel|Léo Ferré|Georges Moustaki|Il est né à Sète.
+3|Quel réalisateur a tourné « Metropolis » ?|Fritz Lang|Friedrich Murnau|Robert Wiene|Ernst Lubitsch|Le film date de 1927.
+3|Quel réalisateur a tourné « Le Cuirassé Potemkine » ?|Sergueï Eisenstein|Dziga Vertov|Andreï Tarkovski|Vsevolod Poudovkine|Le film date de 1925.
+3|Quel réalisateur suédois a tourné « Le Septième Sceau » ?|Ingmar Bergman|Lars von Trier|Roy Andersson|Bo Widerberg|Un chevalier y joue aux échecs avec la Mort.
+3|Quel réalisateur indien est célèbre pour la trilogie d'Apu ?|Satyajit Ray|Raj Kapoor|Guru Dutt|Mira Nair|Il commence avec « La Complainte du sentier ».
+3|Quel réalisateur américain a tourné « Taxi Driver » ?|Martin Scorsese|Francis Ford Coppola|Brian De Palma|Sidney Lumet|Le film remporte la Palme d'or en 1976.
+3|Quel réalisateur a créé la saga « La Guerre des étoiles » ?|George Lucas|Steven Spielberg|J. J. Abrams|Irvin Kershner|Le premier film sort en 1977.
+3|Quel acteur incarne Don Vito Corleone dans « Le Parrain » ?|Marlon Brando|Al Pacino|Robert De Niro|James Caan|Il refuse l'Oscar pour ce rôle.
+3|Quelle actrice a joué dans « Cléo de 5 à 7 » en incarnant une chanteuse parisienne ?|Corinne Marchand|Anna Karina|Jeanne Moreau|Brigitte Bardot|Le film est d'Agnès Varda.
+3|Quelle réalisatrice est une figure de la Nouvelle Vague et a tourné « Cléo de 5 à 7 » ?|Agnès Varda|Marguerite Duras|Claire Denis|Catherine Breillat|Elle reçoit un Oscar d'honneur en 2017.
+3|Quel festival de cinéma décerne le Lion d'or ?|La Mostra de Venise|Le festival de Cannes|La Berlinale|Le festival de Locarno|C'est le plus ancien festival.
+4|Quel compositeur est l'auteur de « L'Art de la fugue » ?|Jean-Sébastien Bach|Haendel|Telemann|Buxtehude|Il reste inachevé.
+4|Quel compositeur italien est l'auteur de « Orfeo », premier opéra important ?|Claudio Monteverdi|Antonio Vivaldi|Alessandro Scarlatti|Giovanni Gabrieli|Il date de 1607.
+4|Quel compositeur de cour de Louis XIV est l'inventeur de la tragédie lyrique ?|Jean-Baptiste Lully|Marc-Antoine Charpentier|François Couperin|Jean-Philippe Rameau|Il est d'origine florentine.
+4|Quel compositeur français du XVIIIe siècle a écrit « Les Indes galantes » ?|Jean-Philippe Rameau|François Couperin|Lully|Marin Marais|Il est aussi théoricien de l'harmonie.
+4|Quel musicien a écrit « Le Clavier bien tempéré » ?|Jean-Sébastien Bach|Domenico Scarlatti|François Couperin|Haendel|Il comprend préludes et fugues dans toutes les tonalités.
+4|Quel compositeur a écrit « Un Requiem allemand » ?|Johannes Brahms|Anton Bruckner|Robert Schumann|Felix Mendelssohn|Il date de 1868.
+4|Quel compositeur a écrit « La Mer » ?|Claude Debussy|Maurice Ravel|Gabriel Fauré|Albert Roussel|Il est publié en 1905.
+4|Quel compositeur a écrit « Le Chant de la terre » ?|Gustav Mahler|Anton Bruckner|Richard Strauss|Arnold Schönberg|Il date de 1909.
+4|Quel compositeur russe a écrit « Boris Godounov » ?|Modeste Moussorgski|Rimski-Korsakov|Borodine|Tchaïkovski|Il est aussi l'auteur de « Tableaux d'une exposition ».
+4|Quel compositeur a écrit « Les Planètes » ?|Gustav Holst|Edward Elgar|Ralph Vaughan Williams|Benjamin Britten|Il est anglais.
+4|Quel compositeur a écrit « 4′33″ », une pièce de silence ?|John Cage|Steve Reich|Philip Glass|Morton Feldman|Elle date de 1952.
+4|Quel compositeur américain est l'un des pères de la musique minimaliste ?|Steve Reich|John Williams|Aaron Copland|Charles Ives|Il a composé « Music for 18 Musicians ».
+4|Quel chanteur a écrit « La Chanson des vieux amants » ?|Jacques Brel|Georges Brassens|Léo Ferré|Georges Moustaki|La chanson date de 1967.
+4|Quel acteur et chanteur est connu pour « Les Sucettes » et « Je t'aime… moi non plus » ?|Serge Gainsbourg|Jacques Dutronc|Claude Nougaro|Michel Polnareff|Il est mort en 1991.
+4|Quel film de Hitchcock a pour héros un détective atteint de vertige ?|Sueurs froides|La Mort aux trousses|Les Oiseaux|Fenêtre sur cour|Il date de 1958.
+4|Quel film de Kubrick met en scène le HAL 9000 ?|2001, l'Odyssée de l'espace|Orange mécanique|Shining|Full Metal Jacket|HAL est un ordinateur.
+4|Quel réalisateur a tourné « Apocalypse Now » ?|Francis Ford Coppola|Oliver Stone|Michael Cimino|Stanley Kubrick|Il date de 1979.
+4|Quel réalisateur a tourné « Les Temps modernes » ?|Charlie Chaplin|Buster Keaton|Fritz Lang|René Clair|Le film date de 1936.
+4|Quel réalisateur français a tourné « Le Salaire de la peur » ?|Henri-Georges Clouzot|Jean-Pierre Melville|Claude Sautet|Jacques Becker|Il date de 1953.
+4|Quel réalisateur a tourné « L'Armée des ombres » ?|Jean-Pierre Melville|Robert Bresson|Jacques Tati|Henri Verneuil|Il évoque la Résistance.
+4|Quel cinéaste français est célèbre pour « Les Vacances de monsieur Hulot » ?|Jacques Tati|Louis de Funès|Claude Autant-Lara|Pierre Étaix|Il joue lui-même le personnage.
+4|Quel acteur a joué dans « Le Samouraï » et « Borsalino » ?|Alain Delon|Jean-Paul Belmondo|Jean Gabin|Lino Ventura|Il est mort en 2024.
+4|Quelle actrice a joué dans « Belle de jour » ?|Catherine Deneuve|Brigitte Bardot|Jeanne Moreau|Romy Schneider|Le film est de Luis Buñuel.
+4|Quel réalisateur espagnol a tourné « Un chien andalou » avec Dalí ?|Luis Buñuel|Pedro Almodóvar|Carlos Saura|Víctor Erice|Le film date de 1929.
+4|Quel mouvement italien d'après-guerre est illustré par « Rome, ville ouverte » ?|Le néoréalisme|Le réalisme poétique|La Nouvelle Vague|L'expressionnisme|Il est de Roberto Rossellini.
+4|Quel cinéaste a tourné « Le Voleur de bicyclette » ?|Vittorio De Sica|Roberto Rossellini|Luchino Visconti|Federico Fellini|Il date de 1948.
+4|Quel cinéaste iranien a obtenu la Palme d'or en 1997 avec « Le Goût de la cerise » ?|Abbas Kiarostami|Asghar Farhadi|Jafar Panahi|Mohsen Makhmalbaf|Il partage la Palme d'or.
+4|Quel cinéaste sud-coréen a obtenu la Palme d'or puis l'Oscar du meilleur film avec « Parasite » ?|Bong Joon-ho|Park Chan-wook|Lee Chang-dong|Kim Ki-duk|Le film date de 2019.

@@ -1,0 +1,105 @@
+1|Qui a écrit « Les Misérables » ?|Victor Hugo|Émile Zola|Honoré de Balzac|Alexandre Dumas|Le roman paraît en 1862.
+1|Qui a écrit « Le Petit Prince » ?|Antoine de Saint-Exupéry|Jules Verne|Albert Camus|Marcel Pagnol|Il paraît en 1943.
+1|Qui est l'auteur des « Fables » les plus célèbres en français ?|Jean de La Fontaine|Molière|Charles Perrault|Boileau|Il a écrit « Le Corbeau et le Renard ».
+1|Qui a écrit « Les Trois Mousquetaires » ?|Alexandre Dumas|Victor Hugo|Eugène Sue|Paul Féval|D'Artagnan en est le héros.
+1|Quel dramaturge a écrit « Le Malade imaginaire » ?|Molière|Racine|Corneille|Marivaux|Il est mort après une représentation.
+1|Qui a écrit « Roméo et Juliette » ?|William Shakespeare|Christopher Marlowe|Charles Dickens|Oscar Wilde|La pièce se déroule à Vérone.
+1|Quel auteur a écrit « Le Tour du monde en quatre-vingts jours » ?|Jules Verne|Alexandre Dumas|Gaston Leroux|Maurice Leblanc|Phileas Fogg en est le héros.
+1|Qui a écrit « Harry Potter » ?|J. K. Rowling|Roald Dahl|J. R. R. Tolkien|C. S. Lewis|Le premier tome paraît en 1997.
+1|Qui a écrit « Le Seigneur des anneaux » ?|J. R. R. Tolkien|C. S. Lewis|George R. R. Martin|Philip Pullman|Il est publié à partir de 1954.
+1|Quel roman de Gustave Flaubert a pour héroïne une jeune femme provinciale ?|Madame Bovary|Salammbô|L'Éducation sentimentale|Bouvard et Pécuchet|Il paraît en 1857.
+1|Qui a écrit « L'Étranger » ?|Albert Camus|Jean-Paul Sartre|André Gide|Simone de Beauvoir|Meursault est le narrateur.
+1|Quel auteur est connu pour « Le Rouge et le Noir » ?|Stendhal|Balzac|Flaubert|Zola|Julien Sorel en est le héros.
+1|Quel écrivain a créé le détective Sherlock Holmes ?|Arthur Conan Doyle|Agatha Christie|Edgar Allan Poe|Georges Simenon|Il vit au 221B Baker Street.
+1|Quelle romancière a créé Hercule Poirot ?|Agatha Christie|Jane Austen|Daphné du Maurier|P. D. James|Elle a aussi créé Miss Marple.
+1|Qui a écrit « Don Quichotte » ?|Miguel de Cervantès|Lope de Vega|Calderón|Federico García Lorca|Le roman paraît au début du XVIIe siècle.
+1|Quel écrivain a créé le personnage de Jean Valjean ?|Victor Hugo|Balzac|Stendhal|Eugène Sue|Il est le héros des Misérables.
+1|Qui a écrit « La Divine Comédie » ?|Dante|Pétrarque|Boccace|Machiavel|Elle compte l'Enfer, le Purgatoire et le Paradis.
+1|Quel auteur a écrit « Les Fleurs du mal » ?|Charles Baudelaire|Arthur Rimbaud|Paul Verlaine|Stéphane Mallarmé|Le recueil paraît en 1857.
+1|Quel poète a écrit « Le Bateau ivre » ?|Arthur Rimbaud|Paul Verlaine|Charles Baudelaire|Guillaume Apollinaire|Il l'a écrit adolescent.
+1|Qui est l'auteur de « La Peste » ?|Albert Camus|Jean Giono|André Malraux|Boris Vian|Le roman se déroule à Oran.
+2|Quel mouvement littéraire Émile Zola défend-il ?|Le naturalisme|Le romantisme|Le symbolisme|Le surréalisme|Il écrit la série des Rougon-Macquart.
+2|Quelle œuvre de Balzac réunit ses romans sous un titre unique ?|La Comédie humaine|Les Rougon-Macquart|À la recherche du temps perdu|Les Thibault|Elle compte plus de quatre-vingt-dix romans.
+2|Quel écrivain a écrit « À la recherche du temps perdu » ?|Marcel Proust|André Gide|Louis-Ferdinand Céline|François Mauriac|Le début évoque la madeleine.
+2|Qui a écrit « Voyage au bout de la nuit » ?|Louis-Ferdinand Céline|Albert Camus|Romain Gary|Jean Genet|Le roman paraît en 1932.
+2|Qui a écrit « Le Deuxième Sexe » ?|Simone de Beauvoir|Marguerite Duras|Colette|George Sand|L'essai paraît en 1949.
+2|Quelle femme de lettres signe sous le nom de George Sand ?|Aurore Dupin|Sidonie-Gabrielle Colette|Marguerite Yourcenar|Madame de Staël|Elle a écrit « La Mare au diable ».
+2|Qui a écrit « Le Père Goriot » ?|Honoré de Balzac|Stendhal|Victor Hugo|Gustave Flaubert|Rastignac en est un personnage.
+2|Quel écrivain russe a écrit « Guerre et Paix » ?|Léon Tolstoï|Fiodor Dostoïevski|Anton Tchekhov|Nikolaï Gogol|Il se déroule pendant les guerres napoléoniennes.
+2|Quel écrivain russe a écrit « Crime et Châtiment » ?|Fiodor Dostoïevski|Léon Tolstoï|Ivan Tourgueniev|Alexandre Pouchkine|Raskolnikov en est le héros.
+2|Quel écrivain anglais a écrit « Oliver Twist » ?|Charles Dickens|Thomas Hardy|William Thackeray|Rudyard Kipling|Il décrit la misère londonienne.
+2|Quelle autrice a écrit « Orgueil et Préjugés » ?|Jane Austen|Charlotte Brontë|George Eliot|Emily Brontë|Elizabeth Bennet en est l'héroïne.
+2|Quel dramaturge a écrit « Phèdre » ?|Jean Racine|Pierre Corneille|Molière|Marivaux|La pièce date de 1677.
+2|Quel dramaturge a écrit « Le Cid » ?|Pierre Corneille|Jean Racine|Molière|Voltaire|La pièce date de 1637.
+2|Quel auteur a écrit « Le Mariage de Figaro » ?|Beaumarchais|Marivaux|Diderot|Voltaire|Elle est représentée en 1784.
+2|Qui a écrit « Les Liaisons dangereuses » ?|Choderlos de Laclos|Diderot|Rousseau|Marivaux|C'est un roman épistolaire.
+2|Quel auteur a écrit « Les Confessions » ?|Jean-Jacques Rousseau|Voltaire|Saint-Augustin|Montaigne|Il livre un récit autobiographique.
+2|Quel écrivain est l'auteur des « Essais », au XVIe siècle ?|Montaigne|Rabelais|Ronsard|Du Bellay|Il y écrit « Que sais-je ? ».
+2|Quel auteur a écrit « Gargantua » ?|Rabelais|Montaigne|Ronsard|Marot|Il dépeint des géants joyeux.
+2|Qui est l'auteur de « Notre-Dame de Paris » ?|Victor Hugo|Alexandre Dumas|Théophile Gautier|Gérard de Nerval|Quasimodo en est un personnage.
+2|Qui a écrit « Le Comte de Monte-Cristo » ?|Alexandre Dumas|Victor Hugo|Eugène Sue|Jules Verne|Edmond Dantès en est le héros.
+2|Qui a écrit « 1984 » ?|George Orwell|Aldous Huxley|Ray Bradbury|H. G. Wells|Le roman paraît en 1949.
+2|Qui a écrit « Le Meilleur des mondes » ?|Aldous Huxley|George Orwell|Ray Bradbury|Isaac Asimov|Il date de 1932.
+2|Quelle auteure a écrit « Frankenstein » ?|Mary Shelley|Jane Austen|Emily Brontë|Ann Radcliffe|Elle l'écrit à dix-neuf ans.
+2|Qui a écrit « Dracula » ?|Bram Stoker|Mary Shelley|Edgar Allan Poe|Oscar Wilde|Le roman paraît en 1897.
+2|Qui a écrit « Le Portrait de Dorian Gray » ?|Oscar Wilde|Thomas Hardy|Lord Byron|George Bernard Shaw|Il est irlandais.
+2|Quel auteur argentin a écrit « Fictions » ?|Jorge Luis Borges|Julio Cortázar|Gabriel García Márquez|Mario Vargas Llosa|Il est aussi bibliothécaire.
+2|Quel auteur colombien a écrit « Cent ans de solitude » ?|Gabriel García Márquez|Mario Vargas Llosa|Julio Cortázar|Pablo Neruda|Le roman se passe à Macondo.
+2|Quel romancier américain a écrit « Moby Dick » ?|Herman Melville|Mark Twain|Nathaniel Hawthorne|Edgar Allan Poe|Le capitaine Achab poursuit une baleine blanche.
+2|Quel auteur a écrit « Les Aventures de Tom Sawyer » ?|Mark Twain|Jack London|Ernest Hemingway|John Steinbeck|Il est américain.
+2|Quel écrivain a écrit « Le Vieil Homme et la Mer » ?|Ernest Hemingway|John Steinbeck|William Faulkner|Francis Scott Fitzgerald|Il reçoit le prix Nobel en 1954.
+2|Quel écrivain a écrit « Gatsby le Magnifique » ?|Francis Scott Fitzgerald|Ernest Hemingway|John Dos Passos|Truman Capote|Le roman décrit les années vingt.
+2|Quel auteur a écrit « Les Contemplations » ?|Victor Hugo|Alfred de Musset|Lamartine|Alfred de Vigny|Le recueil paraît en 1856.
+2|Quel poète a écrit « Alcools » ?|Guillaume Apollinaire|Paul Éluard|Louis Aragon|Jacques Prévert|Il paraît en 1913.
+3|Qui a écrit « Les Mots » ?|Jean-Paul Sartre|Albert Camus|Simone de Beauvoir|Jean Genet|C'est une autobiographie de l'enfance.
+3|Quelle pièce de Beckett attend un personnage qui ne vient jamais ?|En attendant Godot|Fin de partie|Oh les beaux jours|La Dernière Bande|Elle est écrite en français.
+3|Quel dramaturge a écrit « La Cantatrice chauve » ?|Eugène Ionesco|Samuel Beckett|Jean Genet|Arthur Adamov|Elle est un exemple de théâtre de l'absurde.
+3|Quelle autrice a obtenu le prix Goncourt en 1984 pour « L'Amant » ?|Marguerite Duras|Annie Ernaux|Marguerite Yourcenar|Françoise Sagan|Il a été adapté au cinéma.
+3|Quel écrivain a obtenu deux fois le prix Goncourt sous deux noms ?|Romain Gary (Émile Ajar)|Albert Camus|Patrick Modiano|Michel Houellebecq|Le deuxième sous pseudonyme est « La Vie devant soi ».
+3|Quel romancier a obtenu le prix Nobel de littérature en 2014 ?|Patrick Modiano|Annie Ernaux|Jean-Marie Le Clézio|Claude Simon|Il est l'auteur de « Rue des boutiques obscures ».
+3|Quelle autrice française a obtenu le prix Nobel de littérature en 2022 ?|Annie Ernaux|Marguerite Duras|Nathalie Sarraute|Marguerite Yourcenar|Elle a écrit « Les Années ».
+3|Qui est la première femme élue à l'Académie française ?|Marguerite Yourcenar|Simone Veil|Colette|Françoise Sagan|Elle y entre en 1980.
+3|Quel auteur a écrit « Mémoires d'Hadrien » ?|Marguerite Yourcenar|Simone de Beauvoir|Marguerite Duras|Colette|Le roman est publié en 1951.
+3|Quel auteur du XVIIe siècle écrit « Les Caractères » ?|La Bruyère|La Rochefoucauld|Pascal|Bossuet|Il y décrit les mœurs de son temps.
+3|Qui a écrit « Les Pensées » ?|Blaise Pascal|René Descartes|Montaigne|La Rochefoucauld|Ce sont des notes pour une apologie du christianisme.
+3|Quelle pièce de Molière met en scène un faux dévot ?|Tartuffe|Dom Juan|L'Avare|Le Misanthrope|Elle a été interdite un temps.
+3|Quel dramaturge a écrit « Le Jeu de l'amour et du hasard » ?|Marivaux|Beaumarchais|Molière|Racine|La pièce date de 1730.
+3|Quel poète a écrit « Les Châtiments » pendant son exil ?|Victor Hugo|Alphonse de Lamartine|Alfred de Vigny|Théophile Gautier|Il s'oppose à Napoléon III.
+3|Quel poète a écrit « Les Méditations poétiques » ?|Alphonse de Lamartine|Alfred de Musset|Victor Hugo|Alfred de Vigny|Le recueil paraît en 1820.
+3|Quel mouvement littéraire naît avec « Hernani » de Victor Hugo ?|Le romantisme|Le classicisme|Le naturalisme|Le symbolisme|La « bataille d'Hernani » eut lieu en 1830.
+3|Quel poète symboliste a écrit « L'Après-midi d'un faune » ?|Stéphane Mallarmé|Paul Verlaine|Arthur Rimbaud|Paul Valéry|Debussy l'a mis en musique.
+3|Quel écrivain britannique est l'auteur de « Ulysse », roman situé à Dublin ?|James Joyce|Virginia Woolf|Samuel Beckett|Oscar Wilde|L'action se passe en une journée.
+3|Quelle autrice a écrit « Mrs Dalloway » ?|Virginia Woolf|Jane Austen|Katherine Mansfield|Doris Lessing|Elle appartient au groupe de Bloomsbury.
+3|Quel auteur tchèque a écrit « Le Procès » ?|Franz Kafka|Milan Kundera|Karel Čapek|Václav Havel|Joseph K. en est le héros.
+3|Quel auteur a écrit « Les Frères Karamazov » ?|Fiodor Dostoïevski|Léon Tolstoï|Anton Tchekhov|Maxime Gorki|C'est son dernier roman.
+3|Quel écrivain russe a écrit « Le Maître et Marguerite » ?|Mikhaïl Boulgakov|Boris Pasternak|Vladimir Nabokov|Alexandre Soljenitsyne|Il a été publié après sa mort.
+3|Quel écrivain russe a écrit « L'Archipel du Goulag » ?|Alexandre Soljenitsyne|Boris Pasternak|Varlam Chalamov|Vassili Grossman|Il reçoit le prix Nobel en 1970.
+3|Quel écrivain portugais a écrit « Les Lusiades » ?|Luís de Camões|Fernando Pessoa|José Saramago|Eça de Queirós|C'est l'épopée nationale portugaise.
+3|Quel poète latin a écrit « L'Énéide » ?|Virgile|Ovide|Horace|Lucrèce|Elle raconte le voyage d'Énée.
+3|Quel poète grec est l'auteur présumé de l'« Iliade » et de l'« Odyssée » ?|Homère|Hésiode|Sophocle|Pindare|Son existence reste discutée.
+3|Quel dramaturge grec est l'auteur d'« Antigone » ?|Sophocle|Eschyle|Euripide|Aristophane|Il a aussi écrit « Œdipe roi ».
+3|Quel auteur a écrit le conte « Le Petit Chaperon rouge » dans sa version française de 1697 ?|Charles Perrault|Jean de La Fontaine|Madame d'Aulnoy|Les frères Grimm|Les Contes de ma mère l'Oye paraissent à la fin du XVIIe siècle.
+3|Quelle écrivaine a signé le « Journal d'Anne Frank » ?|Anne Frank|Hélène Berr|Irène Némirovsky|Etty Hillesum|Elle l'écrit lors de sa clandestinité à Amsterdam.
+4|Quel écrivain a écrit « Si c'est un homme » ?|Primo Levi|Elie Wiesel|Imre Kertész|Jorge Semprún|Il raconte son expérience à Auschwitz.
+4|Quel écrivain a obtenu le premier prix Nobel de littérature en 1901 ?|Sully Prudhomme|Rudyard Kipling|Anatole France|Romain Rolland|Il est un poète français.
+4|Quel écrivain a refusé le prix Nobel de littérature en 1964 ?|Jean-Paul Sartre|Albert Camus|Samuel Beckett|André Malraux|Il refuse toute distinction officielle.
+4|Quel auteur a reçu le prix Nobel de littérature en 1957 ?|Albert Camus|Jean-Paul Sartre|André Gide|François Mauriac|Il est mort en 1960.
+4|Quel écrivain turc a reçu le prix Nobel de littérature en 2006 ?|Orhan Pamuk|Yachar Kemal|Nâzım Hikmet|Elif Shafak|Il a écrit « Mon nom est Rouge ».
+4|Quel poète chilien a obtenu le Nobel de littérature en 1971 ?|Pablo Neruda|Octavio Paz|Gabriela Mistral|Nicanor Parra|Il a écrit « Vingt poèmes d'amour ».
+4|Quel auteur sénégalais est poète et premier président du Sénégal ?|Léopold Sédar Senghor|Aimé Césaire|Cheikh Hamidou Kane|Ousmane Sembène|Il entre à l'Académie française en 1983.
+4|Quel poète martiniquais a écrit « Cahier d'un retour au pays natal » ?|Aimé Césaire|Léopold Sédar Senghor|Édouard Glissant|Frantz Fanon|Il est cofondateur de la négritude.
+4|Quel écrivain a fondé le mouvement de la « négritude » avec Césaire et Damas ?|Léopold Sédar Senghor|Frantz Fanon|Édouard Glissant|Patrick Chamoiseau|Le mouvement naît dans les années 1930.
+4|Quel romancier a écrit « L'Éducation sentimentale » ?|Gustave Flaubert|Émile Zola|Stendhal|Guy de Maupassant|Frédéric Moreau en est le héros.
+4|Quel romancier a écrit « Bel-Ami » ?|Guy de Maupassant|Émile Zola|Alphonse Daudet|Octave Mirbeau|Georges Duroy en est le héros.
+4|Quel romancier a écrit « Germinal » ?|Émile Zola|Victor Hugo|Alphonse Daudet|Jules Vallès|Il décrit la vie des mineurs.
+4|Quel poète est l'auteur du « Spleen de Paris » ?|Charles Baudelaire|Paul Verlaine|Arthur Rimbaud|Stéphane Mallarmé|Ce sont des poèmes en prose.
+4|Quel poète est l'auteur de « Poèmes saturniens » ?|Paul Verlaine|Arthur Rimbaud|Charles Baudelaire|Stéphane Mallarmé|Il a un lien tumultueux avec Rimbaud.
+4|Quel romancier a écrit « Le Grand Meaulnes » ?|Alain-Fournier|Roland Dorgelès|Henri Barbusse|Roger Martin du Gard|Il meurt à la guerre en 1914.
+4|Quel auteur a écrit « Les Thibault » ?|Roger Martin du Gard|François Mauriac|Georges Duhamel|Jules Romains|Il obtient le prix Nobel en 1937.
+4|Quel écrivain a écrit « Les Faux-Monnayeurs » ?|André Gide|Marcel Proust|Roger Martin du Gard|François Mauriac|Il paraît en 1925.
+4|Quel écrivain a écrit « La Condition humaine » ?|André Malraux|Jean-Paul Sartre|Albert Camus|Antoine de Saint-Exupéry|Il obtient le prix Goncourt en 1933.
+4|Quelle pièce de Sartre contient la formule « L'enfer, c'est les autres » ?|Huis clos|Les Mouches|Les Mains sales|La Putain respectueuse|Trois personnages y sont enfermés.
+4|Quel auteur a écrit « La Nausée » ?|Jean-Paul Sartre|Albert Camus|Simone de Beauvoir|Jean Genet|Il paraît en 1938.
+4|Quel auteur a écrit « Le Rhinocéros » ?|Eugène Ionesco|Samuel Beckett|Jean Anouilh|Jean Genet|Il dénonce le conformisme.
+4|Quel romancier est l'auteur de « La Vie mode d'emploi » ?|Georges Perec|Raymond Queneau|Italo Calvino|Boris Vian|Il est membre de l'Oulipo.
+4|Quel écrivain a fondé l'Oulipo avec François Le Lionnais ?|Raymond Queneau|Georges Perec|Italo Calvino|Jacques Roubaud|Il a écrit « Zazie dans le métro ».

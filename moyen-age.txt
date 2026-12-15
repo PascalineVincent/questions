@@ -1,0 +1,83 @@
+1|Qui est couronné empereur à Noël de l'an 800 ?|Charlemagne|Clovis|Hugues Capet|Pépin le Bref|Par le pape Léon III, à Rome.
+1|Quel roi franc se convertit au christianisme vers 496 ?|Clovis|Dagobert|Charles Martel|Childéric|Il est baptisé à Reims.
+1|Qui bat les Arabes à Poitiers en 732 ?|Charles Martel|Charlemagne|Clovis|Pépin le Bref|Il est alors maire du palais.
+1|Quel duc de Normandie est vainqueur à Hastings ?|Guillaume le Conquérant|Harold|Richard Cœur de Lion|Henri II|Il devient roi d'Angleterre.
+1|Comment appelle-t-on l'habitation fortifiée du seigneur ?|Le château fort|La villa|La cathédrale|Le manoir ouvert|Il sert à défendre et à dominer.
+1|Comment appelle-t-on les grandes expéditions armées vers Jérusalem ?|Les croisades|L'Hégire|Les pèlerinages|La Reconquista|La première part en 1096.
+1|Quelle jeune femme délivre Orléans en 1429 ?|Jeanne d'Arc|Aliénor d'Aquitaine|Blanche de Castille|Anne de Bretagne|Elle est brûlée à Rouen en 1431.
+1|Quelle épidémie ravage l'Europe à partir de 1347 ?|La peste noire|Le choléra|La variole|La grippe|Elle fait disparaître environ un tiers des habitants.
+1|Quel roi de France est canonisé et meurt à Tunis en 1270 ?|Saint Louis|Philippe Auguste|Charles V|Louis XI|C'est Louis IX.
+1|Quel conflit oppose la France et l'Angleterre de 1337 à 1453 ?|La guerre de Cent Ans|La guerre de Trente Ans|La guerre de Sept Ans|La Fronde|Elle dure en réalité cent seize ans.
+1|Comment appelle-t-on les paysans attachés à la terre du seigneur ?|Les serfs|Les bourgeois|Les vassaux|Les clercs|Ils ne peuvent la quitter librement.
+1|Qui est le premier roi capétien ?|Hugues Capet|Robert le Pieux|Philippe Ier|Louis VI|Il est élu en 987.
+1|Quel peuple venu du Nord attaque l'Europe au IXe siècle ?|Les Vikings|Les Huns|Les Mongols|Les Ottomans|Certains s'installent en Normandie.
+1|Quelle religion naît en Arabie au VIIe siècle ?|L'islam|Le judaïsme|Le bouddhisme|Le christianisme|Mahomet est son prophète.
+1|Quelle ville est prise par les Ottomans en 1453 ?|Constantinople|Jérusalem|Rome|Athènes|Pour beaucoup d'historiens, cela clôt le Moyen Âge.
+1|Quel chef mongol fonde un empire immense vers 1206 ?|Gengis Khan|Tamerlan|Attila|Kubilai|Il unifie les tribus mongoles.
+1|Quel monument gothique parisien brûle en 2019 ?|Notre-Dame de Paris|La Sainte-Chapelle|Saint-Denis|Chartres|Sa construction commence en 1163.
+1|Quel roi d'Angleterre est surnommé Cœur de Lion ?|Richard Ier|Jean sans Terre|Henri II|Édouard III|Il participe à la troisième croisade.
+1|Quel jeune noble apprend le métier de chevalier avant d'être adoubé ?|Le page puis l'écuyer|Le clerc|Le serf|Le bourgeois|L'adoubement a lieu vers vingt et un ans.
+1|Quelle œuvre brodée raconte la conquête de l'Angleterre en 1066 ?|La tapisserie de Bayeux|La Dame à la licorne|Les Très Riches Heures|Le Roman de la rose|Elle mesure près de soixante-dix mètres.
+2|Qu'est-ce que la féodalité ?|Un système de liens entre seigneurs et vassaux|Un impôt royal|Une religion|Un commerce|Elle repose sur l'hommage et le fief.
+2|Qu'est-ce qu'un fief ?|Une terre donnée par un seigneur à un vassal|Un château|Un village libre|Un impôt|Elle est donnée en échange de fidélité et de services.
+2|Qui est Charles Martel ?|Un maire du palais vainqueur à Poitiers|Un fils de Charlemagne|Un roi mérovingien|Un évêque de Tours|C'est le grand-père de Charlemagne.
+2|Comment Charlemagne favorise-t-il l'enseignement ?|En encourageant les écoles palatines|En supprimant les monastères|En interdisant le latin|En créant les universités|Alcuin y joue un rôle central.
+2|Quelle dynastie précède celle de Charlemagne ?|Les Mérovingiens|Les Capétiens|Les Valois|Les Plantagenêts|Clovis en est le plus connu.
+2|Que partage le traité de Verdun de 843 ?|L'empire de Charlemagne entre ses petits-fils|La Gaule entre Francs et Wisigoths|L'Italie entre papes et empereurs|L'Angleterre entre Anglais et Normands|Trois parts naissent.
+2|Que désigne la querelle des Investitures ?|Un conflit entre papes et empereurs sur la nomination des évêques|Une guerre entre rois de France|Une croisade|Un concile|Grégoire VII s'oppose à Henri IV.
+2|Qui est Aliénor d'Aquitaine ?|Une duchesse mariée à deux rois|Une reine d'Écosse|Une abbesse|Une régente de Louis IX|Elle épouse Louis VII puis Henri II.
+2|Quelle charte limite le pouvoir du roi d'Angleterre en 1215 ?|La Magna Carta|Le Domesday Book|Les Provisions d'Oxford|La Bulle d'or|Jean sans Terre doit l'accepter.
+2|Que fait un abbé ?|Il dirige une abbaye|Il commande une armée|Il juge les crimes|Il collecte l'impôt|Il suit souvent la règle de saint Benoît.
+2|Quelles foires célèbres relient l'Italie et la Flandre ?|Les foires de Champagne|Les foires de Lyon|Les foires de Provence|Les foires de Bretagne|Elles prospèrent aux XIIe et XIIIe siècles.
+2|Qu'est-ce que la Reconquista ?|La reconquête chrétienne de la péninsule ibérique|La croisade en Terre sainte|La conquête de l'Amérique|La guerre de Cent Ans|Elle s'achève avec la prise de Grenade en 1492.
+2|Quel pape lance l'appel à la première croisade ?|Urbain II|Grégoire VII|Innocent III|Boniface VIII|À Clermont, en 1095.
+2|Qui est Philippe Auguste ?|Un roi capétien vainqueur à Bouvines|Un empereur germanique|Un roi anglais|Un chef de la quatrième croisade|Il agrandit le domaine royal.
+2|Quel roi de France est surnommé le Bel ?|Philippe IV|Philippe III|Philippe II|Philippe V|Il s'oppose au pape Boniface VIII.
+2|Qu'est-ce que la Jacquerie ?|Une révolte paysanne de 1358|Une guerre de religion|Une croisade|Un procès|Elle éclate en Île-de-France.
+2|Qu'est-ce que le Domesday Book ?|Un recensement des terres d'Angleterre|Un code de lois|Un recueil de poèmes|Un livre de comptes royal|Ordonné par Guillaume le Conquérant.
+2|Quel style architectural caractérise les grandes cathédrales du XIIIe siècle ?|Le gothique|Le roman|Le baroque|Le classique|Voûtes sur croisées d'ogives.
+2|Quelle ville accueille les papes de 1309 à 1377 ?|Avignon|Rome|Lyon|Cluny|On parle de la « papauté d'Avignon ».
+2|Quel empire d'Afrique de l'Ouest est dirigé par Mansa Moussa ?|L'empire du Mali|L'empire du Ghana|L'empire songhaï|L'empire éthiopien|Son pèlerinage de 1324 est célèbre.
+2|Quelle dynastie mongole règne sur la Chine à partir de 1271 ?|Les Yuan|Les Ming|Les Qing|Les Song|Fondée par Kubilai Khan.
+2|Quelle ville est le grand centre universitaire du royaume de France au XIIIe siècle ?|Paris|Montpellier|Toulouse|Orléans|La Sorbonne est fondée en 1257.
+3|Qu'est-ce que la trêve de Dieu ?|L'interdiction de combattre certains jours|Une paix entre France et Angleterre|Un traité avec les Vikings|Une trêve de croisade|Elle limite les guerres privées.
+3|Quel ordre religieux et militaire est dissous en 1312 ?|Les Templiers|Les Hospitaliers|Les Teutoniques|Les Cisterciens|Philippe le Bel les poursuit.
+3|Qui est Hugues Capet ?|Un duc des Francs élu roi en 987|Un maire du palais|Un roi des Wisigoths|Un comte de Flandre|Il fonde la dynastie capétienne.
+3|Qui est Blanche de Castille ?|La mère de Saint Louis, régente du royaume|La femme de Philippe Auguste|La fille de Charlemagne|Une abbesse de Fontevraud|Elle exerce la régence à deux reprises.
+3|Quelle bataille de 1302 voit des milices battre la chevalerie française ?|Courtrai|Crécy|Bouvines|Poitiers|On parle des « éperons d'or ».
+3|Quelle bataille de 1346 voit les archers anglais l'emporter ?|Crécy|Azincourt|Orléans|Castillon|Édouard III y bat Philippe VI.
+3|Qui est Bertrand du Guesclin ?|Un connétable de Charles V|Un chef des Armagnacs|Un compagnon de Jeanne d'Arc|Un seigneur de Bretagne indépendant|Il reconquiert une partie du royaume.
+3|Quel traité de 1420 reconnaît Henri V héritier de la couronne de France ?|Le traité de Troyes|Le traité de Brétigny|Le traité de Picquigny|Le traité d'Arras|Charles VI le signe.
+3|Que scelle le traité d'Arras de 1435 ?|La réconciliation de Charles VII et du duc de Bourgogne|La paix avec l'Angleterre|La fin du Grand Schisme|Le mariage de Charles VII|Il isole les Anglais.
+3|Que désigne le Grand Schisme d'Occident ?|La présence de plusieurs papes de 1378 à 1417|La rupture avec l'Orient|La Réforme|Un concile|Il est résolu au concile de Constance.
+3|Quel concile met fin au Grand Schisme ?|Constance|Nicée|Latran|Trente|Il se tient de 1414 à 1418.
+3|Quel pape est en conflit avec Philippe le Bel ?|Boniface VIII|Innocent III|Clément V|Urbain II|Il est victime de l'attentat d'Anagni.
+3|Quel pape est le plus puissant du XIIIe siècle et lance la quatrième croisade ?|Innocent III|Alexandre III|Clément V|Jean XXII|Il impose son autorité aux souverains.
+3|Quelle croisade est détournée vers Constantinople ?|La quatrième|La première|La deuxième|La septième|La ville est prise en 1204.
+3|Qui est Saladin ?|Un sultan qui reprend Jérusalem en 1187|Un calife abbasside|Un roi fatimide|Un général ottoman|Il bat les croisés à Hattin.
+3|Que règle la Bulle d'or de 1356 ?|L'élection de l'empereur germanique|Une charte anglaise|Un traité franco-anglais|Un édit de Charles V|Sept princes électeurs.
+3|Qui fonde l'ordre des Franciscains ?|François d'Assise|Dominique de Guzmán|Bernard de Clairvaux|Benoît de Nursie|Il prône la pauvreté.
+3|Qui écrit « La Divine Comédie » ?|Dante|Pétrarque|Boccace|Machiavel|Elle est écrite au début du XIVe siècle.
+3|Quel système de culture alterne trois soles ?|L'assolement triennal|La jachère|Le défrichement|L'irrigation|Il améliore les rendements.
+3|Quel roi de France fait construire la Sainte-Chapelle ?|Saint Louis|Philippe Auguste|Charles V|Louis XI|Elle abrite la couronne d'épines.
+3|Quelle dynastie succède aux Capétiens directs en 1328 ?|Les Valois|Les Bourbons|Les Orléans|Les Plantagenêts|Avec Philippe VI.
+3|Quel traité de 1360 met fin à la première phase de la guerre de Cent Ans ?|Brétigny|Troyes|Arras|Picquigny|Jean le Bon est libéré contre rançon.
+3|Quelle bataille de 1453 clôt la guerre de Cent Ans ?|Castillon|Formigny|Patay|Orléans|Les Anglais ne gardent que Calais.
+3|Quelle épidémie du VIe siècle précède la peste noire ?|La peste de Justinien|La peste d'Athènes|La peste antonine|Le choléra|Premier grand épisode de peste en Europe.
+4|Quel roi de France est surnommé le Sage ?|Charles V|Jean II|Charles VI|Philippe VI|Il restaure l'autorité royale.
+4|Quel roi s'oppose au duc de Bourgogne et est surnommé « l'universelle aragne » ?|Louis XI|Charles VII|Charles VIII|Louis XII|Il affronte Charles le Téméraire.
+4|Quel duc de Bourgogne meurt devant Nancy en 1477 ?|Charles le Téméraire|Philippe le Bon|Jean sans Peur|Philippe le Hardi|Sa mort ouvre le partage de ses États.
+4|Qui est assassiné sur le pont de Montereau en 1419 ?|Jean sans Peur|Louis d'Orléans|Philippe le Bon|Charles VI|Des partisans du dauphin sont impliqués.
+4|Quel théologien écrit le « Sic et non » ?|Abélard|Anselme|Bernard de Clairvaux|Thomas d'Aquin|Il s'oppose à Bernard de Clairvaux.
+4|Quel ordre réformé est fondé à Cîteaux ?|Les Cisterciens|Les Chartreux|Les Prémontrés|Les Dominicains|Bernard de Clairvaux en est la grande figure.
+4|Qui est l'auteur de la « Somme théologique » ?|Thomas d'Aquin|Anselme de Cantorbéry|Albert le Grand|Duns Scot|Il concilie foi et philosophie d'Aristote.
+4|Quelle hérésie est visée par la croisade des Albigeois ?|Le catharisme|Le luthéranisme|L'arianisme|Le jansénisme|Elle aboutit à la prise de Montségur.
+4|Quel traité de 1229 met fin à la croisade albigeoise ?|Le traité de Meaux-Paris|Le traité de Verdun|Le traité de Troyes|Le traité de Paris|Raymond VII doit céder.
+4|Quel traité de 1259 règle les relations entre Saint Louis et Henri III d'Angleterre ?|Le traité de Paris|Le traité de Brétigny|Le traité de Troyes|Le traité de Verdun|Henri III devient vassal pour la Guyenne.
+4|Qui sont les Seldjoukides ?|Des Turcs qui battent les Byzantins à Manzikert|Des Mongols|Des Arabes omeyyades|Des croisés|La bataille a lieu en 1071.
+4|Quel empereur byzantin fait codifier le droit romain ?|Justinien|Héraclius|Constantin|Basile II|C'est le Corpus juris civilis, au VIe siècle.
+4|Que sont les capitulaires ?|Des textes législatifs carolingiens|Des chants religieux|Des impôts|Des registres de ventes|Ils sont divisés en articles.
+4|Que sont les missi dominici ?|Des inspecteurs envoyés par Charlemagne|Des moines copistes|Des chefs vikings|Des juges ecclésiastiques|Ils vont par deux, un clerc et un laïc.
+4|Quel moine rédige la règle monastique « prie et travaille » ?|Benoît de Nursie|Colomban|Bruno|Robert de Molesme|Elle est très répandue en Occident.
+4|Quel pape couronne Charlemagne ?|Léon III|Étienne II|Adrien Ier|Grégoire VII|À Noël 800.
+4|Quel duché est fondé en faveur de Rollon ?|La Normandie|La Bourgogne|La Lotharingie|La Provence|Traité de Saint-Clair-sur-Epte, vers 911.

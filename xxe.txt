@@ -1,0 +1,94 @@
+1|Quelle guerre éclate en 1914 ?|La Première Guerre mondiale|La guerre franco-prussienne|La guerre de Crimée|La guerre froide|Elle s'achève en 1918.
+1|Quel événement déclenche la Première Guerre mondiale ?|L'assassinat de l'archiduc François-Ferdinand|Le torpillage du Lusitania|L'invasion de la Belgique|Le traité de Versailles|Il a lieu à Sarajevo.
+1|Comment appelle-t-on la guerre de position de 1914-1918 ?|La guerre des tranchées|La guerre éclair|La guerre froide|La guerre des étoiles|Verdun et la Somme en sont les symboles.
+1|Quel dirigeant bolchevique prend le pouvoir en Russie en 1917 ?|Lénine|Staline|Trotski|Kerenski|Il fonde l'URSS en 1922.
+1|Qui devient chancelier allemand en 1933 ?|Adolf Hitler|Gustav Stresemann|Paul von Hindenburg|Franz von Papen|Il dirige le parti nazi.
+1|Qui lance l'appel du 18 juin 1940 ?|Charles de Gaulle|Philippe Pétain|Jean Moulin|Paul Reynaud|Il parle depuis Londres.
+1|Quel maréchal dirige le régime de Vichy ?|Philippe Pétain|Foch|Joffre|Weygand|Il signe l'armistice de juin 1940.
+1|Quel jour a lieu le débarquement de Normandie ?|Le 6 juin 1944|Le 8 mai 1945|Le 11 novembre 1918|Le 14 juin 1940|C'est l'opération Overlord.
+1|Quelle arme est utilisée à Hiroshima ?|La bombe atomique|La bombe à hydrogène|Les gaz|Le napalm|Le 6 août 1945.
+1|Comment appelle-t-on l'extermination des Juifs d'Europe ?|La Shoah|Le Goulag|La Terreur|Le Blitz|Six millions de personnes ont été tuées.
+1|Quelle organisation naît en 1945 pour maintenir la paix ?|L'ONU|La SDN|L'OTAN|L'UE|Sa charte est signée à San Francisco.
+1|Quel mur est construit à Berlin en 1961 ?|Le mur de Berlin|Le mur d'Hadrien|Le mur de l'Atlantique|La ligne Maginot|Il tombe en 1989.
+1|Comment appelle-t-on l'opposition entre les États-Unis et l'URSS après 1945 ?|La guerre froide|La guerre éclair|La guerre de Sécession|La guerre des étoiles|Il n'y a pas d'affrontement direct.
+1|Qui est le premier homme à marcher sur la Lune ?|Neil Armstrong|Buzz Aldrin|Youri Gagarine|John Glenn|Mission Apollo 11, en juillet 1969.
+1|Qui est le premier homme dans l'espace ?|Youri Gagarine|Neil Armstrong|Alan Shepard|Valentina Terechkova|Le 12 avril 1961.
+1|Quel général fonde la Ve République en 1958 ?|Charles de Gaulle|Georges Pompidou|René Coty|Vincent Auriol|Il en est le premier président.
+1|Quel événement boursier de 1929 ouvre la Grande Dépression ?|Le krach de Wall Street|La crise des missiles|Le choc pétrolier|La crise de Suez|Il a lieu à New York.
+1|Quel dirigeant incarne la lutte contre l'apartheid ?|Nelson Mandela|Desmond Tutu|Martin Luther King|Gandhi|Il est président de 1994 à 1999.
+1|Quel dirigeant indien prône la non-violence ?|Gandhi|Nehru|Jinnah|Bose|L'Inde devient indépendante en 1947.
+1|Quelle communauté est fondée par le traité de Rome en 1957 ?|La Communauté économique européenne|L'OTAN|L'ONU|Le Conseil de l'Europe|Elle réunit six pays.
+1|Quel conflit oppose le Nord et le Sud du Viêt Nam ?|La guerre du Viêt Nam|La guerre de Corée|La guerre d'Algérie|La guerre du Golfe|Les États-Unis s'y engagent massivement.
+1|Quel mouvement de 1968 mêle grèves et révolte étudiante en France ?|Mai 68|Le Front populaire|La Libération|La Commune|Il ébranle le pouvoir gaulliste.
+1|Quel attentat frappe New York en 2001 ?|Le 11 septembre|Le 13 novembre|Le 7 janvier|Le 14 juillet|Les tours du World Trade Center sont détruites.
+2|Qu'est-ce que le traité de Versailles ?|Le traité de paix avec l'Allemagne en 1919|Le traité de Brest-Litovsk|L'armistice de 1918|Un traité de 1871|Il est signé dans la galerie des Glaces.
+2|Qu'est-ce que le Front populaire ?|Une coalition de gauche au pouvoir en 1936|Un régime fasciste|Un parti d'extrême droite|Un régime autoritaire|Léon Blum le dirige.
+2|Quelles réformes sont associées au Front populaire ?|Les congés payés et la semaine de 40 heures|Le droit de vote des femmes|La Sécurité sociale|La retraite à 60 ans|Accords de Matignon.
+2|Qu'est-ce que le fascisme italien ?|Le régime de Mussolini|Le régime de Franco|Le régime de Salazar|Le régime de Staline|Il arrive au pouvoir en 1922.
+2|Qui est Staline ?|Le dirigeant de l'URSS de 1924 à 1953|Le fondateur de l'URSS|Un tsar|Un général|Il impose terreur et collectivisation.
+2|Quelle guerre civile éclate en 1936 ?|La guerre d'Espagne|La guerre de Corée|La guerre de Grèce|La guerre du Rif|Franco l'emporte en 1939.
+2|Qu'est-ce que la collaboration ?|La coopération avec l'occupant allemand|La résistance|Un mouvement syndical|Un traité de paix|Montoire, 1940.
+2|Qui dirige le Conseil national de la Résistance à sa création ?|Jean Moulin|Charles de Gaulle|Georges Bidault|Pierre Brossolette|Il est créé en 1943.
+2|Qu'est-ce que la rafle du Vél' d'Hiv ?|L'arrestation de Juifs à Paris en juillet 1942|Un massacre de résistants|Une bataille|Une grève|Plus de treize mille personnes sont arrêtées.
+2|Qu'est-ce que le plan Marshall ?|Une aide américaine à la reconstruction de l'Europe|Un traité militaire|Un plan de paix|Une banque|Il est annoncé en 1947.
+2|Qu'est-ce que l'OTAN ?|Une alliance militaire occidentale|Un pacte communiste|Une organisation économique|Un traité de paix|Elle est créée en 1949.
+2|Qu'est-ce que le pacte de Varsovie ?|L'alliance militaire du bloc soviétique|Une alliance occidentale|Un traité de paix|Un accord commercial|Il est conclu en 1955.
+2|Quel dirigeant soviétique lance la perestroïka ?|Mikhaïl Gorbatchev|Leonid Brejnev|Nikita Khrouchtchev|Boris Eltsine|Il dirige l'URSS de 1985 à 1991.
+2|Qui est Fidel Castro ?|Le dirigeant de Cuba après 1959|Un président américain|Un président argentin|Un dictateur chilien|Il est lié à la crise des missiles de 1962.
+2|Quelle crise frôle la guerre nucléaire en 1962 ?|La crise des missiles de Cuba|La crise de Suez|Le blocus de Berlin|La guerre de Corée|Kennedy et Khrouchtchev s'affrontent.
+2|Qu'est-ce que la décolonisation ?|L'accession à l'indépendance des colonies|La colonisation de l'Afrique|La fin de l'URSS|Une guerre mondiale|Elle s'accélère après 1945.
+2|Quelle bataille de 1954 marque la fin de la guerre d'Indochine pour la France ?|Diên Biên Phu|Hanoï|Saïgon|Haïphong|Elle se termine par la défaite française.
+2|Qui signe la paix en Indochine en 1954 ?|Pierre Mendès France|Guy Mollet|Charles de Gaulle|Paul Ramadier|Accords de Genève.
+2|Qui est le général Giap ?|Le vainqueur de Diên Biên Phu|Un chef sud-vietnamien|Un dirigeant chinois|Un colonel français|Il commande l'armée de Hô Chi Minh.
+2|Quel traité de 1992 crée l'Union européenne ?|Le traité de Maastricht|Le traité de Rome|Le traité de Lisbonne|Le traité de Paris|Il entre en vigueur en 1993.
+2|Quand l'Allemagne est-elle réunifiée ?|Le 3 octobre 1990|Le 9 novembre 1989|Le 8 mai 1945|Le 13 août 1961|C'est la fête nationale allemande.
+2|Quelle catastrophe nucléaire a lieu en 1986 ?|Tchernobyl|Fukushima|Three Mile Island|Windscale|Elle survient en Ukraine soviétique.
+2|Qui est Martin Luther King ?|Un pasteur, leader des droits civiques|Un président|Un général|Un sénateur|Il prononce « I have a dream » en 1963.
+2|Quelle loi de 1975 dépénalise l'IVG en France ?|La loi Veil|La loi Neuwirth|La loi Roudy|La loi Badinter|Simone Veil la défend.
+2|Quelle loi de 1981 abolit la peine de mort ?|La loi Badinter|La loi Veil|La loi Neuwirth|La loi Taubira|Robert Badinter est garde des Sceaux.
+3|Qu'est-ce que la bataille de Verdun ?|Une bataille de 1916 très meurtrière|Une bataille de 1914|Une bataille de 1918|Une bataille de 1940|Elle dure presque dix mois.
+3|Quel traité sépare la Russie bolchevique de l'Allemagne en 1918 ?|Brest-Litovsk|Rapallo|Versailles|Trianon|Lénine accepte de lourdes pertes.
+3|Quelle institution est fondée en 1919 ?|La Société des Nations|L'ONU|L'OTAN|La CEE|Wilson en est l'inspirateur.
+3|Quels accords de 1925 améliorent les relations franco-allemandes ?|Locarno|Rapallo|Versailles|Munich|Briand et Stresemann y jouent un rôle central.
+3|Qui est Léon Blum ?|Le président du Conseil du Front populaire|Le chef du gouvernement de Vichy|Un général|Un président de la République|Il est socialiste.
+3|Quelle politique américaine répond à la crise de 1929 ?|Le New Deal|Le plan Dawes|La doctrine Truman|Le plan Marshall|Roosevelt la lance.
+3|Quels accords de 1938 cèdent les Sudètes à l'Allemagne ?|Les accords de Munich|Les accords de Locarno|Le pacte germano-soviétique|Les accords de Matignon|Daladier et Chamberlain les signent.
+3|Qu'est-ce que le pacte germano-soviétique ?|Un traité de non-agression de 1939|Une alliance militaire|Un traité de commerce|Un traité de paix|On l'appelle aussi pacte Molotov-Ribbentrop.
+3|Qu'est-ce que la « drôle de guerre » ?|La période d'inaction militaire de 1939-1940|Une bataille aérienne|Une guerre coloniale|Une guerre de position de 1914|Elle précède l'offensive allemande de mai 1940.
+3|Qu'est-ce que la bataille d'Angleterre ?|Le combat aérien de 1940|Un débarquement|Une bataille navale|Un siège|Elle oppose la Royal Air Force à la Luftwaffe.
+3|Quel nom de code porte l'attaque allemande contre l'URSS en 1941 ?|Barbarossa|Overlord|Torch|Seelöwe|Elle est lancée le 22 juin.
+3|Quelle bataille marque un tournant sur le front de l'Est ?|Stalingrad|Koursk|Moscou|Smolensk|Elle se termine en février 1943.
+3|Quelle conférence de 1945 réunit Staline, Roosevelt et Churchill en Crimée ?|Yalta|Potsdam|Téhéran|Casablanca|Elle a lieu en février 1945.
+3|Quel procès juge les dirigeants nazis après la guerre ?|Le procès de Nuremberg|Le procès de Riom|Le procès de Tokyo|Le procès Barbie|Il se tient de 1945 à 1946.
+3|Qu'est-ce que le blocus de Berlin ?|Le blocus soviétique de 1948-1949|Le mur de 1961|Le siège de 1945|Une grève|Les Occidentaux organisent un pont aérien.
+3|Quelle doctrine américaine de 1947 vise à contenir le communisme ?|La doctrine Truman|La doctrine Monroe|La doctrine Reagan|La doctrine Brejnev|C'est la politique d'endiguement.
+3|Quel événement de 1956 oppose la France et le Royaume-Uni à l'Égypte ?|La crise de Suez|Le Printemps de Prague|La guerre des Six Jours|La guerre du Kippour|Nasser a nationalisé le canal.
+3|Quelle insurrection est écrasée par l'URSS en 1956 ?|L'insurrection de Budapest|Le Printemps de Prague|Solidarność|La révolte de Berlin-Est|Elle se déroule en Hongrie.
+3|Quel mouvement est écrasé par les chars du pacte de Varsovie en 1968 ?|Le Printemps de Prague|L'insurrection de Budapest|Solidarność|La révolte de Gdańsk|Dubček en est la figure.
+3|Quel traité de 1963 scelle la réconciliation franco-allemande ?|Le traité de l'Élysée|Le traité de Rome|Le traité de Maastricht|Le traité de Paris|De Gaulle et Adenauer le signent.
+3|Quel président américain est assassiné en 1963 ?|John F. Kennedy|Lyndon Johnson|Richard Nixon|Abraham Lincoln|Il est tué à Dallas.
+3|Qui est Anouar el-Sadate ?|Le président égyptien qui signe la paix avec Israël|Le roi de Jordanie|Le dirigeant libyen|Le Premier ministre israélien|Il est assassiné en 1981.
+3|Qu'est-ce que la révolution iranienne de 1979 ?|La chute du chah et l'avènement de Khomeini|La guerre Iran-Irak|La révolution blanche|Le coup d'État de 1953|Elle crée une république islamique.
+3|Quel syndicat polonais défie le régime communiste ?|Solidarność|Charte 77|Nowa Huta|Pologne libre|Lech Wałęsa en est le leader.
+3|Quel événement symbolise la fin de la division de l'Allemagne en 1989 ?|La chute du mur de Berlin|Le traité de Maastricht|La dissolution de l'URSS|Le traité de Varsovie|Elle a lieu le 9 novembre.
+3|Qui est Václav Havel ?|Un dissident tchèque devenu président|Un dirigeant polonais|Un dirigeant roumain|Un chancelier allemand|Il incarne la révolution de velours.
+3|Quel conflit oppose en 1991 l'Irak à une coalition internationale ?|La guerre du Golfe|La guerre de Corée|La guerre d'Irak de 2003|La guerre du Kippour|Le Koweït est libéré.
+4|Quel traité de 1920 démembre l'Empire ottoman ?|Sèvres|Lausanne|Trianon|Neuilly|Il est révisé par le traité de Lausanne.
+4|Quel traité de 1920 réduit fortement la Hongrie ?|Trianon|Neuilly|Saint-Germain|Sèvres|Elle perd environ les deux tiers de son territoire.
+4|Quel plan de 1924 réaménage les réparations allemandes ?|Le plan Dawes|Le plan Young|Le plan Marshall|Le plan Schuman|Il s'appuie sur des prêts américains.
+4|Qui est Gustav Stresemann ?|Un homme d'État allemand de la République de Weimar|Un chancelier nazi|Un empereur|Un général|Il reçoit le prix Nobel de la paix en 1926.
+4|Quel coup de force échoue à Munich en 1923 ?|Le putsch de la brasserie|L'incendie du Reichstag|La nuit des longs couteaux|Les accords de Locarno|Hitler est ensuite condamné.
+4|Qu'est-ce que la nuit de Cristal ?|Un pogrom antisémite de novembre 1938|Une opération militaire|Un incendie|Un attentat contre Hitler|Elle a lieu les 9 et 10 novembre.
+4|Quelle conférence de janvier 1942 organise la « solution finale » ?|Wannsee|Potsdam|Munich|Yalta|Heydrich la préside.
+4|Quelle ordonnance de 1944 accorde le droit de vote aux femmes en France ?|L'ordonnance du 21 avril 1944|La loi de 1946|La Constitution de 1958|La loi de 1975|Elle est prise à Alger.
+4|Quelle conférence de 1944 crée le système monétaire international d'après-guerre ?|Bretton Woods|Yalta|Potsdam|Dumbarton Oaks|Elle crée le FMI et la Banque mondiale.
+4|Qu'est-ce que le plan Schuman ?|La proposition de mettre en commun le charbon et l'acier|Un plan d'aide américaine|Un plan militaire|Une union monétaire|Il est présenté le 9 mai 1950.
+4|Quelle conférence de 1955 rassemble des pays d'Asie et d'Afrique ?|Bandung|Yalta|Berlin|Genève|Elle marque l'affirmation du tiers-monde.
+4|Quel dirigeant soviétique dénonce le culte de la personnalité en 1956 ?|Khrouchtchev|Brejnev|Malenkov|Andropov|C'est le rapport dit « secret ».
+4|Quels accords de 1973 organisent le retrait américain du Viêt Nam ?|Les accords de Paris|Les accords de Genève|Les accords de Camp David|Les accords d'Évian|Kissinger et Lê Duc Tho les négocient.
+4|Quel scandale oblige Nixon à démissionner en 1974 ?|Le Watergate|Le scandale Lewinsky|Iran-Contra|Teapot Dome|Il est lié à des écoutes politiques.
+4|Quel texte de 1975 reconnaît les frontières en Europe et mentionne les droits de l'homme ?|L'Acte final d'Helsinki|Le traité de Maastricht|Les accords SALT|La charte de Paris|Il est signé par trente-cinq États.
+4|Quels accords de 1978 préparent la paix entre Israël et l'Égypte ?|Camp David|Oslo|Madrid|Taba|Carter accueille Sadate et Begin.
+4|Quels accords de 1993 mènent à une reconnaissance mutuelle d'Israël et de l'OLP ?|Les accords d'Oslo|Les accords de Camp David|Les accords de Taba|Les accords de Wye|Rabin et Arafat sont les protagonistes.
+4|Quel protocole de 1997 vise à réduire les gaz à effet de serre ?|Kyoto|Rio|Paris|Montréal|Il engage surtout les pays industrialisés.
+4|Quel accord met fin à la guerre en Bosnie en 1995 ?|Dayton|Rambouillet|Oslo|Camp David|Il est négocié aux États-Unis.

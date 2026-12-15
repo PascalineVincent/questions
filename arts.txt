@@ -1,0 +1,100 @@
+1|Quel peintre a réalisé « La Joconde » ?|Léonard de Vinci|Raphaël|Michel-Ange|Botticelli|Elle est exposée au Louvre.
+1|Quel peintre est célèbre pour « La Nuit étoilée » ?|Vincent van Gogh|Claude Monet|Paul Gauguin|Edvard Munch|Il l'a peinte en 1889.
+1|Quel mouvement doit son nom à un tableau de Monet intitulé « Impression, soleil levant » ?|L'impressionnisme|Le cubisme|Le fauvisme|Le surréalisme|Le nom était d'abord moqueur.
+1|Quel artiste espagnol est l'un des fondateurs du cubisme ?|Pablo Picasso|Salvador Dalí|Joan Miró|Francisco de Goya|Il a peint Guernica.
+1|Dans quelle ville se trouve le musée du Louvre ?|Paris|Londres|Rome|Madrid|C'était un palais royal.
+1|Quel monument parisien a été conçu par Gustave Eiffel ?|La tour Eiffel|L'Arc de triomphe|Le Sacré-Cœur|Le Grand Palais|Elle date de 1889.
+1|Quel sculpteur a créé « Le Penseur » ?|Auguste Rodin|Michel-Ange|Donatello|Camille Claudel|Il en existe plusieurs exemplaires.
+1|Quel peintre surréaliste est célèbre pour ses montres molles ?|Salvador Dalí|René Magritte|Max Ernst|Joan Miró|« La persistance de la mémoire » date de 1931.
+1|Quelle cathédrale parisienne a subi un grave incendie en 2019 ?|Notre-Dame de Paris|La cathédrale de Chartres|La cathédrale de Reims|Le Sacré-Cœur|La flèche s'est effondrée.
+1|Quel artiste italien a peint le plafond de la chapelle Sixtine ?|Michel-Ange|Raphaël|Léonard de Vinci|Le Caravage|Il y a travaillé de 1508 à 1512.
+1|Quelle statue a été offerte par la France aux États-Unis ?|La statue de la Liberté|Le Penseur|La Vénus de Milo|Le Colosse de Rhodes|Elle est l'œuvre de Bartholdi.
+1|Quel peintre a réalisé les « Nymphéas » ?|Claude Monet|Auguste Renoir|Édouard Manet|Edgar Degas|Il les a peints dans son jardin de Giverny.
+1|Quel style d'architecture est celui de Notre-Dame de Paris ?|Le gothique|Le roman|Le baroque|Le néoclassique|Ogives et arcs-boutants.
+1|Quel est le nom du célèbre musée d'art moderne de New York ?|Le MoMA|Le Met|Le Guggenheim|Le Whitney|MoMA signifie Museum of Modern Art.
+1|Quelle œuvre grecque, sans bras, est exposée au Louvre ?|La Vénus de Milo|La Victoire de Samothrace|Le Discobole|Le Penseur|Elle date de l'époque hellénistique.
+1|Quel peintre a coupé une partie de son oreille ?|Vincent van Gogh|Paul Cézanne|Henri Matisse|Pablo Picasso|C'était en 1888, à Arles.
+1|Quel est le matériau principal de la Grande Pyramide de Gizeh ?|La pierre calcaire|Le marbre|La brique crue|Le granit rose|Elle date du IIIe millénaire avant J.-C.
+1|Dans quelle ville se trouve le Colisée ?|Rome|Athènes|Florence|Venise|C'était un amphithéâtre.
+1|Quel artiste est célèbre pour ses boîtes de soupe Campbell ?|Andy Warhol|Jackson Pollock|Roy Lichtenstein|Keith Haring|Il est une figure du pop art.
+1|Quel peintre a réalisé « Le Cri » ?|Edvard Munch|Gustav Klimt|Egon Schiele|Wassily Kandinsky|Il est norvégien.
+2|Quel peintre néerlandais a réalisé « La Jeune Fille à la perle » ?|Johannes Vermeer|Rembrandt|Frans Hals|Jan Steen|Vermeer vivait à Delft.
+2|Quel peintre est connu pour « Le Radeau de la Méduse » ?|Théodore Géricault|Eugène Delacroix|Jacques-Louis David|Gustave Courbet|Il illustre un naufrage de 1816.
+2|Qui a peint « La Liberté guidant le peuple » ?|Eugène Delacroix|Théodore Géricault|Gustave Courbet|Édouard Manet|Elle évoque la révolution de 1830.
+2|Quel peintre est le chef de file du néoclassicisme français ?|Jacques-Louis David|Ingres|Fragonard|Watteau|Il a peint « Le Sacre de Napoléon ».
+2|Quel mouvement artistique est lancé par le manifeste d'André Breton en 1924 ?|Le surréalisme|Le dadaïsme|Le cubisme|Le futurisme|Breton y définit un « automatisme psychique pur ».
+2|Quel architecte a conçu l'Opéra de Paris, ouvert en 1875 ?|Charles Garnier|Haussmann|Viollet-le-Duc|Le Corbusier|On l'appelle aussi le palais Garnier.
+2|Quel architecte suisse-français a conçu la Villa Savoye ?|Le Corbusier|Auguste Perret|Jean Nouvel|Mies van der Rohe|C'est un symbole de l'architecture moderne.
+2|Quel artiste a peint « Les Demoiselles d'Avignon » ?|Pablo Picasso|Georges Braque|Henri Matisse|André Derain|La toile date de 1907.
+2|Quel mouvement est associé à Matisse et à Derain ?|Le fauvisme|Le cubisme|L'expressionnisme|Le symbolisme|Il se caractérise par des couleurs vives et pures.
+2|Quelle ville abrite la galerie des Offices ?|Florence|Rome|Venise|Milan|Elle conserve une grande collection de la Renaissance.
+2|Quel peintre italien est célèbre pour le clair-obscur et « La Vocation de saint Matthieu » ?|Le Caravage|Titien|Tintoret|Giotto|Il vit à la fin du XVIe et au début du XVIIe siècle.
+2|Quel peintre espagnol a peint « Les Ménines » ?|Diego Vélasquez|Francisco de Goya|El Greco|Murillo|Il était peintre à la cour de Philippe IV.
+2|Quel peintre a réalisé « Le Baiser », orné de feuilles d'or ?|Gustav Klimt|Egon Schiele|Alphonse Mucha|Edvard Munch|Il appartient à la Sécession viennoise.
+2|Quel sculpteur italien a réalisé le David de la Renaissance, en marbre ?|Michel-Ange|Donatello|Bernin|Cellini|Il mesure plus de cinq mètres.
+2|Quel sculpteur baroque a réalisé « L'Extase de sainte Thérèse » ?|Le Bernin|Michel-Ange|Canova|Donatello|Elle se trouve à Rome.
+2|Quelle artiste française était élève et amie de Rodin ?|Camille Claudel|Berthe Morisot|Rosa Bonheur|Suzanne Valadon|Elle a créé « L'Âge mûr ».
+2|Quel peintre fait scandale au Salon de 1865 avec « Olympia » ?|Édouard Manet|Claude Monet|Camille Pissarro|Alfred Sisley|Il est proche des impressionnistes.
+2|Quel peintre de ballerines est lié à l'impressionnisme ?|Edgar Degas|Auguste Renoir|Paul Cézanne|Gustave Caillebotte|Il a aussi sculpté.
+2|Quel mouvement artistique est lié à Georges Seurat et au pointillisme ?|Le néo-impressionnisme|Le fauvisme|Le romantisme|Le réalisme|Il a peint « Un dimanche après-midi à l'île de la Grande Jatte ».
+2|Quel peintre américain est associé à l'expressionnisme abstrait et au « dripping » ?|Jackson Pollock|Mark Rothko|Edward Hopper|Andy Warhol|Il laisse couler la peinture sur la toile.
+2|Quel est le nom de l'école d'art et d'architecture allemande fondée en 1919 ?|Le Bauhaus|Le Werkbund|De Stijl|La Sécession|Elle est fondée par Walter Gropius.
+2|Quel style architectural est caractérisé par des courbes et des motifs végétaux vers 1900 ?|L'Art nouveau|L'Art déco|Le baroque|Le brutalisme|Hector Guimard a dessiné les entrées de métro.
+2|Quel architecte catalan est l'auteur de la Sagrada Família ?|Antoni Gaudí|Santiago Calatrava|Ricardo Bofill|Josep Puig i Cadafalch|Elle est toujours en construction.
+2|Quelle pyramide de verre se trouve dans la cour du Louvre ?|La pyramide de Pei|La pyramide de Gehry|La pyramide de Nouvel|La pyramide de Piano|Elle est inaugurée en 1989.
+2|Quel architecte a conçu le musée Guggenheim de Bilbao ?|Frank Gehry|Renzo Piano|Norman Foster|Zaha Hadid|Il est inauguré en 1997.
+2|Quel temple grec domine l'Acropole d'Athènes ?|Le Parthénon|Le Panthéon|Le temple de Delphes|Le temple d'Apollon|Il est consacré à Athéna.
+2|Quel peintre a réalisé « Guernica » ?|Pablo Picasso|Joan Miró|Salvador Dalí|Francisco de Goya|Il évoque le bombardement d'une ville basque en 1937.
+2|Quelle technique de peinture consiste à peindre sur un enduit frais ?|La fresque|La gouache|La détrempe|La peinture à l'huile|Giotto et Michel-Ange l'ont beaucoup utilisée.
+2|Quel peintre flamand a réalisé « Les Époux Arnolfini » ?|Jan van Eyck|Rubens|Bruegel|Memling|Il est un pionnier de la peinture à l'huile.
+2|Quelle œuvre de Léonard de Vinci représente le dernier repas du Christ ?|La Cène|La Vierge aux rochers|L'Annonciation|La Dame à l'hermine|Elle est peinte à Milan.
+2|À quel mouvement Marcel Duchamp est-il associé avec ses « ready-made » ?|Le dadaïsme|Le cubisme|Le pop art|Le futurisme|Il a exposé un urinoir en 1917.
+3|Quel peintre a réalisé « Les Glaneuses » et « L'Angélus » ?|Jean-François Millet|Gustave Courbet|Camille Corot|Honoré Daumier|Il appartient à l'école de Barbizon.
+3|Quel peintre réaliste a peint « Un enterrement à Ornans » ?|Gustave Courbet|Jean-François Millet|Édouard Manet|Honoré Daumier|Il a affirmé « montrer la vie telle qu'elle est ».
+3|Quel peintre est connu pour « Les Joueurs de cartes » et la montagne Sainte-Victoire ?|Paul Cézanne|Paul Gauguin|Henri Rousseau|Camille Pissarro|Il est l'un des pères de l'art moderne.
+3|Quel peintre a quitté l'Europe pour Tahiti ?|Paul Gauguin|Vincent van Gogh|Georges Seurat|Henri de Toulouse-Lautrec|Il y a peint « D'où venons-nous ? ».
+3|Quel peintre a représenté les cabarets montmartrois et le Moulin-Rouge ?|Henri de Toulouse-Lautrec|Maurice Utrillo|Pierre Bonnard|Édouard Vuillard|Il réalise aussi des affiches.
+3|Quel mouvement russe est lié à « Carré noir sur fond blanc » de Malevitch ?|Le suprématisme|Le constructivisme|Le cubo-futurisme|Le réalisme socialiste|L'œuvre date de 1915.
+3|Quel peintre russe est un pionnier de l'abstraction, auteur de « Composition VII » ?|Wassily Kandinsky|Kazimir Malevitch|Marc Chagall|Alexandre Rodtchenko|Il a enseigné au Bauhaus.
+3|Quel peintre belge a réalisé « La Trahison des images » avec une pipe ?|René Magritte|Paul Delvaux|James Ensor|Rubens|Le tableau porte la mention « Ceci n'est pas une pipe ».
+3|Quel groupe d'artistes français du XIXe siècle refusés au Salon ont exposé chez Nadar en 1874 ?|Les impressionnistes|Les nabis|Les fauves|Les symbolistes|La première exposition a lieu à Paris.
+3|Quel peintre rococo français a peint « L'Embarquement pour Cythère » ?|Antoine Watteau|François Boucher|Fragonard|Chardin|Il est mort jeune, en 1721.
+3|Qui a dessiné la coupole de la basilique Saint-Pierre de Rome ?|Michel-Ange|Brunelleschi|Bramante|Le Bernin|Elle est achevée après sa mort.
+3|Quel architecte a conçu la coupole de la cathédrale de Florence ?|Filippo Brunelleschi|Léon Battista Alberti|Giorgio Vasari|Palladio|Elle est construite au XVe siècle.
+3|Quel architecte de la Renaissance a conçu des villas en Vénétie ?|Andrea Palladio|Bramante|Vignole|Borromini|Son style a influencé l'Europe et l'Amérique.
+3|Quel peintre hollandais a réalisé « La Ronde de nuit » ?|Rembrandt|Vermeer|Frans Hals|Van Dyck|La toile représente une milice d'Amsterdam.
+3|Quel architecte de Versailles a aussi dessiné les Invalides ?|Jules Hardouin-Mansart|Louis Le Vau|André Le Nôtre|Claude Perrault|Il a conçu la galerie des Glaces.
+3|Quel jardinier de Louis XIV a dessiné les jardins de Versailles ?|André Le Nôtre|Jean de La Quintinie|Jules Hardouin-Mansart|Vauban|Il est le maître du jardin à la française.
+3|Quel peintre a réalisé « Les Trois Âges de la femme » ?|Gustav Klimt|Egon Schiele|Oskar Kokoschka|Franz Marc|Il a aussi peint « Judith ».
+3|Quel artiste a créé la sculpture « Les Bourgeois de Calais » ?|Auguste Rodin|Antoine Bourdelle|Aristide Maillol|Constantin Brancusi|Elle évoque un épisode de la guerre de Cent Ans.
+3|Quel sculpteur roumain a réalisé « L'Oiseau dans l'espace » ?|Constantin Brancusi|Alberto Giacometti|Henry Moore|Jean Arp|Il réduit les formes à l'essentiel.
+3|Quel artiste est connu pour ses personnages filiformes comme « L'Homme qui marche » ?|Alberto Giacometti|Henry Moore|Antony Gormley|Auguste Rodin|Il est suisse.
+3|Quel artiste américain a créé les « Campbell's Soup Cans » ?|Andy Warhol|Jasper Johns|Robert Rauschenberg|Claes Oldenburg|C'est un classique du pop art.
+3|Quel groupe de peintres a pour chef de file Henri Matisse au Salon d'automne de 1905 ?|Les fauves|Les cubistes|Les nabis|Les futuristes|Un critique les a traités de « fauves ».
+3|Quel mouvement italien exalte la vitesse et la machine au début du XXe siècle ?|Le futurisme|Le dadaïsme|Le surréalisme|Le cubisme|Marinetti publie son manifeste en 1909.
+3|Quel architecte a conçu la fontaine de Trevi à Rome ?|Nicola Salvi|Le Bernin|Borromini|Bramante|Elle est achevée en 1762.
+3|Pourquoi Saint Louis fait-il construire la Sainte-Chapelle ?|Pour abriter des reliques de la Passion|Pour célébrer une victoire|Pour servir de tombeau royal|Pour accueillir le Parlement|Elle conserve notamment la couronne d'épines.
+3|Quel peintre américain a réalisé « Nighthawks » ?|Edward Hopper|Andrew Wyeth|Norman Rockwell|Grant Wood|Il représente des clients dans un café de nuit.
+4|Quel peintre a réalisé « Le Jardin des délices » ?|Jérôme Bosch|Pieter Bruegel l'Ancien|Hans Memling|Albrecht Dürer|Triptyque conservé au Prado.
+4|Quel peintre allemand de la Renaissance est célèbre pour ses gravures comme « Melencolia I » ?|Albrecht Dürer|Hans Holbein|Lucas Cranach|Matthias Grünewald|Il vit à Nuremberg.
+4|Quel peintre a réalisé « Les Ambassadeurs », avec un crâne en anamorphose ?|Hans Holbein le Jeune|Albrecht Dürer|Lucas Cranach|Pieter Bruegel|Le tableau date de 1533.
+4|Quel peintre vénitien est célèbre pour « L'Assomption » et « La Vénus d'Urbin » ?|Titien|Tintoret|Véronèse|Giorgione|Il domine la Renaissance vénitienne.
+4|Quel peintre baroque flamand est l'auteur de la galerie Médicis ?|Rubens|Van Dyck|Jordaens|Bruegel|Il a réalisé un cycle pour Marie de Médicis.
+4|Quel peintre français du XVIIe siècle est célèbre pour ses scènes de la mythologie et ses paysages idéaux ?|Nicolas Poussin|Claude Lorrain|Georges de La Tour|Philippe de Champaigne|Il vécut longtemps à Rome.
+4|Quel peintre lorrain est célèbre pour ses scènes nocturnes éclairées à la bougie ?|Georges de La Tour|Nicolas Poussin|Simon Vouet|Charles Le Brun|Il a peint « Le Tricheur à l'as de carreau ».
+4|Quel peintre de Louis XIV a décoré la galerie des Glaces ?|Charles Le Brun|Nicolas Poussin|Pierre Mignard|Hyacinthe Rigaud|Il a dirigé l'Académie royale de peinture.
+4|Quel peintre a réalisé « Le Serment des Horaces » ?|Jacques-Louis David|Ingres|Jean-Baptiste Greuze|Jean-Honoré Fragonard|L'œuvre date de 1784.
+4|Quel peintre a réalisé « La Grande Odalisque » ?|Ingres|Delacroix|David|Gros|Elle date de 1814.
+4|Quelle confrérie fondée en 1848 en Angleterre réunit Rossetti, Hunt et Millais ?|Les préraphaélites|Les nabis|Les macchiaioli|Les symbolistes|Ils prônent un retour à la précision du Quattrocento.
+4|Quel groupe de peintres russes réalistes expose dans tout l'empire à partir de 1870 ?|Les Ambulants|Les nabis|Les rayonnistes|Les suprématistes|On les appelle aussi Peredvijniki.
+4|Quel groupe de jeunes peintres français a Paul Sérusier pour fondateur et Gauguin pour inspirateur ?|Les nabis|Les fauves|Les symbolistes|Les cubistes|Nabi signifie « prophète » en hébreu.
+4|Quel artiste a créé « Une et trois chaises » en 1965 ?|Joseph Kosuth|Donald Judd|Carl Andre|Dan Flavin|C'est une œuvre de l'art conceptuel.
+4|Quelle artiste mexicaine est célèbre pour ses autoportraits ?|Frida Kahlo|Tamara de Lempicka|Georgia O'Keeffe|Leonora Carrington|Elle épouse Diego Rivera.
+4|Quel mouvement néerlandais est lié à Piet Mondrian ?|De Stijl|Le Bauhaus|Cobra|Der Blaue Reiter|Il utilise lignes noires et couleurs primaires.
+4|Quel architecte a conçu la maison de la Cascade (Fallingwater) ?|Frank Lloyd Wright|Mies van der Rohe|Philip Johnson|Louis Sullivan|Elle date de 1936.
+4|Quel architecte a conçu la Cité de Chandigarh, avec une équipe ?|Le Corbusier|Oscar Niemeyer|Louis Kahn|Alvar Aalto|Elle se situe en Inde.
+4|Quel architecte brésilien a conçu les bâtiments de Brasília ?|Oscar Niemeyer|Lúcio Costa|Paulo Mendes da Rocha|Lina Bo Bardi|Lúcio Costa a dessiné le plan d'ensemble.
+4|Quel architecte anglais a bâti la cathédrale Saint-Paul de Londres après le grand incendie ?|Christopher Wren|Inigo Jones|Nicholas Hawksmoor|John Nash|Elle date de la fin du XVIIe siècle.
+4|Quel style de peinture japonaise est représenté par Hokusai et la « Grande Vague » ?|L'ukiyo-e|Le nihonga|Le sumi-e|Le kakemono|Il s'agit d'estampes japonaises.
+4|Quel sculpteur a réalisé « Le Baiser » en marbre blanc, conservé au musée Rodin ?|Auguste Rodin|Camille Claudel|Antonio Canova|Constantin Brancusi|À ne pas confondre avec le tableau de Klimt.
+4|Quel sculpteur néoclassique a réalisé « Psyché ranimée par le baiser de l'Amour » ?|Antonio Canova|Bertel Thorvaldsen|Jean-Antoine Houdon|Bernin|Elle est au Louvre.
